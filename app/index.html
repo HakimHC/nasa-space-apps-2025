@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioGraph | Interactive Graph Viewer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f8f9;
+            overflow: hidden; /* Prevent body scroll */
+        }
+        .font-mono {
+            font-family: 'Roboto Mono', monospace;
+        }
+        /* --- Graph styles --- */
+        .links line {
+            stroke: #cccccc;
+            stroke-opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        .nodes circle {
+            stroke: rgba(255, 255, 255, 0.5);
+            stroke-width: 2px;
+            cursor: pointer;
+        }
+        .labels text {
+            pointer-events: none;
+            font-size: 12px;
+            fill: #333333;
+            font-family: 'Roboto Mono', monospace;
+            paint-order: stroke;
+            stroke: #f7f8f9;
+            stroke-width: 3.5px;
+            stroke-linecap: butt;
+            stroke-linejoin: miter;
+            display: none; 
+        }
+        .rel-labels text {
+            pointer-events: none;
+            font-size: 10px;
+            fill: #555555;
+            font-family: 'Roboto Mono', monospace;
+            paint-order: stroke;
+            stroke: #f7f8f9;
+            stroke-width: 3px;
+            stroke-linecap: butt;
+            stroke-linejoin: miter;
+            display: none;
+        }
+        /* --- Scrollbar styles --- */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #c1c1c1;
+            border-radius: 10px;
+            border: 2px solid #f1f1f1;
+        }
+         .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background-color: #a8a8a8;
+        }
+        /* --- Loader styles --- */
+        .loader {
+            border: 4px solid #e0e0e0;
+            border-top: 4px solid #0084ff;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+    
+    <div id="app" class="relative w-screen h-screen flex">
+
+        <aside id="top-nodes-panel" class="w-full sm:w-72 h-full bg-white border-r border-gray-200 shadow-lg z-30 flex flex-col flex-shrink-0">
+            <div class="p-4 border-b border-gray-200">
+                <h2 class="text-lg font-bold text-gray-800">Most Connected Nodes</h2>
+            </div>
+            <div id="top-nodes-list" class="overflow-y-auto flex-grow p-2 custom-scrollbar">
+                </div>
+            <div class="p-4 border-t border-gray-200 mt-auto flex-shrink-0">
+                <h3 class="text-md font-bold text-gray-800 mb-3">Legend</h3>
+                <div id="legend-container" class="space-y-2 max-h-48 overflow-y-auto custom-scrollbar">
+                    </div>
+            </div>
+        </aside>
+
+        <div class="flex-grow h-full flex flex-col relative">
+            <header class="bg-white p-3 z-20 border-b border-gray-200 shadow-sm">
+                 <div class="w-full mx-auto flex justify-between items-center gap-4 flex-wrap">
+                    <div class="flex items-center gap-3">
+                        <img src="./assets/biograph-logo.png" alt="BioGraph Logo" class="h-16 w-16 sm:h-20 sm:w-20">
+                        <div>
+                            <h1 class="text-xl font-bold text-gray-900 font-mono">BioGraph</h1>
+                            <p class="text-xs text-gray-500">Microgravity & Human Physiology</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="circle-layout-btn" class="bg-white text-gray-700 px-3 py-2 rounded-md hover:bg-gray-100 border border-gray-300 transition text-sm font-medium">Circle Layout</button>
+                        <button id="release-layout-btn" class="bg-white text-gray-700 px-3 py-2 rounded-md hover:bg-gray-100 border border-gray-300 transition text-sm font-medium">Release Nodes</button>
+                        <form id="search-form" class="flex items-center gap-2">
+                            <input type="text" id="search-input" placeholder="Search node..." class="w-40 sm:w-56 px-3 py-2 bg-gray-50 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#0084ff] focus:border-transparent text-gray-900 transition">
+                            <button type="submit" class="bg-[#0084ff] text-white px-3 py-2 rounded-md hover:bg-[#0073e6] transition flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </header>
+
+            <main class="flex-grow relative">
+                <div id="graph-container" class="w-full h-full"></div>
+                <div id="loading-indicator" class="absolute inset-0 flex flex-col items-center justify-center bg-white/80 backdrop-blur-sm z-40">
+                    <div class="loader"></div>
+                    <p class="mt-4 text-gray-600 font-mono">Connecting to Neo4j...</p>
+                </div>
+                <div id="not-found-msg" class="absolute top-4 left-1/2 -translate-x-1/2 bg-red-100 text-red-800 border border-red-300 px-4 py-2 rounded-lg shadow-md hidden z-10">
+                    Node not found.
+                </div>
+            </main>
+        </div>
+        
+        <div id="info-panel" class="absolute top-0 right-0 h-full w-full sm:w-96 bg-white border-l border-gray-200 shadow-2xl z-30 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col">
+            <div class="p-4 border-b border-gray-200 flex justify-between items-center flex-shrink-0">
+                <h2 id="info-title" class="text-xl font-bold text-[#0084ff] font-mono">Node Details</h2>
+                <button id="close-panel" class="text-gray-500 hover:text-gray-800">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div id="info-content" class="p-6 overflow-y-auto flex-grow custom-scrollbar">
+                <p class="text-gray-500">Select a node from the list on the left to see its details here.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        
+        const loadingIndicator = document.getElementById('loading-indicator');
+
+        async function fetchDataFromNeo4j() {
+            console.log("Fetching data from Neo4j backend...");
+            const loadingText = document.querySelector('#loading-indicator p');
+            try {
+                const response = await fetch('http://localhost:3000/api/graph-data');
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                const data = await response.json();
+                console.log("Data received:", data);
+                return data;
+            } catch (error) {
+                console.error("Could not fetch data:", error);
+                loadingText.textContent = 'Error: Could not connect to backend.';
+                loadingText.style.color = '#c53030';
+                return { nodes: [], links: [] };
+            }
+        }
+
+        async function initializeGraph() {
+            let graphData = await fetchDataFromNeo4j();
+
+            // --- NEW: Filter out nodes connected to 'Sin conexión' ---
+            const sinConexionNode = graphData.nodes.find(n => n.name === 'Sin conexión');
+            if (sinConexionNode) {
+                console.log("Filtering nodes connected to 'No connection'.");
+                const sinConexionId = sinConexionNode.id;
+                const excludedIds = new Set([sinConexionId]);
+                graphData.links.forEach(link => {
+                    const sourceId = typeof link.source === 'object' ? link.source.id : link.source;
+                    const targetId = typeof link.target === 'object' ? link.target.id : link.target;
+                    if (sourceId === sinConexionId) excludedIds.add(targetId);
+                    if (targetId === sinConexionId) excludedIds.add(sourceId);
+                });
+                
+                graphData.nodes = graphData.nodes.filter(node => !excludedIds.has(node.id));
+                const allowedIds = new Set(graphData.nodes.map(n => n.id));
+                graphData.links = graphData.links.filter(link => {
+                    const sourceId = typeof link.source === 'object' ? link.source.id : link.source;
+                    const targetId = typeof link.target === 'object' ? link.target.id : link.target;
+                    return allowedIds.has(sourceId) && allowedIds.has(targetId);
+                });
+            }
+
+            if (graphData.nodes.length === 0) {
+                 loadingIndicator.style.display = 'none';
+                console.log("No data to render after filtering.");
+                 return; 
+            }
+            
+            loadingIndicator.style.display = 'none';
+
+            // --- DATA PROCESSING ---
+            const nodeDegrees = new Map();
+            graphData.nodes.forEach(node => nodeDegrees.set(node.id, 0));
+            graphData.links.forEach(link => {
+                const sourceId = typeof link.source === 'object' ? link.source.id : link.source;
+                const targetId = typeof link.target === 'object' ? link.target.id : link.target;
+                nodeDegrees.set(sourceId, (nodeDegrees.get(sourceId) || 0) + 1);
+                nodeDegrees.set(targetId, (nodeDegrees.get(targetId) || 0) + 1);
+            });
+            graphData.nodes.forEach(node => node.degree = nodeDegrees.get(node.id));
+            
+            const linkedByIndex = {};
+            graphData.links.forEach(d => {
+                linkedByIndex[`${d.source.id},${d.target.id}`] = 1;
+            });
+
+            function areNodesConnected(a, b) {
+                return linkedByIndex[`${a.id},${b.id}`] || linkedByIndex[`${b.id},${a.id}`] || a.id === b.id;
+            }
+
+            // --- D3.JS LOGIC ---
+            let container = document.getElementById('graph-container');
+            let width = container.clientWidth;
+            let height = container.clientHeight;
+
+            const svg = d3.select("#graph-container").append("svg")
+                .attr("width", width)
+                .attr("height", height)
+                .attr("viewBox", [-width / 2, -height / 2, width, height]);
+
+            const defs = svg.append('defs');
+            defs.append('marker')
+                .attr('id', 'arrowhead')
+                .attr('viewBox', '0 -5 10 10')
+                .attr('refX', 18)
+                .attr('refY', 0)
+                .attr('markerWidth', 8)
+                .attr('markerHeight', 8)
+                .attr('orient', 'auto')
+              .append('path')
+                .attr('d', 'M0,-5L10,0L0,5')
+                .attr('fill', '#999');
+
+            const g = svg.append("g");
+            
+            // --- NEW: Color scale based on unique groups for the legend ---
+            const uniqueGroups = [...new Set(graphData.nodes.map(node => node.group))].sort();
+            const color = d3.scaleOrdinal(d3.schemeTableau10).domain(uniqueGroups);
+
+            const simulation = d3.forceSimulation(graphData.nodes)
+                .force("link", d3.forceLink(graphData.links).id(d => d.id).distance(300).strength(0.8))
+                .force("charge", d3.forceManyBody().strength(-700))
+                .force("collide", d3.forceCollide().radius(24).iterations(2))
+                .force("center", d3.forceCenter(0, 0));
+
+            const link = g.append("g").attr("class", "links").selectAll("line")
+                .data(graphData.links).enter().append("line")
+                .attr("stroke-width", 1.5)
+                .attr('stroke', '#999')
+                .attr('marker-end', 'url(#arrowhead)');
+
+            const relLabel = g.append('g').attr('class', 'rel-labels').selectAll('text')
+                .data(graphData.links)
+                .enter()
+                .append('text')
+                .attr('text-anchor', 'middle')
+                .text(d => d.type || '');
+
+            const node = g.append("g").attr("class", "nodes").selectAll("circle")
+                .data(graphData.nodes).enter().append("circle").attr("r", 12)
+                .attr("fill", d => color(d.group)).call(d3.drag()
+                    .on("start", dragstarted).on("drag", dragged).on("end", dragended));
+            
+            const label = g.append("g").attr("class", "labels").selectAll("text")
+                .data(graphData.nodes).enter().append("text").text(d => d.name)
+                .attr('x', 18).attr('y', 5);
+
+            simulation.on("tick", () => {
+                const nodeR = 12; // must match circle r
+                link
+                    .attr("x1", d => {
+                        const dx = d.target.x - d.source.x, dy = d.target.y - d.source.y;
+                        const dist = Math.hypot(dx, dy) || 1;
+                        const ux = dx / dist, uy = dy / dist;
+                        return d.source.x + ux * nodeR;
+                    })
+                    .attr("y1", d => {
+                        const dx = d.target.x - d.source.x, dy = d.target.y - d.source.y;
+                        const dist = Math.hypot(dx, dy) || 1;
+                        const ux = dx / dist, uy = dy / dist;
+                        return d.source.y + uy * nodeR;
+                    })
+                    .attr("x2", d => {
+                        const dx = d.target.x - d.source.x, dy = d.target.y - d.source.y;
+                        const dist = Math.hypot(dx, dy) || 1;
+                        const ux = dx / dist, uy = dy / dist;
+                        return d.target.x - ux * (nodeR + 6);
+                    })
+                    .attr("y2", d => {
+                        const dx = d.target.x - d.source.x, dy = d.target.y - d.source.y;
+                        const dist = Math.hypot(dx, dy) || 1;
+                        const ux = dx / dist, uy = dy / dist;
+                        return d.target.y - uy * (nodeR + 6);
+                    });
+                node.attr("cx", d => d.x).attr("cy", d => d.y);
+                label.attr("transform", d => `translate(${d.x},${d.y})`);
+                relLabel.attr('transform', d => {
+                    const mx = (d.source.x + d.target.x) / 2;
+                    const my = (d.source.y + d.target.y) / 2;
+                    return `translate(${mx},${my})`;
+                });
+            });
+
+            // --- UI ELEMENT HANDLERS ---
+            const infoPanel = document.getElementById('info-panel');
+            const infoTitle = document.getElementById('info-title');
+            const infoContent = document.getElementById('info-content');
+            const closePanelBtn = document.getElementById('close-panel');
+            closePanelBtn.addEventListener('click', () => infoPanel.classList.add('translate-x-full'));
+
+            const zoom = d3.zoom().scaleExtent([0.1, 8]).on("zoom", (event) => {
+                g.attr("transform", event.transform);
+                g.selectAll('.labels text').style('display', event.transform.k > 0.7 ? 'block' : 'none');
+                g.selectAll('.rel-labels text').style('display', event.transform.k > 1.2 ? 'block' : 'none');
+            });
+            svg.call(zoom);
+
+            // --- INTERACTIVITY FUNCTIONS ---
+            function handleMouseOver(event, d) {
+                node.style('opacity', n => areNodesConnected(d, n) ? 1.0 : 0.2);
+                link.style('opacity', l => (l.source === d || l.target === d) ? 1.0 : 0.1);
+                d3.select(this).transition().duration(150).attr('r', 16);
+            }
+            function handleMouseOut() {
+                node.style('opacity', 1.0);
+                link.style('opacity', 1.0);
+                node.transition().duration(150).attr('r', 12);
+            }
+            
+            function generateNodePageHTML(d) {
+                return `<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><title>Detalles: ${d.name}</title><script src="https://cdn.tailwindcss.com"><\/script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet"><style>body{font-family:'Inter',sans-serif;background-color:#f7f8f9}.font-mono{font-family:'Roboto Mono',monospace}.card{background-color:white;border-radius:8px;box-shadow:0 4px 6px -1px rgba(0,0,0,0.1),0 2px 4px -1px rgba(0,0,0,0.06)}.header{background-color:${color(d.group)};color:white}</style></head><body class="p-4 sm:p-8"><div class="max-w-4xl mx-auto"><div class="card overflow-hidden"><div class="header p-6"><h1 class="text-3xl font-bold">${d.name}</h1><p class="text-lg opacity-90 font-mono mt-1">${d.group}</p></div><div class="p-6"><h2 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">Description</h2><p class="text-gray-700 text-lg leading-relaxed">${d.description || 'No description.'}</p></div><div class="p-6 border-t border-gray-200"><h2 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">Propiedades</h2><ul class="text-gray-600 list-disc list-inside"><li><strong>ID:</strong> ${d.id}</li><li><strong>Conexiones:</strong> ${d.degree || 'N/A'}</li></ul></div></div><footer class="text-center mt-6 text-gray-500 text-sm"><p>Generado desde BioGraph</p></footer></div></body></html>`;
+            }
+
+            node.on('click', (event, d) => {
+                if (event.defaultPrevented) return; // ignore click if it was a drag
+                focusOnNode(d.id);
+            })
+            .on('mouseover', handleMouseOver)
+            .on('mouseout', handleMouseOut);
+
+            // --- FIXED: focusOnNode function ---
+            function focusOnNode(nodeId) {
+                const targetNode = graphData.nodes.find(d => d.id == nodeId);
+                if (targetNode) {
+                    // Temporarily fix the node's position to prevent it from moving during transition
+                    targetNode.fx = targetNode.x;
+                    targetNode.fy = targetNode.y;
+
+                    const scale = 1.5;
+                    const x = targetNode.x || 0;
+                    const y = targetNode.y || 0;
+                    // With centered viewBox, (0,0) is already at the viewport center
+                    const transform = d3.zoomIdentity.scale(scale).translate(-x, -y);
+                    
+                    svg.transition().duration(750).call(zoom.transform, transform).on("end", () => {
+                         // Release the node after the transition is complete
+                         targetNode.fx = null;
+                         targetNode.fy = null;
+                    });
+
+                    infoTitle.textContent = targetNode.name;
+
+                    // Build related nodes list with relationship type and direction
+                    const related = [];
+                    graphData.links.forEach(l => {
+                        const sourceId = typeof l.source === 'object' ? l.source.id : l.source;
+                        const targetId = typeof l.target === 'object' ? l.target.id : l.target;
+                        if (sourceId === targetNode.id) {
+                            const neighbor = graphData.nodes.find(n => n.id === targetId);
+                            if (neighbor) related.push({ neighbor, type: l.type || '', direction: 'out' });
+                        } else if (targetId === targetNode.id) {
+                            const neighbor = graphData.nodes.find(n => n.id === sourceId);
+                            if (neighbor) related.push({ neighbor, type: l.type || '', direction: 'in' });
+                        }
+                    });
+
+                    const relatedList = related.length ? `
+                        <div class="mt-6">
+                            <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">Relationships</h3>
+                            <ul class="divide-y divide-gray-200">
+                                ${related.map(r => `
+                                    <li class="py-2 flex items-center justify-between">
+                                        <button class="text-left flex-1 text-[#0084ff] hover:underline" data-focus-node="${r.neighbor.id}">${r.neighbor.name}</button>
+                                        <span class="ml-3 inline-flex items-center text-xs px-2 py-1 rounded-full bg-gray-100 text-gray-700">
+                                            ${r.direction === 'out' ? '→' : '←'} ${r.type}
+                                        </span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    ` : '<div class="mt-6 text-sm text-gray-500">Sin relaciones.</div>';
+
+                    infoContent.innerHTML = `
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Label</h3>
+                                <p class="text-gray-800">${targetNode.group}</p>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Description</h3>
+                                <p class="text-gray-600 leading-relaxed">${targetNode.description}</p>
+                            </div>
+                            ${relatedList}
+                        </div>`;
+
+                    // Make related nodes clickable
+                    infoContent.querySelectorAll('[data-focus-node]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            const nid = btn.getAttribute('data-focus-node');
+                            focusOnNode(nid);
+                        });
+                    });
+                    infoPanel.classList.remove('translate-x-full');
+                }
+            }
+            
+            // --- POPULATE LEFT PANEL ---
+            const topNodes = [...graphData.nodes].sort((a, b) => b.degree - a.degree).slice(0, 10);
+            const topNodesList = document.getElementById('top-nodes-list');
+            const listContent = topNodes.map(n => `
+                <div data-node-id="${n.id}" class="top-node-item p-3 cursor-pointer hover:bg-gray-100 rounded-md transition-colors border-b border-gray-100">
+                    <p class="font-semibold text-gray-800 truncate">${n.name}</p>
+                    <p class="text-sm text-gray-500">${n.degree} conexiones</p>
+                </div>`).join('');
+            topNodesList.innerHTML = `<div class="space-y-1">${listContent}</div>`;
+            document.querySelectorAll('.top-node-item').forEach(item => {
+                item.addEventListener('click', () => focusOnNode(item.getAttribute('data-node-id')));
+            });
+
+            // --- NEW: POPULATE LEGEND ---
+            const legendContainer = document.getElementById('legend-container');
+            const legendContent = uniqueGroups.map(group => `
+                <div class="flex items-center cursor-pointer" data-group="${group}">
+                    <span class="w-4 h-4 rounded-full mr-3 flex-shrink-0" style="background-color: ${color(group)};"></span>
+                    <span class="text-sm text-gray-700 truncate">${group}</span>
+                </div>
+            `).join('');
+            legendContainer.innerHTML = legendContent;
+
+
+            // --- EXISTING UI WIRING ---
+            const searchForm = document.getElementById('search-form');
+            const searchInput = document.getElementById('search-input');
+            const notFoundMsg = document.getElementById('not-found-msg');
+            searchForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const searchTerm = searchInput.value.trim().toLowerCase();
+                if (!searchTerm) return;
+                const targetNode = graphData.nodes.find(d => d.name.toLowerCase().includes(searchTerm));
+                if (targetNode) {
+                    focusOnNode(targetNode.id);
+                } else {
+                    notFoundMsg.classList.remove('hidden');
+                    setTimeout(() => notFoundMsg.classList.add('hidden'), 3000);
+                }
+            });
+
+            document.getElementById('circle-layout-btn').addEventListener('click', () => {
+                const radius = Math.min(width, height) / 2 * 0.8;
+                graphData.nodes.forEach((d, i) => {
+                    const angle = (i / graphData.nodes.length) * 2 * Math.PI;
+                    d.fx = radius * Math.cos(angle);
+                    d.fy = radius * Math.sin(angle);
+                });
+                simulation.alpha(0.5).restart();
+            });
+
+            document.getElementById('release-layout-btn').addEventListener('click', () => {
+                graphData.nodes.forEach(d => { d.fx = null; d.fy = null; });
+                simulation.alpha(0.5).restart();
+            });
+            
+            // --- NEW: Zoom to group/category ---
+            function focusOnGroup(groupName) {
+                const nodesInGroup = graphData.nodes.filter(n => n.group === groupName && Number.isFinite(n.x) && Number.isFinite(n.y));
+                if (nodesInGroup.length === 0) return;
+
+                let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+                nodesInGroup.forEach(n => {
+                    if (n.x < minX) minX = n.x;
+                    if (n.x > maxX) maxX = n.x;
+                    if (n.y < minY) minY = n.y;
+                    if (n.y > maxY) maxY = n.y;
+                });
+
+                const bboxWidth = Math.max(1, maxX - minX);
+                const bboxHeight = Math.max(1, maxY - minY);
+                const padding = 80; // extra space around the group
+
+                const scaleX = width / (bboxWidth + padding);
+                const scaleY = height / (bboxHeight + padding);
+                const desiredScale = Math.min(8, Math.max(0.1, 0.9 * Math.min(scaleX, scaleY)));
+
+                const centerX = (minX + maxX) / 2;
+                const centerY = (minY + maxY) / 2;
+
+                // With centered viewBox, (0,0) is at center; just scale and translate
+                const transform = d3.zoomIdentity
+                    .scale(desiredScale)
+                    .translate(-centerX, -centerY);
+
+                svg.transition().duration(750).call(zoom.transform, transform);
+            }
+
+            // Wire legend clicks to focus on group
+            legendContainer.querySelectorAll('[data-group]').forEach(el => {
+                el.addEventListener('click', () => {
+                    const groupName = el.getAttribute('data-group');
+                    focusOnGroup(groupName);
+                });
+            });
+            
+            function dragstarted(event) { if (!event.active) simulation.alphaTarget(0.3).restart(); event.subject.fx = event.subject.x; event.subject.fy = event.subject.y; }
+            function dragged(event) { event.subject.fx = event.x; event.subject.fy = event.y; }
+            function dragended(event) { if (!event.active) simulation.alphaTarget(0); }
+            window.onresize = () => {
+                width = container.clientWidth;
+                height = container.clientHeight;
+                svg.attr("width", width).attr("height", height).attr("viewBox", [-width / 2, -height / 2, width, height]);
+            };
+        }
+
+        initializeGraph();
+    });
+    </script>
+</body>
+</html>

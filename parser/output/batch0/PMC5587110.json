@@ -1,0 +1,402 @@
+{
+    "source_metadata": {
+        "doi": "10.1371/journal.pone.0183480",
+        "title": "Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station",
+        "abstract": "The International Space Station (ISS) National Laboratory is dedicated to studying the effects of space on life and physical systems, and to developing new science and technologies for space exploration. A key aspect of achieving these goals is to operate the ISS National Lab more like an Earth-based laboratory, conducting complex end-to-end experimentation, not limited to simple microgravity exposure. Towards that end NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit. This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler. Here we describe the results from the WetLab-2 validation experiments conducted in microgravity during ISS increment 47/SPX-8. Specifically, quantitative PCR was performed on a concentration series of DNA calibration standards, and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue. Cycle threshold (Ct) values and PCR efficiencies obtained on-orbit from DNA standards were similar to Earth (1 g) controls. Also, on-orbit multiplex analysis of gene expression from bacterial cells and mammalian tissue RNA samples was successfully conducted in about 3 h, with data transmitted within 2 h of experiment completion. Thermal cycling in microgravity resulted in the trapping of gas bubbles inside septa cap assay tubes, causing small but measurable increases in Ct curve noise and variability. Bubble formation was successfully suppressed in a rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes and reduce gas release during heating cycles. The WetLab-2 facility now provides a novel operational on-orbit research capability for molecular biology and demonstrates the feasibility of more complex wet bench experiments in the ISS National Lab environment.",
+        "publicationDate": "September 6, 2017",
+        "journal": "PLOS ONE",
+        "keywords": [
+            "Microgravity",
+            "RNA isolation",
+            "Quantitative real-time PCR",
+            "Gene expression",
+            "International Space Station",
+            "WetLab-2",
+            "Molecular biology",
+            "Space exploration",
+            "Escherichia coli",
+            "Mouse liver tissue",
+            "Gas bubbles",
+            "TaqMan assays"
+        ],
+        "sourceUrl": "https://doi.org/10.1371/journal.pone.0183480"
+    },
+    "authorship": [
+        {
+            "name": "Macarena Parra",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America; Universities Space Research Association, Mountain View, California, United States of America; Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, California, United States of America; Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jimmy Jung",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Travis D. Boone",
+            "institution": "Office of the Director, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Luan Tran",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Elizabeth A. Blaber",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; Universities Space Research Association, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Mark Brown",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Matthew Chin",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Tori Chinn",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jacob Cohen",
+            "institution": "NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Robert Doebler",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Dzung Hoang",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Elizabeth Hyde",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Matthew Lera",
+            "institution": "KBRWyle, Mountain View, California, United States of America; Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Louie T. Luzod",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Mark Mallinson",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Oana Marcu",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Youssef Mohamedaly",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Antonio J. Ricco",
+            "institution": "Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America; Stanford University, Palo Alto, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Kathleen Rubins",
+            "institution": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Gregory D. Sgarlato",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Rafael O. Talavera",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Peter Tong",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Eddie Uribe",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jeffrey Williams",
+            "institution": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Diana Wu",
+            "institution": "KBRWyle, Mountain View, California, United States of America; Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Rukhsana Yousuf",
+            "institution": "",
+            "orcid": null
+        },
+        {
+            "name": "Charles S. Richey",
+            "institution": "",
+            "orcid": null
+        },
+        {
+            "name": "Julie Schonfeld",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Eduardo A. C. Almeida",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "wetlab_2_system",
+                "name": "WetLab-2 System",
+                "label": "System"
+            },
+            {
+                "id": "rna_isolation",
+                "name": "RNA Isolation",
+                "label": "Process"
+            },
+            {
+                "id": "rt_qpcr",
+                "name": "RT-qPCR",
+                "label": "Method"
+            },
+            {
+                "id": "gene_expression_analysis",
+                "name": "Gene Expression Analysis",
+                "label": "Analysis"
+            },
+            {
+                "id": "international_space_station",
+                "name": "International Space Station (ISS)",
+                "label": "Location"
+            },
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Condition"
+            },
+            {
+                "id": "escherichia_coli",
+                "name": "Escherichia coli",
+                "label": "Organism"
+            },
+            {
+                "id": "mouse_liver_tissue",
+                "name": "Mouse Liver Tissue",
+                "label": "Biological Sample"
+            },
+            {
+                "id": "dna_calibration_standards",
+                "name": "DNA Calibration Standards",
+                "label": "Reagent"
+            },
+            {
+                "id": "smartcycler",
+                "name": "SmartCycler",
+                "label": "Instrument"
+            },
+            {
+                "id": "sample_preparation_module_spm",
+                "name": "Sample Preparation Module (SPM)",
+                "label": "Module"
+            },
+            {
+                "id": "gas_bubbles",
+                "name": "Gas Bubbles",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "standard_caps",
+                "name": "Standard Caps",
+                "label": "Component"
+            },
+            {
+                "id": "taqman_assays",
+                "name": "TaqMan Assays",
+                "label": "Assay"
+            },
+            {
+                "id": "centrifuge",
+                "name": "Centrifuge",
+                "label": "Instrument"
+            },
+            {
+                "id": "dna",
+                "name": "DNA",
+                "label": "Molecule"
+            },
+            {
+                "id": "rna",
+                "name": "RNA",
+                "label": "Molecule"
+            },
+            {
+                "id": "molecular_biology",
+                "name": "Molecular Biology",
+                "label": "Field"
+            },
+            {
+                "id": "fluid_flow",
+                "name": "Fluid Flow",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "hydrostatic_pressure",
+                "name": "Hydrostatic Pressure",
+                "label": "Phenomenon"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "rna_isolation",
+                "type": "DEVELOPED_FOR",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            },
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "rt_qpcr",
+                "type": "DEVELOPED_FOR",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            },
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "microgravity",
+                "type": "DESIGNED_TO_OPERATE_IN",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity..."
+            },
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "sample_preparation_module_spm",
+                "type": "INCLUDES",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+            },
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "smartcycler",
+                "type": "INCLUDES",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+            },
+            {
+                "source_id": "international_space_station",
+                "target_id": "wetlab_2_system",
+                "type": "HOSTS",
+                "context": "Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station."
+            },
+            {
+                "source_id": "rt_qpcr",
+                "target_id": "dna_calibration_standards",
+                "type": "PERFORMED_ON",
+                "context": "Specifically, quantitative PCR was performed on a concentration series of DNA calibration standards..."
+            },
+            {
+                "source_id": "rna",
+                "target_id": "escherichia_coli",
+                "type": "EXTRACTED_FROM",
+                "context": "...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rna",
+                "target_id": "mouse_liver_tissue",
+                "type": "EXTRACTED_FROM",
+                "context": "...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rt_qpcr",
+                "target_id": "rna",
+                "type": "USES",
+                "context": "...Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "gas_bubbles",
+                "type": "CAUSES",
+                "context": "Thermal cycling in microgravity resulted in the trapping of gas bubbles inside septa cap assay tubes..."
+            },
+            {
+                "source_id": "gas_bubbles",
+                "target_id": "rt_qpcr",
+                "type": "CAUSES",
+                "context": "...causing small but measurable increases in Ct curve noise and variability."
+            },
+            {
+                "source_id": "standard_caps",
+                "target_id": "gas_bubbles",
+                "type": "MITIGATES",
+                "context": "Bubble formation was successfully suppressed in a rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes and reduce gas release during heating cycles."
+            },
+            {
+                "source_id": "sample_preparation_module_spm",
+                "target_id": "rna_isolation",
+                "type": "PERFORMS",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module... for RNA isolation"
+            },
+            {
+                "source_id": "rna_isolation",
+                "target_id": "escherichia_coli",
+                "type": "PROCESSES",
+                "context": "...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rna_isolation",
+                "target_id": "mouse_liver_tissue",
+                "type": "PROCESSES",
+                "context": "...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "fluid_flow",
+                "type": "AFFECTS",
+                "context": "...its ability to function in microgravity, with altered fluid flow, hydrostatic pressure, convection, and surface tension conditions of space..."
+            },
+            {
+                "source_id": "taqman_assays",
+                "target_id": "rt_qpcr",
+                "type": "USED_IN",
+                "context": "...RT-qPCR gene expression analysis using fluorescent TaqMan probes."
+            },
+            {
+                "source_id": "wetlab_2_system",
+                "target_id": "molecular_biology",
+                "type": "FACILITATES",
+                "context": "The WetLab-2 facility now provides a novel operational on-orbit research capability for molecular biology..."
+            },
+            {
+                "source_id": "gene_expression_analysis",
+                "target_id": "rt_qpcr",
+                "type": "USES",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "null",
+        "extraction_timestamp": "2024-05-23T10:30:00Z",
+        "ai_model_version": "1.0"
+    }
+}

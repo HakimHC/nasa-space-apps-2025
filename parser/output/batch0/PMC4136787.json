@@ -1,0 +1,317 @@
+{
+    "source_metadata": {
+        "doi": "10.1371/journal.pone.0104830",
+        "title": "Mice in Bion-M 1 Space Mission: Training and Selection",
+        "abstract": "After a 16-year hiatus, Russia has resumed its program of biomedical research in space, with the successful 30-day flight of the Bion-M 1 biosatellite (April 19-May 19, 2013). The principal species for biomedical research in this project was the mouse. This paper presents an overview of the scientific goals, the experimental design and the mouse training/selection program. The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity. The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study. Male C57/BL6 mice group housed in space habitats were flown aboard the Bion-M 1 biosatellite, or remained on ground in the control experiment that replicated environmental and housing conditions in the spacecraft. Vivarium control groups were used to account for housing effects and possible seasonal differences. Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet. The measures taken to co-adapt aggressive male mice in housing groups and the peculiarities of \"space\" paste food are described. The training program for mice designated for in vivo studies was broader and included behavioral/functional test battery and continuous behavioral measurements in the home-cage. The results of the preliminary tests were used for the selection of homogenous groups. After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity. The outcomes of the training program for the mice welfare are discussed. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research.",
+        "publicationDate": "2014-08-18",
+        "journal": "PLOS ONE",
+        "keywords": [
+            "space biomedical research",
+            "Bion-M 1 biosatellite",
+            "mice",
+            "microgravity",
+            "physiological adaptation",
+            "training program",
+            "animal welfare"
+        ],
+        "sourceUrl": "https://doi.org/10.1371/journal.pone.0104830"
+    },
+    "authorship": [
+        {
+            "name": "Alexander Andreev-Andrievskiy",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Anfisa Popova",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Richard Boyle",
+            "institution": "Bio-Visualization, Imaging and Simulation Technology Center (BioVIS), NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Jeffrey Alberts",
+            "institution": "Indiana University, Department of Psychological and Brain Sciences",
+            "orcid": null
+        },
+        {
+            "name": "Boris Shenkman",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Olga Vinogradova",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Oleg Dolgov",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Konstantin Anokhin",
+            "institution": "Anokhin Institute of Normal Physiology, Russian Academy of Medical Sciences; Kurchatov NBIC-center, National Research Centre \"Kurchatov Institute\"",
+            "orcid": null
+        },
+        {
+            "name": "Darya Tsvirkun",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Pavel Soldatov",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Tatyana Nemirovskaya",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Eugeniy Ilyin",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Vladimir Sychev",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "bion_m_1_biosatellite",
+                "name": "Bion-M 1 biosatellite",
+                "label": "Spacecraft"
+            },
+            {
+                "id": "russia_space_biomedical_research",
+                "name": "Russia's space biomedical research program",
+                "label": "Program"
+            },
+            {
+                "id": "mice",
+                "name": "Mice",
+                "label": "Animal Model"
+            },
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Condition"
+            },
+            {
+                "id": "physiological_adaptation",
+                "name": "Physiological systems adaptation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "training_program",
+                "name": "Training program",
+                "label": "Methodology"
+            },
+            {
+                "id": "mouse_selection",
+                "name": "Mouse selection program",
+                "label": "Methodology"
+            },
+            {
+                "id": "in_vivo_measurements",
+                "name": "In vivo measurements",
+                "label": "Methodology"
+            },
+            {
+                "id": "in_vitro_studies",
+                "name": "In vitro studies",
+                "label": "Methodology"
+            },
+            {
+                "id": "control_experiment",
+                "name": "Control experiment",
+                "label": "Experiment"
+            },
+            {
+                "id": "housing_conditions",
+                "name": "Housing conditions",
+                "label": "Environmental Factor"
+            },
+            {
+                "id": "paste_food_diet",
+                "name": "Paste food diet",
+                "label": "Diet"
+            },
+            {
+                "id": "biomedical_studies",
+                "name": "Biomedical studies",
+                "label": "Research Area"
+            },
+            {
+                "id": "disadaptation_earth_gravity",
+                "name": "Disadaptation to Earth's gravity",
+                "label": "Biological Response"
+            },
+            {
+                "id": "telemetry_probes",
+                "name": "Telemetry probes",
+                "label": "Device"
+            },
+            {
+                "id": "open_field_test",
+                "name": "Open field test",
+                "label": "Behavioral Test"
+            },
+            {
+                "id": "behavioral_activity",
+                "name": "Behavioral activity",
+                "label": "Biological Measurement"
+            },
+            {
+                "id": "hardware_malfunction",
+                "name": "Hardware malfunction",
+                "label": "System Failure"
+            },
+            {
+                "id": "food_distribution_system",
+                "name": "Food distribution system",
+                "label": "System Component"
+            },
+            {
+                "id": "sensorimotor_systems",
+                "name": "Sensorimotor systems",
+                "label": "Biological System"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "russia_space_biomedical_research",
+                "target_id": "bion_m_1_biosatellite",
+                "type": "RESUMED_WITH",
+                "context": "After a 16-year hiatus, Russia has resumed its program of biomedical research in space, with the successful 30-day flight of the Bion-M 1 biosatellite (April 19-May 19, 2013)."
+            },
+            {
+                "source_id": "bion_m_1_biosatellite",
+                "target_id": "mice",
+                "type": "USED_ANIMAL_MODEL",
+                "context": "The principal species for biomedical research in this project was the mouse."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "microgravity",
+                "type": "EXPOSED_TO",
+                "context": "The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "physiological_adaptation",
+                "type": "CAUSES",
+                "context": "The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "training_program",
+                "type": "UNDERWENT",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training_program",
+                "target_id": "housing_conditions",
+                "type": "INCLUDED",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training_program",
+                "target_id": "paste_food_diet",
+                "type": "INCLUDED",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training_program",
+                "target_id": "mouse_selection",
+                "type": "FACILITATED",
+                "context": "The results of the preliminary tests were used for the selection of homogenous groups."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "disadaptation_earth_gravity",
+                "type": "DISPLAYED",
+                "context": "After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity."
+            },
+            {
+                "source_id": "training_program",
+                "target_id": "biomedical_studies",
+                "type": "ENABLED",
+                "context": "We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research."
+            },
+            {
+                "source_id": "in_vivo_measurements",
+                "target_id": "biomedical_studies",
+                "type": "USED_IN",
+                "context": "The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+            },
+            {
+                "source_id": "in_vitro_studies",
+                "target_id": "biomedical_studies",
+                "type": "USED_IN",
+                "context": "The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+            },
+            {
+                "source_id": "telemetry_probes",
+                "target_id": "in_vivo_measurements",
+                "type": "USED_FOR",
+                "context": "Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA)."
+            },
+            {
+                "source_id": "open_field_test",
+                "target_id": "behavioral_activity",
+                "type": "ASSESSED",
+                "context": "The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus)."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "behavioral_activity",
+                "type": "AFFECTS",
+                "context": "The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals."
+            },
+            {
+                "source_id": "hardware_malfunction",
+                "target_id": "mice",
+                "type": "CAUSED_LOSS_OF_LIFE",
+                "context": "It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system."
+            },
+            {
+                "source_id": "food_distribution_system",
+                "target_id": "hardware_malfunction",
+                "type": "EXAMPLE_OF",
+                "context": "It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "sensorimotor_systems",
+                "type": "AFFECTS",
+                "context": "The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals."
+            },
+            {
+                "source_id": "housing_conditions",
+                "target_id": "aggression",
+                "type": "INFLUENCES",
+                "context": "Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]."
+            },
+            {
+                "source_id": "training_program",
+                "target_id": "aggression",
+                "type": "REDUCED",
+                "context": "To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Mice_in_Bion-M_1_Space_Mission.pdf",
+        "extraction_timestamp": "2024-05-16T12:00:00Z",
+        "ai_model_version": "v1.0"
+    }
+}

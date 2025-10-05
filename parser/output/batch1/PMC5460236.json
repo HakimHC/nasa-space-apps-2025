@@ -1,0 +1,285 @@
+{
+    "source_metadata": {
+        "doi": "10.1038/s41526-016-0002-8",
+        "title": "From the bench to exploration medicine: NASA life sciences translational research for human exploration and habitation missions",
+        "abstract": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts. In this paper, we strongly advocate for translational research at NASA, provide recent examples of NASA sponsored early-stage translational research, and discuss options for a path forward. Our overall objective is to help in stimulating a collaborative research across multiple disciplines and entities that, working together, will more effectively and more rapidly achieve NASA's goals for human spaceflight.",
+        "publicationDate": "2017-01-12",
+        "journal": "npj Microgravity",
+        "keywords": [
+            "NASA",
+            "Space Biology Program",
+            "Human Research Program",
+            "Translational Research",
+            "Human Spaceflight",
+            "Space Medicine",
+            "Microgravity",
+            "Space Radiation",
+            "Crew Health",
+            "Countermeasures"
+        ],
+        "sourceUrl": "https://doi.org/10.1038/s41526-016-0002-8"
+    },
+    "authorship": [
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "April E. Ronca",
+            "institution": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA, USA; Wake Forest School of Medicine, Winston-Salem, NC, USA",
+            "orcid": null
+        },
+        {
+            "name": "Richard C. Mains",
+            "institution": "Mains Associates, Berkeley, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Mark J. Shelhamer",
+            "institution": "Human Research Program, NASA Johnson Space Center, Houston, TX, USA",
+            "orcid": null
+        },
+        {
+            "name": "Jeffrey D. Smith",
+            "institution": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Thomas J. Goodwin",
+            "institution": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "nasa",
+                "name": "NASA",
+                "label": "Organization"
+            },
+            {
+                "id": "space_biology_program",
+                "name": "Space Biology Program",
+                "label": "Program"
+            },
+            {
+                "id": "human_research_program",
+                "name": "Human Research Program",
+                "label": "Program"
+            },
+            {
+                "id": "translational_research",
+                "name": "Translational Research",
+                "label": "ResearchArea"
+            },
+            {
+                "id": "human_exploration",
+                "name": "Human Exploration",
+                "label": "Activity"
+            },
+            {
+                "id": "international_space_station",
+                "name": "International Space Station",
+                "label": "Infrastructure"
+            },
+            {
+                "id": "exploration_class_missions",
+                "name": "Exploration Class Missions",
+                "label": "Mission"
+            },
+            {
+                "id": "crew_health",
+                "name": "Crew Health",
+                "label": "HealthAspect"
+            },
+            {
+                "id": "countermeasures",
+                "name": "Countermeasures",
+                "label": "Solution"
+            },
+            {
+                "id": "spaceflight_environment",
+                "name": "Spaceflight Environment",
+                "label": "Environment"
+            },
+            {
+                "id": "national_institutes_of_health",
+                "name": "National Institutes of Health",
+                "label": "Organization"
+            },
+            {
+                "id": "space_life_and_physical_sciences_research_applications_division",
+                "name": "Space Life and Physical Sciences Research & Applications Division (SLPSRA)",
+                "label": "Division"
+            },
+            {
+                "id": "human_research_roadmap",
+                "name": "Human Research Roadmap",
+                "label": "Document"
+            },
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Condition"
+            },
+            {
+                "id": "space_radiation",
+                "name": "Space Radiation",
+                "label": "Condition"
+            },
+            {
+                "id": "immune_response",
+                "name": "Immune Response",
+                "label": "BiologicalProcess"
+            },
+            {
+                "id": "oxidative_stress",
+                "name": "Oxidative Stress",
+                "label": "BiologicalProcess"
+            },
+            {
+                "id": "visual_impairment",
+                "name": "Visual Impairment",
+                "label": "HealthCondition"
+            },
+            {
+                "id": "microbe_host_interactions",
+                "name": "Microbe-Host Interactions",
+                "label": "BiologicalProcess"
+            },
+            {
+                "id": "human_spaceflight",
+                "name": "Human Spaceflight",
+                "label": "Activity"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "nasa",
+                "target_id": "translational_research",
+                "type": "COORDINATES",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "space_biology_program",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "human_research_program",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "translational_research",
+                "target_id": "human_exploration",
+                "type": "SUPPORTS",
+                "context": "Our overall objective is to help in stimulating a collaborative research across multiple disciplines and entities that, working together, will more effectively and more rapidly achieve NASA's goals for human spaceflight."
+            },
+            {
+                "source_id": "international_space_station",
+                "target_id": "exploration_class_missions",
+                "type": "FACILITATES",
+                "context": "With the International Space Station (ISS) available for research and habitation for the next decade, there is now a precious opportunity to significantly advance the contributions of space life sciences and space medicine toward enabling the Exploration Class missions (that is, human missions beyond low-Earth orbit)."
+            },
+            {
+                "source_id": "exploration_class_missions",
+                "target_id": "crew_health",
+                "type": "POSES_RISKS_TO",
+                "context": "Such missions are currently burdened with significant anticipated crew health and safety challenges."
+            },
+            {
+                "source_id": "translational_research",
+                "target_id": "countermeasures",
+                "type": "DEVELOPS",
+                "context": "Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body."
+            },
+            {
+                "source_id": "countermeasures",
+                "target_id": "spaceflight_environment",
+                "type": "MITIGATES",
+                "context": "Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body."
+            },
+            {
+                "source_id": "national_institutes_of_health",
+                "target_id": "translational_research",
+                "type": "PIONEERED",
+                "context": "NIH has pioneered the translational research challenge since about 2003."
+            },
+            {
+                "source_id": "space_life_and_physical_sciences_research_applications_division",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "In 2011, the Space Life and Physical Science Research & Applications Division was established within NASA's Human Exploration and Operations Mission Directorate."
+            },
+            {
+                "source_id": "human_research_program",
+                "target_id": "space_life_and_physical_sciences_research_applications_division",
+                "type": "PART_OF",
+                "context": "Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2)."
+            },
+            {
+                "source_id": "space_biology_program",
+                "target_id": "space_life_and_physical_sciences_research_applications_division",
+                "type": "PART_OF",
+                "context": "Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2)."
+            },
+            {
+                "source_id": "human_research_program",
+                "target_id": "human_research_roadmap",
+                "type": "CREATES",
+                "context": "HRP created and maintains a dynamic Human Research Roadmap that defines known risks, mitigation capabilities, current knowledge gaps, and concepts for future work regarding astronaut health, performance, and safety."
+            },
+            {
+                "source_id": "spaceflight_environment",
+                "target_id": "microgravity",
+                "type": "CAUSES",
+                "context": "Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+            },
+            {
+                "source_id": "spaceflight_environment",
+                "target_id": "space_radiation",
+                "type": "CAUSES",
+                "context": "Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+            },
+            {
+                "source_id": "spaceflight_environment",
+                "target_id": "immune_response",
+                "type": "AFFECTS",
+                "context": "The immune system is constantly adapting and is particularly responsive to unique environments such as those in spaceflight, especially for exposures of the long durations required by exploration missions beyond LEO."
+            },
+            {
+                "source_id": "spaceflight_environment",
+                "target_id": "oxidative_stress",
+                "type": "LEADS_TO",
+                "context": "The novel environmental conditions of spaceflight, and their combination, may affect both the generation and safe processing of reactive oxygen or nitrogen species."
+            },
+            {
+                "source_id": "human_spaceflight",
+                "target_id": "visual_impairement",
+                "type": "CAUSES",
+                "context": "During and after long-duration spaceflights, some astronauts have reported noticeable, persistent VIs accompanied by ophthalmic changes including globe flattening, choroidal folds, optic-disc edema, and optic-nerve kinking."
+            },
+            {
+                "source_id": "spaceflight_environment",
+                "target_id": "microbe_host_interactions",
+                "type": "CAUSES_CHANGES_IN",
+                "context": "Spaceflight experiments have demonstrated unique and heterogeneous microbial responses in spaceflight ecosystems and cultures..."
+            },
+            {
+                "source_id": "translational_research",
+                "target_id": "immune_response",
+                "type": "ADDRESSES",
+                "context": "We chose just four examples, profiled below, to demonstrate the value of translational research in addressing four specific risks identified by NASA for astronaut health and safety: immune response, microbe-host interactions, oxidative stress and damage, and visual impairment (VI) syndrome."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Alwood-2017-From_the_bench_to_exploration_medicine.pdf",
+        "extraction_timestamp": "2024-05-16T12:00:00Z",
+        "ai_model_version": "v1.0"
+    }
+}

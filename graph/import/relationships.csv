@@ -1,0 +1,471 @@
+:START_ID,:END_ID,type:TYPE,context
+ionizing-radiation,bone-embrittlement,CAUSES,"Bone can become brittle when exposed to ionizing radiation across a wide range of clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to sterilization (~35,000 Gy). "
+ionizing-radiation,collagen,AFFECTS,"While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+collagen-fragmentation,non-enzymatic-collagen-crosslinking,ASSOCIATED_WITH,"While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+ex-vivo-experiment,mouse-vertebrae,USED_FOR,"To better understand the effects of radiation on the bone material without cellular activity, we conducted an ex vivo x-ray radiation experiment on excised mouse lumbar vertebrae."
+ex-vivo-experiment,collagen-fragmentation,MEASURED_BY,"Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+ex-vivo-experiment,non-enzymatic-collagen-crosslinking,MEASURED_BY,"Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+ex-vivo-experiment,bone-mechanical-properties,MEASURED_BY,"Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+collagen-fragmentation,bone-mechanical-properties,ASSOCIATED_WITH,We found that the group differences for mechanical properties were more consistent with those for collagen fragmentation than for non-enzymatic collagen crosslinking.
+radiation-dose,monotonic-strength,DECREASES,"Monotonic strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 73% respectively, (p < 0.001) but at 50 and 1,000 Gy was not different than the control."
+radiation-dose,collagen-fragmentation,CAUSES,"Consistent with those trends, collagen fragmentation only occurred at 17,000 and 35,000 Gy."
+ionizing-radiation,fracture-risk,INCREASES,"While these high-dose applications are critical for overall patient health and safety, high levels of ionizing radiation exposure have been shown to increase risk of fracture [6,7]."
+radiolysis-of-water,non-enzymatic-collagen-crosslinking,CAUSES,"Second, collagen molecules can be non-enzymatically crosslinked when radiolysis of water molecules creates free radicals, which cause inter- and intra- molecular bonds within collagen chains."
+collagen-fragmentation,bone-mechanical-properties,CAUSES,We conclude that the reductions in bone compressive monotonic strength and fatigue life due to ex vivo ionizing radiation are more likely caused by fragmentation of the collagen backbone than any increases in non-enzymatic collagen crosslinks.
+ionizing-radiation,strain,DECREASES,"For monotonic compression testing, the vertebral strength, ultimate strain, and work-to-fracture were lower than the control group for radiation exposures of 17,000 and 35,000 Gy but were not different than the control group for exposures of 50 and 1,000 Gy."
+ionizing-radiation,non-enzymatic-collagen-crosslinking,INCREASES,"The relative amount of non-enzymatic collagen crosslinks (fluorescent AGEs) was greater for all radiation groups by nearly twofold, and increased in a dose-dependent manner: by 67%, 95%, 96%, and 108% for 50, 1,000, 17,000 and 35,000 Gy, respectively, compared to the control (42.2 ± 2.3 ng quinine / mg collagen; p<0.001, Figure 2)."
+non-enzymatic-collagen-crosslinking,bone-mechanical-properties,NOT_ASSOCIATED_WITH,"Thus, our results suggest that the fragmentation of collagen — and not the accumulation of non-enzymatic collagen crosslinks was the primary molecular mechanism that caused the observed reductions in mechanical properties in whole bones exposed to ionizing radiation. While the relative amount of non-enzymatic collagen crosslinks was greater for all radiation groups compared to the control, the increase in crosslinks measured at lower doses (50 and 1,000 Gy) did not coincide with the observed reduction in mechanical strength (Figure 4)."
+ionizing-radiation,fatigue-life,DECREASES,"In accordance with previous investigations of cortical bone, we observed a reduction in both monotonic and fatigue properties at a dose equivalent to nominal allograft sterilization of ~30,000 ± 5,000 Gy [10,15,20,37–39], and a reduction of monotonic strength at 17,000 Gy [11]."
+radioprotectants,collagen-fragmentation,AFFECTS,Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10].
+radioprotectants,bone-mechanical-properties,REGULATES,Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10].
+bone-allografts-sterilization,cellular-activity,NOT_ASSOCIATED_WITH,"For applications of allograft sterilization, which are only conducted ex vivo, excluding cellular effects is appropriate."
+radiotherapy,cellular-activity,ASSOCIATED_WITH,"However, for in vivo applications of radiation therapy, there can be cellular-driven changes,"
+ionizing-radiation,cyclic-mechanical-properties,DECREASES,"However, our supplemental findings suggest collagen fragmentation and associated loss of cyclic mechanical properties can begin with a dose as low as 5,000 Gy (see Appendix)."
+radiation-dose,bone-allografts-sterilization,USED_FOR,"A dose of 11,000 Gy has been proposed as a safe sterilization dose for allografts [59],"
+space-radiation,skeletal-health,INCREASES,"Space radiation may pose a risk to skeletal health during subsequent aging. Structural degradation and oxidative stress following exposure to space radiation potentially endangers skeletal health of astronauts, both during the mission and later in life."
+ionizing-radiation,bone-remodeling,ACTIVATES,"Irradiation acutely stimulates bone remodeling in mice, although the long-term influence of space radiation on bone-forming potential (osteoblastogenesis) and possible adaptive mechanisms are not well understood."
+ionizing-radiation,osteoblastogenesis,DECREASES,"We hypothesized that ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, with low doses capable of modulating expression of redox-related genes."
+high-let-56fe-ions,cancellous-bone-volume-total-volume,DECREASES,"As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+low-let-protons,cancellous-bone-volume-total-volume,DECREASES,"As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+high-let-56fe-ions,osteoblastogenesis,INHIBITS,"56Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 1 year post-IR). We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+high-let-56fe-ions,catalase,INCREASES,"After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+high-let-56fe-ions,gadd45,INCREASES,"After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+superoxide-dismutase-sod,osteoprogenitors,REGULATES,"The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs γ) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+low-let-137cs-gamma-radiation,osteoprogenitors,CAUSES,"The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs γ) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+high-let-56fe-ions,bone-loss,CAUSES,"In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis. We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+low-let-protons,bone-loss,CAUSES,"In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+high-let-56fe-ions,redox-related-genes,INCREASES,"In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis. We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+redox-related-genes,bone-loss,ASSOCIATED_WITH,"We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+oxidative-stress,skeletal-health,INCREASES,"Structural degradation and oxidative stress following exposure to space radiation potentially endangers skeletal health of astronauts, both during the mission and later in life."
+high-let-56fe-ions,mineralized-nodules,DECREASES,"After quantifying the nodule area, irradiation with 56Fe (200 cGy) tended to cause a –91% decrement (p = 0.06, Figure 4A,B) in the mineralization area (median) as compared to sham-irradiated controls."
+high-let-56fe-ions,alpl,DECREASES,"Radiation exposure did not modify expression levels for most of the genes analyzed during the mineralization phase (Table 2), although a high dose of 56Fe (200 cGy) tended to decrease expression of the osteoblast differentiation gene Alpl by -60% (p = 0.12), Figure 4C."
+high-let-56fe-ions,cuznsod,INCREASES,"Additionally, a low dose of 56Fe (10 cGy) increased the expression of the antioxidant gene CuZnSOD (+90%) as compared to sham-controls, whereas proton exposure did not modify expression levels for any of the genes assayed [23]."
+nasa,translational-research,REGULATES,NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts.
+space-biology-program,nasa,PART_OF,NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts. Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2).
+human-research-program,nasa,PART_OF,NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts.
+translational-research,human-exploration,ASSOCIATED_WITH,"Our overall objective is to help in stimulating a collaborative research across multiple disciplines and entities that, working together, will more effectively and more rapidly achieve NASA's goals for human spaceflight."
+international-space-station,exploration-class-missions,ASSOCIATED_WITH,"With the International Space Station (ISS) available for research and habitation for the next decade, there is now a precious opportunity to significantly advance the contributions of space life sciences and space medicine toward enabling the Exploration Class missions (that is, human missions beyond low-Earth orbit)."
+exploration-class-missions,crew-health,INCREASES,Such missions are currently burdened with significant anticipated crew health and safety challenges.
+translational-research,countermeasures,PRODUCES,Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body.
+countermeasures,spaceflight-environment,DECREASES,Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body.
+national-institutes-of-health,translational-research,ASSOCIATED_WITH,NIH has pioneered the translational research challenge since about 2003.
+space-life-and-physical-sciences-research-applications-division,nasa,PART_OF,"In 2011, the Space Life and Physical Science Research & Applications Division was established within NASA's Human Exploration and Operations Mission Directorate."
+human-research-program,space-life-and-physical-sciences-research-applications-division,PART_OF,Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2).
+space-biology-program,space-life-and-physical-sciences-research-applications-division,PART_OF,Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2).
+human-research-program,human-research-roadmap,PRODUCES,"HRP created and maintains a dynamic Human Research Roadmap that defines known risks, mitigation capabilities, current knowledge gaps, and concepts for future work regarding astronaut health, performance, and safety."
+spaceflight-environment,microgravity,CAUSES,"Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+spaceflight-environment,space-radiation,CAUSES,"Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+spaceflight-environment,immune-response,AFFECTS,"The immune system is constantly adapting and is particularly responsive to unique environments such as those in spaceflight, especially for exposures of the long durations required by exploration missions beyond LEO."
+spaceflight-environment,oxidative-stress,CAUSES,"The novel environmental conditions of spaceflight, and their combination, may affect both the generation and safe processing of reactive oxygen or nitrogen species."
+human-exploration,visual-impairment,CAUSES,"During and after long-duration spaceflights, some astronauts have reported noticeable, persistent VIs accompanied by ophthalmic changes including globe flattening, choroidal folds, optic-disc edema, and optic-nerve kinking."
+spaceflight-environment,microbe-host-interactions,AFFECTS,Spaceflight experiments have demonstrated unique and heterogeneous microbial responses in spaceflight ecosystems and cultures...
+translational-research,immune-response,ASSOCIATED_WITH,"We chose just four examples, profiled below, to demonstrate the value of translational research in addressing four specific risks identified by NASA for astronaut health and safety: immune response, microbe-host interactions, oxidative stress and damage, and visual impairment (VI) syndrome."
+spaceflight,cardiovascular-changes,CAUSES,Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading.
+microgravity,cardiovascular-changes,CAUSES,Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading.
+cardiac-deconditioning,trp53,ASSOCIATED_WITH,"Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+cardiac-deconditioning,oxidative-stress,ASSOCIATED_WITH,"Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+myocardial-atrophy,trp53,ASSOCIATED_WITH,"Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+myocardial-atrophy,oxidative-stress,ASSOCIATED_WITH,"Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+spaceflight,cardiac-deconditioning,ASSOCIATED_WITH,"We tested the hypothesis that spaceflight alters the expression of key genes related to stress response pathways, which may contribute to cardiovascular deconditioning during extended spaceflight."
+spaceflight,nfe2l2-nrf2,DECREASES,"Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+spaceflight,nox1,INCREASES,"Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+spaceflight,ptgs2,DECREASES,"Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+spaceflight,cdkn1a-p21,INCREASES,"Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+spaceflight,myc,INCREASES,"Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+spaceflight,tnf,DECREASES,"Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+spaceflight,redox-balance,AFFECTS,"Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+spaceflight,cell-cycle,AFFECTS,"Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+spaceflight,oxidative-stress,ASSOCIATED_WITH,"Thus, spaceflight may contribute to cardiac dysfunction due to oxidative stress."
+spaceflight,myocardial-atrophy,CAUSES,"Both spaceflight and head-down-tilt bed rest, a ground-based model for human spaceflight, can cause reduced plasma volume and left ventricular atrophy [9,10]."
+nox1,oxidative-stress,INCREASES,"Specifically, there was a marked 6.6-fold upregulation in expression of NADPH oxidase 1 (Nox1), suggesting an increase in production of superoxide and/or hydrogen peroxide."
+ptgs2,oxidative-stress,DECREASES,"Additionally, expression of Prostaglandin endoperoxide synthase 2 (Ptgs2), which acts as peroxidase, was downregulated by 3.4-fold."
+spaceflight,txnip,INCREASES,"In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+spaceflight,fancc,DECREASES,"In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+cdkn1a-p21,cell-cycle,INHIBITS,"Specifically, cell cycle inhibitors such as Cdkn1a were up-regulated 6.8-fold while Cdk1 was downregulated 4.1-fold, suggesting diminished growth and proliferation signals in FLT samples compared to GRD."
+trp53,cell-cycle,ASSOCIATED_WITH,DEGs from the Trp53 signaling pathway also formed molecular interaction networks involving cell cycle-related genes and transcription factors.
+oxidative-stress,trp53,ASSOCIATED_WITH,Analysis using String Db revealed potential interactions between the oxidative stress response and Trp53 pathways (Figure 3).
+foxo3,oxidative-stress,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+foxo3,trp53,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+jun,oxidative-stress,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+jun,trp53,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+hif1a,oxidative-stress,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+hif1a,trp53,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+myc,oxidative-stress,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+myc,trp53,ASSOCIATED_WITH,"Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+myc,cardiac-deconditioning,ASSOCIATED_WITH,"Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+cdkn1a-p21,myc,REGULATES,"Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+bone-quality,cyclic-loading,ASSOCIATED_WITH,One potentially important bone quality characteristic is the response of bone to cyclic (repetitive) mechanical loading.
+small-animal-vertebrae,cyclic-loading,ASSOCIATED_WITH,"In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+machine-compliance,cyclic-loading,ASSOCIATED_WITH,"In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+high-precision-method,cyclic-loading,PRODUCES,"Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+high-precision-method,mouse-l5-vertebrae,USED_FOR,"Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+high-precision-method,three-d-printed-support-jigs,USES,The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;
+three-d-printed-support-jigs,plano-parallel-surfaces,ASSOCIATED_WITH,3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;
+high-precision-method,pivotable-loading-platens,USES,pivotable loading platens to ensure uniform contact and loading of specimen surfaces;
+pivotable-loading-platens,plano-parallel-surfaces,REGULATES,pivotable loading platens to ensure uniform contact and loading of specimen surfaces;
+high-precision-method,micro-ct-based-finite-element-analysis,USES,and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens.
+micro-ct-based-finite-element-analysis,stiffness,MEASURED_BY,specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens.
+micro-ct-based-finite-element-analysis,applied-force,REGULATES,specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens.
+applied-force,strain,REGULATES,specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens.
+high-precision-method,fatigue-life,MEASURED_BY,"To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+high-precision-method,kexp-method,ASSOCIATED_WITH,"To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+high-precision-method,fmax-method,ASSOCIATED_WITH,"To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+high-precision-method,mechanical-behavior-scatter,DECREASES,We found reduced scatter of the mechanical behavior for this new method compared to the literature methods.
+high-precision-method,statistical-power,ENHANCES,"Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae. This technique should help optimize statistical power in animal experiments, thus improving the ability of researchers to detect mechanically relevant changes in bone quality due to aging, disease, or treatment, particularly for any situation in which samples sizes are limited in number."
+strain,fatigue-life,AFFECTS,"In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01)."
+high-precision-method,bone-quality,ENHANCES,The improved precision for this new method for biomechanical testing of small-animal vertebrae may help elucidate aspects of bone quality.
+diseases,fracture-risk,INCREASES,"A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+bone-quality,fracture-risk,AFFECTS,"A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+diseases,mechanical-behavior-scatter,CAUSES,"That is, these diseases may result in detrimental changes to mechanical behavior that are not directly associated with reductions in bone mass."
+cyclic-loading,bone-quality,MEASURED_BY,"In addition, the response of bone to cyclic (repetitive) loading may be important for bone quality assessment if such loading produces unique failure mechanisms"
+cyclic-loading,statistical-power,DECREASES,"Furthermore, for cyclic loading, loss of test specimens during the experiment and the substantial variation in cyclic-loading responses both serve to reduce statistical power"
+high-precision-method,applied-force,USES,"We used a force-control loading protocol, which allows both creep and damage to occur during cyclic loading."
+strain,cyclic-loading,REGULATES,"However, since the cyclic loading response of bone appears to be determined by the magnitude of the applied strain (as opposed to the magnitude of stress)"
+high-precision-method,reproducible-measurements,CAUSES,"Our new method for cyclic loading of small-animal vertebrae yielded highly reproducible measurements of fatigue life and was successful, in part, by effectively controlling for the nominal level of strain applied to these tiny bone specimens."
+kexp-method,fatigue-life,CAUSES,"The KEXP method was similar to their method, which produced standard deviations in fatigue life (reported as ""time-to-failure"") up to the same magnitude as the mean value."
+three-d-printed-support-jigs,statistical-power,ENHANCES,"Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+pivotable-loading-platens,statistical-power,ENHANCES,"Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+machine-compliance,stiffness,AFFECTS,"However, experimentally measuring stiffness for any bone is challenging due to different types of machine compliance errors, which can introduce both fixed and random errors"
+plano-parallel-surfaces,stiffness,AFFECTS,This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life.
+plano-parallel-surfaces,fatigue-life,AFFECTS,This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life.
+mouse-vertebrae,c57bl6-j-mice,PART_OF,"Mouse Vertebrae were from C57BL/6J mice (Source 0 context: 'Spinal tissue from twenty-week old, female, C57BL/6J mice were randomly assigned...', Source 4 context: 'L5 vertebrae of C57BL/6J male mice...') The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to ensure uniform contact and loading of specimen surfaces; and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens. To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+mouse-l5-vertebrae,c57bl6-j-mice,PART_OF,Mouse L5 Vertebrae were from C57BL/6J mice (Source 4 context: 'L5 vertebrae of C57BL/6J male mice...')
+microgravity,bone-loss,CAUSES,"Analysis of the pelvis by µCT shows decreases in bone volume fraction (BV/TV) of 6.29%, and bone thickness of 11.91%. Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]. At the organ level, microgravity induces notable changes in ... accelerated bone loss; Astronauts ... experience accelerated bone mass loss ... in zero-gravity conditions [37-39]. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21. Microgravity and unloading are known to cause osteoclast-mediated bone resorption; however, we hypothesize that osteocytic osteolysis, and cell cycle arrest during osteogenesis may also contribute to bone loss in space. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research."
+microgravity,osteoclastic-activity,CAUSES,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+microgravity,osteocytic-osteolysis,CAUSES,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+microgravity,osteoblastic-cell-cycle-inhibition,CAUSES,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+osteoclastic-activity,bone-loss,AFFECTS,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+osteocytic-osteolysis,bone-loss,AFFECTS,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+osteoblastic-cell-cycle-inhibition,bone-loss,AFFECTS,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21."
+microgravity,bone-volume-fraction,AFFECTS,Analysis of the pelvis by µCT shows decreases in bone volume fraction (BV/TV) of 6.29%.
+microgravity,bone-thickness,AFFECTS,and bone thickness of 11.91%.
+microgravity,trap-positive-osteoclast-covered-trabecular-bone-surfaces,AFFECTS,TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004).
+trap-positive-osteoclast-covered-trabecular-bone-surfaces,osteoclastic-activity,ASSOCIATED_WITH,"TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration."
+microgravity,matrix-metalloproteinases-mmps,AFFECTS,"Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01)."
+matrix-metalloproteinases-mmps,osteocytes,LOCATED_IN,with MMP10 localized to osteocytes.
+matrix-metalloproteinases-mmps,osteocytic-osteolysis,ASSOCIATED_WITH,"with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis."
+microgravity,cdkn1a-p21,AFFECTS,expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01).
+cdkn1a-p21,osteoblasts,LOCATED_IN,and was localized to osteoblasts.
+cdkn1a-p21,osteogenic-cell-cycle-arrest,AFFECTS,possibly inhibiting the cell cycle during tissue regeneration.
+microgravity,trp53,AFFECTS,Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01).
+trp53,cdkn1a-p21,ASSOCIATED_WITH,possibly associated with the quiescent survival-promoting function of CDKN1a/p21.
+bioflux-device,microfluidic-channels,PART_OF,We describe here a new method using a device comprised of microfluidic channels and a distributed pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms.
+bioflux-device,pneumatic-pump,PART_OF,We describe here a new method using a device comprised of microfluidic channels and a distributed pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms.
+bioflux-device,plate-readers,ASSOCIATED_WITH,"This device allows fine control of continuous or intermittent fluid flow over a broad range of flow rates, and the use of a standard well plate format provides compatibility with plate readers."
+green-fluorescent-protein-gfp,biofilm-viability,USED_FOR,"We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+propidium-iodide-pi,biofilm-viability,USED_FOR,"We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+plate-readers,biofilm-viability,MEASURED_BY,"We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+biofilm-viability,colony-counting,ASSOCIATED_WITH,"The biofilm viability measured with the plate reader agreed with that determined using plate counts, as well as with the results of fluorescence microscope image analysis."
+biofilm-viability,fluorescence-microscope-image-analysis,ASSOCIATED_WITH,"The biofilm viability measured with the plate reader agreed with that determined using plate counts, as well as with the results of fluorescence microscope image analysis."
+bioflux-device,high-throughput-screening,USED_FOR,"Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+plate-readers,high-throughput-screening,USED_FOR,"Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+high-throughput-screening,antimicrobial-agents,USED_FOR,"Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+antimicrobial-agents,biofilm-viability,AFFECTS,"Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+pseudomonas-aeruginosa-pao1,flow-biofilms,PRODUCES,"Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+flow-biofilms,static-biofilms,ASSOCIATED_WITH,"Since the latter biofilms more closely approximate natural biofilms, development of a high-throughput (HTP) method for screening them is desirable."
+live-dead-baclight-stain,biofilm-viability,USED_FOR,"Flow cell biofilm viability is generally determined using the LIVE/DEAD BacLight stain combined with imaging of green fluorescence and red fluorescence, which indicate live and dead cells, respectively."
+wetlab-2-system,rna-isolation,USED_FOR,"NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+wetlab-2-system,rt-qpcr,USED_FOR,"NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+wetlab-2-system,microgravity,OCCURS_IN,"NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity..."
+wetlab-2-system,sample-preparation-module-spm,PART_OF,"This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+wetlab-2-system,smartcycler,PART_OF,"This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+international-space-station,wetlab-2-system,PART_OF,Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station.
+rt-qpcr,dna-calibration-standards,USED_FOR,"Specifically, quantitative PCR was performed on a concentration series of DNA calibration standards..."
+rna,escherichia-coli,PRODUCED_FROM,...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue.
+rna,mouse-liver-tissue,PRODUCED_FROM,...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue.
+rt-qpcr,rna,USED_FOR,...Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue.
+microgravity,gas-bubbles,CAUSES,Thermal cycling in microgravity resulted in the trapping of gas bubbles inside septa cap assay tubes...
+gas-bubbles,rt-qpcr,CAUSES,...causing small but measurable increases in Ct curve noise and variability.
+standard-caps,gas-bubbles,DECREASES,Bubble formation was successfully suppressed in a rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes and reduce gas release during heating cycles.
+sample-preparation-module-spm,rna-isolation,USED_FOR,This includes a novel fluidic RNA Sample Preparation Module... for RNA isolation.
+rna-isolation,escherichia-coli,USED_FOR,...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue.
+rna-isolation,mouse-liver-tissue,USED_FOR,...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue.
+microgravity,fluid-flow,AFFECTS,"...its ability to function in microgravity, with altered fluid flow, hydrostatic pressure, convection, and surface tension conditions of space..."
+taqman-assays,rt-qpcr,USED_FOR,...RT-qPCR gene expression analysis using fluorescent TaqMan probes.
+wetlab-2-system,molecular-biology,ENHANCES,The WetLab-2 facility now provides a novel operational on-orbit research capability for molecular biology...
+gene-expression-analysis,rt-qpcr,USED_FOR,"NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+microgravity,immune-system,AFFECTS,"Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+microgravity,t-cells,DISRUPTS_PROCESS_OF,"Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+microgravity,macrophages,DISRUPTS_PROCESS_OF,"Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+microgravity,cancer-stem-cells,PRODUCES,"In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+microgravity,thyroid-cancer-cells,PRODUCES,"In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+microgravity,tissue-regeneration,ENHANCES,"Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+microgravity,hippo-pathway,AFFECTS,"Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+microgravity,pi3k-akt-pathway,AFFECTS,"Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+microgravity,cellular-differentiation,ENHANCES,"Microgravity culture of stem cells leads to improved abilities for multilineage-mesenchymal differentiation. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages, offering a promising avenue for regenerative medicine and cell therapies."
+microgravity,hepatic-metabolism,AFFECTS,"At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+microgravity,endothelial-function,AFFECTS,"At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+microgravity,bone-mechanotransduction,AFFECTS,"At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+microgravity,cardiomyocytes,ENHANCES,"Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation."
+microgravity,cellular-proliferation,DECREASES,"B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis. In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells. One prominent effect is the inhibition of cell proliferation, which delays the repair of damaged blood vessels."
+microgravity,apoptosis,INCREASES,"Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes. B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis. Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+microgravity,ras-pathway,DISRUPTS_PROCESS_OF,"At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-κB. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+microgravity,cancer-stem-cells,DECREASES_EXPRESSION_OF,"Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+endothelial-function,microgravity,ACTIVATES,"Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis."
+microgravity,bone-mechanotransduction,DECREASES,"Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction."
+microgravity,mitochondrial-biogenesis,ENHANCES,"One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]."
+hippo-pathway,cellular-proliferation,ENHANCES,"Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+hippo-pathway,tissue-regeneration,ENHANCES,"Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+microgravity,stem-cells,ENHANCES,Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies.
+pi3k-akt-pathway,cellular-proliferation,REGULATES,"A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism."
+pi3k-akt-pathway,apoptosis,INHIBITS,"By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]."
+microgravity,bacterial-pathogens,INCREASES,"Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation."
+ras-pathway,cellular-proliferation,REGULATES,"The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+human-adipose-derived-stem-cells,cell-retention,AFFECTS,Therapeutic effects of adult stem-cell transplantations are limited by poor cell-retention in target organs.
+human-adipose-derived-stem-cells,cellular-differentiation,DECREASES,a reduced potential for optimal cell differentiation compared to embryonic stem cells.
+adult-stem-cell-transplantations,embryonic-stem-cells,ASSOCIATED_WITH,a reduced potential for optimal cell differentiation compared to embryonic stem cells.
+microgravity-culture,stemness,REGULATES,"Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+stirred-microspheres,stemness,REGULATES,"Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+microgravity-culture,stirred-microspheres,INTERACTS_WITH,by using microgravity conditions combined with microspheres in a stirred suspension.
+human-adipose-derived-stem-cells,stirred-microspheres,INTERACTS_WITH,The cells were bound to microspheres (100-300 µm) and cultured using a wave-stirring shaker.
+polystyrene-microspheres,ssea-3-positive-hascs,INCREASES,"One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+collagen-microspheres,ssea-3-positive-hascs,INCREASES,"One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+microgravity-culture,highly-functional-hascs,PRODUCES,a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional.
+stirred-microspheres,highly-functional-hascs,AFFECTS,a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional.
+highly-functional-hascs,pluripotent-markers,EXPRESSES,"These cultured hASCs expressed higher levels of pluripotent markers (OCT4, SOX2, NANOG, MYC, and KLF)."
+highly-functional-hascs,cellular-proliferation,ENHANCES,"and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+highly-functional-hascs,colony-formation,ENHANCES,"and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+highly-functional-hascs,network-formation,ENHANCES,"and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+highly-functional-hascs,multilineage-mesenchymal-differentiation,ENHANCES,"and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+microgravity-culture,regenerative-therapies,ENHANCES,We believe that this novel culturing method may further enhance regenerative therapies using hASCs.
+muse-cells,highly-functional-hascs,SUBTYPE_OF,of a highly functional hASC candidate is the multilineage-differentiating stress-enduring (Muse) cell.
+muse-cells,human-adipose-derived-stem-cells,ORIGINATES_FROM,"multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)."
+muse-cells,ssea-3,EXPRESSES,"multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)."
+hms-cells,woven-pcl-scaffolds,INTERACTS_WITH,Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro.
+hms-cells,cartilage-grafts,PRODUCES,...demonstrate that hMSCs formed cartilage after 21-days of culture on PCL scaffolds... Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro.
+woven-pcl-scaffolds,cartilage-grafts,PRODUCES,Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro.
+cartilage-grafts,mechanical-properties,ASSOCIATED_WITH,Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro.
+woven-pcl-scaffolds,mechanical-properties,ASSOCIATED_WITH,(i) produce PCL scaffolds with cartilage-like mechanical properties.
+hms-cells,woven-pcl-scaffolds,LOCATED_IN,...demonstrate that hMSCs formed cartilage after 21-days of culture on PCL scaffolds...
+oscillating-bioreactors,mechanical-properties,ENHANCES,Aggregate moduli of 21-day constructs approached normal articular cartilage for tightly woven PCL cultured in bioreactors...
+static-culture,mechanical-properties,DECREASES,"...were lower for tightly woven PCL cultured statically, and lowest for loosely woven PCL cultured statically (p<0.05)."
+oscillating-bioreactors,total-collagen-content,INCREASES,Bioreactors yielded constructs with higher collagen content (p<0.05) and more homogenous matrix than static controls.
+oscillating-bioreactors,cartilage-grafts,ENHANCES,Bioreactors yielded constructs with higher collagen content (p<0.05) and more homogenous matrix than static controls.
+chondrogenic-additives,gag-content,INCREASES,Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium.
+chondrogenic-additives,collagen-type-ii-expression,ENHANCES,Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium.
+serum,collagen-type-ii-expression,INHIBITS,Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium.
+dm2-medium,chondrogenesis,ENHANCES,Culture in DM2 yielded more chondrogenic differentiation of hMSC than DM1...
+dm1-medium,serum,CONTAINS,Differentiation medium 1 (DM1) containing serum and chondrogenic additives...
+oscillating-bioreactors,tissue-engineering,ENHANCES,Bioreactors were studied because these devices are known to enable functional tissue engineering due to combined effects of enhanced mass transport and mechanotransduction...
+chondrogenesis,collagen-type-ii-expression,PRODUCES,Chondrogenesis was verified histologically by rounded cells within a hyaline-like matrix that immunostained for collagen type II but not type I.
+russia-space-biomedical-research-program,bion-m-1-biosatellite,ASSOCIATED_WITH,"After a 16-year hiatus, Russia has resumed its program of biomedical research in space, with the successful 30-day flight of the Bion-M 1 biosatellite (April 19-May 19, 2013)."
+bion-m-1-biosatellite,mice,USED_FOR,The principal species for biomedical research in this project was the mouse.
+mice,microgravity,USED_FOR,"The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+microgravity,physiological-adaptation,CAUSES,"The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+mice,training-program,USED_FOR,Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet.
+training-program,housing-conditions,PART_OF,Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet.
+training-program,paste-food-diet,PART_OF,Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet.
+training-program,mouse-selection-program,ENHANCES,The results of the preliminary tests were used for the selection of homogenous groups.
+mice,disadaptation-earth-gravity,ASSOCIATED_WITH,"After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity."
+training-program,biomedical-studies,ENHANCES,We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research.
+in-vivo-measurements,biomedical-studies,USED_FOR,"The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+in-vitro-studies,biomedical-studies,USED_FOR,"The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+telemetry-probes,in-vivo-measurements,USED_FOR,"Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA)."
+open-field-test,behavioral-activity,MEASURED_BY,"The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus)."
+microgravity,behavioral-activity,AFFECTS,The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals.
+hardware-malfunction,mice,CAUSES,It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system.
+food-distribution-system,hardware-malfunction,ASSOCIATED_WITH,It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system.
+microgravity,sensorimotor-systems,AFFECTS,The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals.
+housing-conditions,aggression,AFFECTS,"Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]."
+training-program,aggression,DECREASES,"To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments."
+bone-mechanotransduction,bone-loss,AFFECTS,"At the organ level, microgravity induces notable changes in ... bone mechanotransduction, contributing to ... accelerated bone loss. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+pelvis,bone-loss,PART_OF,"The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+femoral-region,bone-loss,PART_OF,"The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+microgravity,pelvis,AFFECTS,"The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+microgravity,femoral-region,AFFECTS,"The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+c57bl6-j-mice,mice,SUBTYPE_OF,"C57BL/6J mice are a specific strain of mice. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. Mouse Vertebrae were from C57BL/6J mice (Source 0 context: 'Spinal tissue from twenty-week old, female, C57BL/6J mice were randomly assigned...', Source 4 context: 'L5 vertebrae of C57BL/6J male mice...') The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to ensure uniform contact and loading of specimen surfaces; and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens. To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature. Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]. To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments. The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus). The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity. The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study. Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet. The results of the preliminary tests were used for the selection of homogenous groups. After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research. Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA). In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation, including increased sarcomere length and nuclear eccentricity. These advancements enable the development of functional cardiomyocytes, presenting promising therapeutic opportunities for treating cardiac diseases, such as myocardial infarctions. These findings underscore the dual implications of microgravity for space medicine and terrestrial health. They highlight its potential to drive advances in regenerative therapies, oncology, and immunological interventions. Continued research into the biological effects of microgravity is essential for protecting astronaut health during prolonged space missions and fostering biomedical innovations with transformative applications on Earth. Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. Dendritic cells, pivotal in T lymphocyte activation via antigen presentation, are also adversely affected. B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis. Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes. At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-κB. Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells. One prominent effect is the inhibition of cell proliferation, which delays the repair of damaged blood vessels. Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis. Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]. Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction. One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies. Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages, offering a promising avenue for regenerative medicine and cell therapies [55-57]. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism. By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+mouse-vertebrae,bone,PART_OF,Mouse vertebrae are a part of bone.
+mouse-l5-vertebrae,mouse-vertebrae,PART_OF,Mouse L5 vertebrae are a specific type of mouse vertebrae.
+pelvis,bone,PART_OF,Pelvis is a part of bone.
+femoral-region,bone,PART_OF,Femoral region is a part of bone.
+bone-mechanical-properties,mechanical-properties,SUBTYPE_OF,Bone Mechanical Properties is a specific type of mechanical property.
+cyclic-mechanical-properties,mechanical-properties,SUBTYPE_OF,Cyclic Mechanical Properties is a specific type of mechanical property.
+monotonic-strength,mechanical-properties,SUBTYPE_OF,Monotonic Strength is a specific type of mechanical property.
+strain,mechanical-properties,SUBTYPE_OF,Strain is a specific type of mechanical property.
+fatigue-life,mechanical-properties,SUBTYPE_OF,Fatigue Life is a specific type of mechanical property.
+stiffness,mechanical-properties,SUBTYPE_OF,Stiffness is a specific type of mechanical property.
+oxidative-stress,bone-loss,CAUSES,"Oxidative stress contributes to skeletal health issues and bone loss, as evidenced by redox-related gene expression contributing to bone loss."
+elizabeth_a._blaber,null,WROTE,N/A
+elizabeth_a._blaber,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+elizabeth_a._blaber,"school_of_biotechnology_and_biomolecular_sciences,_university_of_new_south_wales",AFFILIATED_WITH,N/A
+natalya_dvorochkin,null,WROTE,N/A
+natalya_dvorochkin,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+chialing_lee,null,WROTE,N/A
+chialing_lee,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+joshua_s._alwood,null,WROTE,N/A
+joshua_s._alwood,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+rukhsana_yousuf,null,WROTE,N/A
+rukhsana_yousuf,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+piero_pianetta,null,WROTE,N/A
+piero_pianetta,"stanford_synchrotron_radiation_lightsource,_slac_national_accelerator_laboratory",AFFILIATED_WITH,N/A
+ruth_k._globus,null,WROTE,N/A
+ruth_k._globus,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+brendan_p._burns,null,WROTE,N/A
+brendan_p._burns,"school_of_biotechnology_and_biomolecular_sciences,_university_of_new_south_wales",AFFILIATED_WITH,N/A
+eduardo_a._c._almeida,null,WROTE,N/A
+eduardo_a._c._almeida,"space_biosciences_division,_nasa_ames_research_center",AFFILIATED_WITH,N/A
+michael_r._benoit,null,WROTE,N/A
+michael_r._benoit,"microbiology_&_immunology_department,_stanford_university",AFFILIATED_WITH,N/A
+carolyn_g._conant,null,WROTE,N/A
+carolyn_g._conant,"microbiology_&_immunology_department,_stanford_university",AFFILIATED_WITH,N/A
+cristian_ionescu-zanetti,null,WROTE,N/A
+cristian_ionescu-zanetti,fluxion_biosciences_inc.,AFFILIATED_WITH,N/A
+michael_schwartz,null,WROTE,N/A
+michael_schwartz,fluxion_biosciences_inc.,AFFILIATED_WITH,N/A
+a._matin,null,WROTE,N/A
+a._matin,"microbiology_&_immunology_department,_stanford_university",AFFILIATED_WITH,N/A
+macarena_parra,null,WROTE,N/A
+macarena_parra,"space_biosciences_research_branch,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+macarena_parra,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+macarena_parra,"universities_space_research_association,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+macarena_parra,"flight_systems_implementation_branch,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+macarena_parra,"mission_design_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+jimmy_jung,null,WROTE,N/A
+jimmy_jung,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+jimmy_jung,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+travis_d._boone,null,WROTE,N/A
+travis_d._boone,"office_of_the_director,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+travis_d._boone,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+luan_tran,null,WROTE,N/A
+luan_tran,"space_biosciences_research_branch,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+luan_tran,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+mark_brown,null,WROTE,N/A
+mark_brown,"applications_development,_claremont_biosolutions,_upland,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+matthew_chin,null,WROTE,N/A
+matthew_chin,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+matthew_chin,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+tori_chinn,null,WROTE,N/A
+tori_chinn,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+tori_chinn,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+jacob_cohen,null,WROTE,N/A
+jacob_cohen,nasa_ames_research_center,AFFILIATED_WITH,N/A
+robert_doebler,null,WROTE,N/A
+robert_doebler,"applications_development,_claremont_biosolutions,_upland,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+dzung_hoang,null,WROTE,N/A
+dzung_hoang,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+dzung_hoang,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+elizabeth_hyde,null,WROTE,N/A
+elizabeth_hyde,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+elizabeth_hyde,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+matthew_lera,null,WROTE,N/A
+matthew_lera,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+matthew_lera,"flight_systems_implementation_branch,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+louie_t._luzod,null,WROTE,N/A
+louie_t._luzod,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+mark_mallinson,null,WROTE,N/A
+mark_mallinson,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+oana_marcu,null,WROTE,N/A
+oana_marcu,"space_biosciences_research_branch,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+oana_marcu,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+youssef_mohamedaly,null,WROTE,N/A
+youssef_mohamedaly,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+youssef_mohamedaly,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+antonio_j._ricco,null,WROTE,N/A
+antonio_j._ricco,"mission_design_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+antonio_j._ricco,"stanford_university,_palo_alto,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+kathleen_rubins,null,WROTE,N/A
+kathleen_rubins,"nasa_astronaut_corps,_nasa_johnson_space_center,_houston,_texas,_united_states_of_america",AFFILIATED_WITH,N/A
+gregory_d._sgarlato,null,WROTE,N/A
+gregory_d._sgarlato,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+gregory_d._sgarlato,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+rafael_o._talavera,null,WROTE,N/A
+rafael_o._talavera,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+rafael_o._talavera,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+peter_tong,null,WROTE,N/A
+peter_tong,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+peter_tong,"millenium_engineering_&_integration_co,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+eddie_uribe,null,WROTE,N/A
+eddie_uribe,"applications_development,_claremont_biosolutions,_upland,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+jeffrey_williams,null,WROTE,N/A
+jeffrey_williams,"nasa_astronaut_corps,_nasa_johnson_space_center,_houston,_texas,_united_states_of_america",AFFILIATED_WITH,N/A
+diana_wu,null,WROTE,N/A
+diana_wu,"kbrwyle,_mountain_view,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+diana_wu,"mission_design_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+charles_s._richey,null,WROTE,N/A
+charles_s._richey,,AFFILIATED_WITH,N/A
+julie_schonfeld,null,WROTE,N/A
+julie_schonfeld,"engineering_systems_division,_nasa_ames_research_center,_moffett_field,_california,_united_states_of_america",AFFILIATED_WITH,N/A
+nelson_adolfo_lópez_garzón,null,WROTE,N/A
+nelson_adolfo_lópez_garzón,"grupo_de_investigación_en_salud_(gis),_departamento_de_medicina_interna,_universidad_del_cauca,_popayan_190003,_colombia",AFFILIATED_WITH,N/A
+maría_virginia_pinzón-fernández,null,WROTE,N/A
+maría_virginia_pinzón-fernández,"grupo_de_investigación_en_salud_(gis),_departamento_de_medicina_interna,_universidad_del_cauca,_popayan_190003,_colombia",AFFILIATED_WITH,N/A
+jhan_s._saavedra_t.,null,WROTE,N/A
+jhan_s._saavedra_t.,"grupo_de_investigación_en_salud_(gis),_departamento_de_medicina_interna,_universidad_del_cauca,_popayan_190003,_colombia",AFFILIATED_WITH,N/A
+humberto_a._nati-castillo,null,WROTE,N/A
+humberto_a._nati-castillo,"interinstitutional_internal_medicine_group_(gimi_1),_department_of_internal_medicine,_universidad_libre,_cali_760031,_colombia",AFFILIATED_WITH,N/A
+marlon_arias-intriago,null,WROTE,N/A
+marlon_arias-intriago,"one_health_research_group,_universidad_de_las_américas,_quito_170124,_ecuador",AFFILIATED_WITH,N/A
+camila_salazar-santoliva,null,WROTE,N/A
+camila_salazar-santoliva,"one_health_research_group,_universidad_de_las_américas,_quito_170124,_ecuador",AFFILIATED_WITH,N/A
+juan_s._izquierdo-condoy,null,WROTE,N/A
+juan_s._izquierdo-condoy,"one_health_research_group,_universidad_de_las_américas,_quito_170124,_ecuador",AFFILIATED_WITH,N/A
+takanobu_mashiko,null,WROTE,N/A
+takanobu_mashiko,jichi_medical_university,AFFILIATED_WITH,N/A
+koji_kanayama,null,WROTE,N/A
+koji_kanayama,jichi_medical_university,AFFILIATED_WITH,N/A
+natsumi_saito,null,WROTE,N/A
+natsumi_saito,jichi_medical_university,AFFILIATED_WITH,N/A
+takako_shirado,null,WROTE,N/A
+takako_shirado,jichi_medical_university,AFFILIATED_WITH,N/A
+rintaro_asahi,null,WROTE,N/A
+rintaro_asahi,jichi_medical_university,AFFILIATED_WITH,N/A
+masanori_mori,null,WROTE,N/A
+masanori_mori,jichi_medical_university,AFFILIATED_WITH,N/A
+kotaro_yoshimura,null,WROTE,N/A
+kotaro_yoshimura,jichi_medical_university,AFFILIATED_WITH,N/A
+p.k._valonen,null,WROTE,N/A
+p.k._valonen,"harvard-mit_division_of_health_sciences_and_technology,_massachusetts_institute_of_technology,_cambridge,_ma,_02139_usa",AFFILIATED_WITH,N/A
+f.t._moutos,null,WROTE,N/A
+f.t._moutos,"departments_of_surgery,_biomedical_engineering,_and_mechanical_engineering_&_materials_science,_duke_university_medical_center,_durham,_nc_27710_usa",AFFILIATED_WITH,N/A
+a._kusanagi,null,WROTE,N/A
+a._kusanagi,"harvard-mit_division_of_health_sciences_and_technology,_massachusetts_institute_of_technology,_cambridge,_ma,_02139_usa",AFFILIATED_WITH,N/A
+m._moretti,null,WROTE,N/A
+m._moretti,"i.r.c.c.s._galeazzi_orthopedic_institute_and_mit_research_affiliate,_via_r._galeazzi_4,_milan_20161,_italy",AFFILIATED_WITH,N/A
+b.o._diekman,null,WROTE,N/A
+b.o._diekman,"departments_of_surgery,_biomedical_engineering,_and_mechanical_engineering_&_materials_science,_duke_university_medical_center,_durham,_nc_27710_usa",AFFILIATED_WITH,N/A
+j.f._welter,null,WROTE,N/A
+j.f._welter,"skeletal_research_center,_department_of_biology,_case_western_reserve_university,_cleveland,_oh,_44106_usa",AFFILIATED_WITH,N/A
+a.i._caplan,null,WROTE,N/A
+a.i._caplan,"skeletal_research_center,_department_of_biology,_case_western_reserve_university,_cleveland,_oh,_44106_usa",AFFILIATED_WITH,N/A
+f._guilak,null,WROTE,N/A
+f._guilak,"departments_of_surgery,_biomedical_engineering,_and_mechanical_engineering_&_materials_science,_duke_university_medical_center,_durham,_nc_27710_usa",AFFILIATED_WITH,N/A
+l.e._freed,null,WROTE,N/A
+l.e._freed,"biomedical_engineering_group,_c.s._draper_laboratory_and_mit-affiliated_research_scientist,_555_technology_square-mail_stop_32,_cambridge,_ma_02139-4307_usa",AFFILIATED_WITH,N/A
+alexander_andreev-andrievskiy,null,WROTE,N/A
+alexander_andreev-andrievskiy,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+alexander_andreev-andrievskiy,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+anfisa_popova,null,WROTE,N/A
+anfisa_popova,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+anfisa_popova,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+richard_boyle,null,WROTE,N/A
+richard_boyle,"bio-visualization,_imaging_and_simulation_technology_center_(biovis),_nasa_ames_research_center",AFFILIATED_WITH,N/A
+jeffrey_alberts,null,WROTE,N/A
+jeffrey_alberts,"indiana_university,_department_of_psychological_and_brain_sciences",AFFILIATED_WITH,N/A
+boris_shenkman,null,WROTE,N/A
+boris_shenkman,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+boris_shenkman,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+olga_vinogradova,null,WROTE,N/A
+olga_vinogradova,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+olga_vinogradova,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+oleg_dolgov,null,WROTE,N/A
+oleg_dolgov,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+oleg_dolgov,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+konstantin_anokhin,null,WROTE,N/A
+konstantin_anokhin,"anokhin_institute_of_normal_physiology,_russian_academy_of_medical_sciences",AFFILIATED_WITH,N/A
+konstantin_anokhin,"kurchatov_nbic-center,_national_research_centre_""kurchatov_institute""",AFFILIATED_WITH,N/A
+darya_tsvirkun,null,WROTE,N/A
+darya_tsvirkun,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+darya_tsvirkun,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+pavel_soldatov,null,WROTE,N/A
+pavel_soldatov,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+pavel_soldatov,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+tatyana_nemirovskaya,null,WROTE,N/A
+tatyana_nemirovskaya,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+tatyana_nemirovskaya,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+eugeniy_ilyin,null,WROTE,N/A
+eugeniy_ilyin,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+eugeniy_ilyin,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+vladimir_sychev,null,WROTE,N/A
+vladimir_sychev,"institute_for_biomedical_problems,_russian_academy_of_sciences",AFFILIATED_WITH,N/A
+vladimir_sychev,"moscow_state_university,_biology_faculty",AFFILIATED_WITH,N/A
+null,unified_scientific_knowledge,PUBLISHED_IN,N/A

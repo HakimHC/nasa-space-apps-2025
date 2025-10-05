@@ -1,0 +1,1316 @@
+{
+    "source_metadata": {
+        "doi": "null",
+        "title": "Unified Knowledge Graph from Multiple Scientific Articles on Radiation Effects, Spaceflight, and Bone Health",
+        "abstract": "This document represents a consolidated knowledge graph derived from five distinct scientific articles. The graph integrates entities and their relations concerning topics such as ionizing radiation, space radiation, bone health, mechanical properties, molecular processes, and spaceflight effects on biological systems. Deduplication and normalization rules were applied to resolve redundant entities and relations across sources, and provenance information is maintained for every element. Cross-input links were inferred where clear evidence supported a relationship between entities originating from different documents.",
+        "publicationDate": "2024-06-03",
+        "journal": "Unified Scientific Knowledge",
+        "keywords": [
+            "ionizing radiation",
+            "space radiation",
+            "bone health",
+            "collagen",
+            "oxidative stress",
+            "spaceflight",
+            "mechanical properties",
+            "osteoblastogenesis",
+            "mouse vertebrae",
+            "methodology"
+        ],
+        "sourceUrl": "null"
+    },
+    "authorship": [],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "ionizing-radiation",
+                "name": "Ionizing Radiation",
+                "label": "Radiation"
+            },
+            {
+                "id": "bone-embrittlement",
+                "name": "Bone Embrittlement",
+                "label": "Condition"
+            },
+            {
+                "id": "collagen",
+                "name": "Collagen",
+                "label": "Biological Molecule"
+            },
+            {
+                "id": "collagen-fragmentation",
+                "name": "Collagen Fragmentation",
+                "label": "Molecular Process"
+            },
+            {
+                "id": "non-enzymatic-collagen-crosslinking",
+                "name": "Non-Enzymatic Collagen Crosslinking",
+                "label": "Molecular Process"
+            },
+            {
+                "id": "ex-vivo-experiment",
+                "name": "Ex Vivo Experiment",
+                "label": "Methodology"
+            },
+            {
+                "id": "mouse-vertebrae",
+                "name": "Mouse Vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "bone-mechanical-properties",
+                "name": "Bone Mechanical Properties",
+                "label": "Property"
+            },
+            {
+                "id": "monotonic-strength",
+                "name": "Monotonic Strength",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "radiation-dose",
+                "name": "Radiation Dose",
+                "label": "Parameter"
+            },
+            {
+                "id": "fracture-risk",
+                "name": "Fracture Risk",
+                "label": "Risk Factor"
+            },
+            {
+                "id": "radiolysis-of-water",
+                "name": "Radiolysis of Water",
+                "label": "Chemical Process"
+            },
+            {
+                "id": "strain",
+                "name": "Strain",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "fatigue-life",
+                "name": "Fatigue Life",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "radioprotectants",
+                "name": "Radioprotectants",
+                "label": "Substance"
+            },
+            {
+                "id": "bone-allografts-sterilization",
+                "name": "Bone Allografts Sterilization",
+                "label": "Medical Procedure"
+            },
+            {
+                "id": "cellular-activity",
+                "name": "Cellular Activity",
+                "label": "Biological Process"
+            },
+            {
+                "id": "radiotherapy",
+                "name": "Radiotherapy",
+                "label": "Medical Treatment"
+            },
+            {
+                "id": "cyclic-mechanical-properties",
+                "name": "Cyclic Mechanical Properties",
+                "label": "Property"
+            },
+            {
+                "id": "space-radiation",
+                "name": "Space Radiation",
+                "label": "Radiation"
+            },
+            {
+                "id": "skeletal-health",
+                "name": "Skeletal Health",
+                "label": "Biological Process"
+            },
+            {
+                "id": "oxidative-stress",
+                "name": "Oxidative Stress",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoblastogenesis",
+                "name": "Osteoblastogenesis",
+                "label": "Biological Process"
+            },
+            {
+                "id": "low-let-protons",
+                "name": "Low-LET Protons",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "high-let-56fe-ions",
+                "name": "High-LET 56Fe ions",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "c57bl6-j-mice",
+                "name": "C57BL/6J mice",
+                "label": "Organism"
+            },
+            {
+                "id": "cancellous-bone-volume-total-volume",
+                "name": "Cancellous Bone Volume/Total Volume",
+                "label": "Biological Metric"
+            },
+            {
+                "id": "mineralized-nodules",
+                "name": "Mineralized Nodules",
+                "label": "Biological Structure"
+            },
+            {
+                "id": "catalase",
+                "name": "Catalase",
+                "label": "Gene"
+            },
+            {
+                "id": "gadd45",
+                "name": "Gadd45",
+                "label": "Gene"
+            },
+            {
+                "id": "superoxide-dismutase-sod",
+                "name": "Superoxide Dismutase (SOD)",
+                "label": "Enzyme"
+            },
+            {
+                "id": "osteoprogenitors",
+                "name": "Osteoprogenitors",
+                "label": "Cell Type"
+            },
+            {
+                "id": "low-let-137cs-gamma-radiation",
+                "name": "Low-LET 137Cs \u03b3 radiation",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "bone-loss",
+                "name": "Bone Loss",
+                "label": "Pathology"
+            },
+            {
+                "id": "bone-remodeling",
+                "name": "Bone Remodeling",
+                "label": "Biological Process"
+            },
+            {
+                "id": "redox-related-genes",
+                "name": "Redox-related Genes",
+                "label": "Gene Category"
+            },
+            {
+                "id": "alpl",
+                "name": "Alpl",
+                "label": "Gene"
+            },
+            {
+                "id": "cuznsod",
+                "name": "CuZnSOD",
+                "label": "Gene"
+            },
+            {
+                "id": "nasa",
+                "name": "NASA",
+                "label": "Organization"
+            },
+            {
+                "id": "space-biology-program",
+                "name": "Space Biology Program",
+                "label": "Program"
+            },
+            {
+                "id": "human-research-program",
+                "name": "Human Research Program",
+                "label": "Program"
+            },
+            {
+                "id": "translational-research",
+                "name": "Translational Research",
+                "label": "ResearchArea"
+            },
+            {
+                "id": "human-exploration",
+                "name": "Human Exploration",
+                "label": "Activity"
+            },
+            {
+                "id": "international-space-station",
+                "name": "International Space Station",
+                "label": "Infrastructure"
+            },
+            {
+                "id": "exploration-class-missions",
+                "name": "Exploration Class Missions",
+                "label": "Mission"
+            },
+            {
+                "id": "crew-health",
+                "name": "Crew Health",
+                "label": "HealthAspect"
+            },
+            {
+                "id": "countermeasures",
+                "name": "Countermeasures",
+                "label": "Solution"
+            },
+            {
+                "id": "spaceflight-environment",
+                "name": "Spaceflight Environment",
+                "label": "Environment"
+            },
+            {
+                "id": "national-institutes-of-health",
+                "name": "National Institutes of Health",
+                "label": "Organization"
+            },
+            {
+                "id": "space-life-and-physical-sciences-research-applications-division",
+                "name": "Space Life and Physical Sciences Research & Applications Division (SLPSRA)",
+                "label": "Division"
+            },
+            {
+                "id": "human-research-roadmap",
+                "name": "Human Research Roadmap",
+                "label": "Document"
+            },
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "immune-response",
+                "name": "Immune Response",
+                "label": "BiologicalProcess"
+            },
+            {
+                "id": "visual-impairment",
+                "name": "Visual Impairment",
+                "label": "HealthCondition"
+            },
+            {
+                "id": "microbe-host-interactions",
+                "name": "Microbe-Host Interactions",
+                "label": "BiologicalProcess"
+            },
+            {
+                "id": "spaceflight",
+                "name": "Spaceflight",
+                "label": "Experimental Condition"
+            },
+            {
+                "id": "cardiovascular-changes",
+                "name": "Cardiovascular Changes",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "cardiac-deconditioning",
+                "name": "Cardiac Deconditioning",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "myocardial-atrophy",
+                "name": "Myocardial Atrophy",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "trp53",
+                "name": "Trp53",
+                "label": "Gene"
+            },
+            {
+                "id": "nfe2l2-nrf2",
+                "name": "Nfe2l2 (Nrf2)",
+                "label": "Gene"
+            },
+            {
+                "id": "nox1",
+                "name": "Nox1",
+                "label": "Gene"
+            },
+            {
+                "id": "ptgs2",
+                "name": "Ptgs2",
+                "label": "Gene"
+            },
+            {
+                "id": "cdkn1a-p21",
+                "name": "Cdkn1a (p21)",
+                "label": "Gene"
+            },
+            {
+                "id": "myc",
+                "name": "Myc",
+                "label": "Gene"
+            },
+            {
+                "id": "tnf",
+                "name": "Tnf",
+                "label": "Gene"
+            },
+            {
+                "id": "redox-balance",
+                "name": "Redox Balance",
+                "label": "Biological Process"
+            },
+            {
+                "id": "cell-cycle",
+                "name": "Cell Cycle",
+                "label": "Biological Process"
+            },
+            {
+                "id": "heart",
+                "name": "Heart",
+                "label": "Organ"
+            },
+            {
+                "id": "txnip",
+                "name": "Txnip",
+                "label": "Gene"
+            },
+            {
+                "id": "fancc",
+                "name": "Fancc",
+                "label": "Gene"
+            },
+            {
+                "id": "foxo3",
+                "name": "FoxO3",
+                "label": "Gene"
+            },
+            {
+                "id": "jun",
+                "name": "Jun",
+                "label": "Gene"
+            },
+            {
+                "id": "hif1a",
+                "name": "Hif1a",
+                "label": "Gene"
+            },
+            {
+                "id": "high-precision-method",
+                "name": "High-precision Method",
+                "label": "Method"
+            },
+            {
+                "id": "cyclic-loading",
+                "name": "Cyclic Loading",
+                "label": "Process"
+            },
+            {
+                "id": "small-animal-vertebrae",
+                "name": "Small-animal Vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "bone-quality",
+                "name": "Bone Quality",
+                "label": "Property"
+            },
+            {
+                "id": "three-d-printed-support-jigs",
+                "name": "3D-printed Support Jigs",
+                "label": "Equipment"
+            },
+            {
+                "id": "plano-parallel-surfaces",
+                "name": "Plano-parallel Surfaces",
+                "label": "Surface Condition"
+            },
+            {
+                "id": "pivotable-loading-platens",
+                "name": "Pivotable Loading Platens",
+                "label": "Equipment"
+            },
+            {
+                "id": "micro-ct-based-finite-element-analysis",
+                "name": "Micro-CT-based Finite Element Analysis",
+                "label": "Analysis Method"
+            },
+            {
+                "id": "stiffness",
+                "name": "Stiffness",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "mouse-l5-vertebrae",
+                "name": "Mouse L5 Vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "machine-compliance",
+                "name": "Machine Compliance",
+                "label": "Experimental Issue"
+            },
+            {
+                "id": "mechanical-behavior-scatter",
+                "name": "Mechanical Behavior Scatter",
+                "label": "Behavior"
+            },
+            {
+                "id": "diseases",
+                "name": "Diseases",
+                "label": "Disease"
+            },
+            {
+                "id": "kexp-method",
+                "name": "KEXP Method",
+                "label": "Literature Method"
+            },
+            {
+                "id": "fmax-method",
+                "name": "FMAX Method",
+                "label": "Literature Method"
+            },
+            {
+                "id": "statistical-power",
+                "name": "Statistical Power",
+                "label": "Statistical Property"
+            },
+            {
+                "id": "applied-force",
+                "name": "Applied Force",
+                "label": "Parameter"
+            },
+            {
+                "id": "reproducible-measurements",
+                "name": "Reproducible Measurements",
+                "label": "Measurement"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "bone-embrittlement",
+                "type": "CAUSES",
+                "context": "Bone can become brittle when exposed to ionizing radiation across a wide range of clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to sterilization (~35,000 Gy)."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "collagen",
+                "type": "ALTERS",
+                "context": "While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+            },
+            {
+                "source_id": "collagen-fragmentation",
+                "target_id": "non-enzymatic-collagen-crosslinking",
+                "type": "COMPARED_TO",
+                "context": "While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+            },
+            {
+                "source_id": "ex-vivo-experiment",
+                "target_id": "mouse-vertebrae",
+                "type": "PERFORMED_ON",
+                "context": "To better understand the effects of radiation on the bone material without cellular activity, we conducted an ex vivo x-ray radiation experiment on excised mouse lumbar vertebrae."
+            },
+            {
+                "source_id": "ex-vivo-experiment",
+                "target_id": "collagen-fragmentation",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "ex-vivo-experiment",
+                "target_id": "non-enzymatic-collagen-crosslinking",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "ex-vivo-experiment",
+                "target_id": "bone-mechanical-properties",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "collagen-fragmentation",
+                "target_id": "bone-mechanical-properties",
+                "type": "STRONGLY_ASSOCIATED_WITH",
+                "context": "We found that the group differences for mechanical properties were more consistent with those for collagen fragmentation than for non-enzymatic collagen crosslinking."
+            },
+            {
+                "source_id": "radiation-dose",
+                "target_id": "monotonic-strength",
+                "type": "REDUCES",
+                "context": "Monotonic strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 73% respectively, (p < 0.001) but at 50 and 1,000 Gy was not different than the control."
+            },
+            {
+                "source_id": "radiation-dose",
+                "target_id": "collagen-fragmentation",
+                "type": "CAUSES",
+                "context": "Consistent with those trends, collagen fragmentation only occurred at 17,000 and 35,000 Gy."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "fracture-risk",
+                "type": "INCREASES",
+                "context": "While these high-dose applications are critical for overall patient health and safety, high levels of ionizing radiation exposure have been shown to increase risk of fracture [6,7]."
+            },
+            {
+                "source_id": "radiolysis-of-water",
+                "target_id": "non-enzymatic-collagen-crosslinking",
+                "type": "CAUSES",
+                "context": "Second, collagen molecules can be non-enzymatically crosslinked when radiolysis of water molecules creates free radicals, which cause inter- and intra- molecular bonds within collagen chains."
+            },
+            {
+                "source_id": "collagen-fragmentation",
+                "target_id": "bone-mechanical-properties",
+                "type": "CAUSES",
+                "context": "We conclude that the reductions in bone compressive monotonic strength and fatigue life due to ex vivo ionizing radiation are more likely caused by fragmentation of the collagen backbone than any increases in non-enzymatic collagen crosslinks."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "strain",
+                "type": "REDUCES",
+                "context": "For monotonic compression testing, the vertebral strength, ultimate strain, and work-to-fracture were lower than the control group for radiation exposures of 17,000 and 35,000 Gy but were not different than the control group for exposures of 50 and 1,000 Gy."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "non-enzymatic-collagen-crosslinking",
+                "type": "INCREASES",
+                "context": "The relative amount of non-enzymatic collagen crosslinks (fluorescent AGEs) was greater for all radiation groups by nearly twofold, and increased in a dose-dependent manner: by 67%, 95%, 96%, and 108% for 50, 1,000, 17,000 and 35,000 Gy, respectively, compared to the control (42.2 \u00b1 2.3 ng quinine / mg collagen; p<0.001, Figure 2)."
+            },
+            {
+                "source_id": "non-enzymatic-collagen-crosslinking",
+                "target_id": "bone-mechanical-properties",
+                "type": "NOT_ASSOCIATED_WITH",
+                "context": "While the relative amount of non-enzymatic collagen crosslinks was greater for all radiation groups compared to the control, the increase in crosslinks measured at lower doses (50 and 1,000 Gy) did not coincide with the observed reduction in mechanical strength (Figure 4)."
+            },
+            {
+                "source_id": "collagen-fragmentation",
+                "target_id": "bone-mechanical-properties",
+                "type": "PRIMARY_MECHANISM_OF",
+                "context": "Thus, our results suggest that the fragmentation of collagen \u2014 and not the accumulation of non-enzymatic collagen crosslinks was the primary molecular mechanism that caused the observed reductions in mechanical properties in whole bones exposed to ionizing radiation."
+            },
+            {
+                "source_id": "non-enzymatic-collagen-crosslinking",
+                "target_id": "bone-mechanical-properties",
+                "type": "NOT_PRIMARY_MECHANISM_OF",
+                "context": "Thus, our results suggest that the fragmentation of collagen \u2014 and not the accumulation of non-enzymatic collagen crosslinks was the primary molecular mechanism that caused the observed reductions in mechanical properties in whole bones exposed to ionizing radiation."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "fatigue-life",
+                "type": "REDUCES",
+                "context": "In accordance with previous investigations of cortical bone, we observed a reduction in both monotonic and fatigue properties at a dose equivalent to nominal allograft sterilization of ~30,000 \u00b1 5,000 Gy [10,15,20,37\u201339], and a reduction of monotonic strength at 17,000 Gy [11]."
+            },
+            {
+                "source_id": "radioprotectants",
+                "target_id": "collagen-fragmentation",
+                "type": "TARGETS",
+                "context": "Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10]."
+            },
+            {
+                "source_id": "radioprotectants",
+                "target_id": "bone-mechanical-properties",
+                "type": "MAINTAINS",
+                "context": "Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10]."
+            },
+            {
+                "source_id": "bone-allografts-sterilization",
+                "target_id": "cellular-activity",
+                "type": "DOES_NOT_INVOLVE",
+                "context": "For applications of allograft sterilization, which are only conducted ex vivo, excluding cellular effects is appropriate."
+            },
+            {
+                "source_id": "radiotherapy",
+                "target_id": "cellular-activity",
+                "type": "INVOLVES",
+                "context": "However, for in vivo applications of radiation therapy, there can be cellular-driven changes,"
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "collagen-fragmentation",
+                "type": "CAUSES",
+                "context": "However, our supplemental findings suggest collagen fragmentation and associated loss of cyclic mechanical properties can begin with a dose as low as 5,000 Gy (see Appendix)."
+            },
+            {
+                "source_id": "collagen-fragmentation",
+                "target_id": "cyclic-mechanical-properties",
+                "type": "CAUSES_LOSS_OF",
+                "context": "However, our supplemental findings suggest collagen fragmentation and associated loss of cyclic mechanical properties can begin with a dose as low as 5,000 Gy (see Appendix)."
+            },
+            {
+                "source_id": "radiation-dose",
+                "target_id": "bone-allografts-sterilization",
+                "type": "PROPOSED_FOR",
+                "context": "A dose of 11,000 Gy has been proposed as a safe sterilization dose for allografts [59],"
+            },
+            {
+                "source_id": "space-radiation",
+                "target_id": "skeletal-health",
+                "type": "POSES_RISK_TO",
+                "context": "Space radiation may pose a risk to skeletal health during subsequent aging."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "bone-remodeling",
+                "type": "STIMULATES",
+                "context": "Irradiation acutely stimulates bone remodeling in mice, although the long-term influence of space radiation on bone-forming potential (osteoblastogenesis) and possible adaptive mechanisms are not well understood."
+            },
+            {
+                "source_id": "ionizing-radiation",
+                "target_id": "osteoblastogenesis",
+                "type": "IMPAIRS",
+                "context": "We hypothesized that ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, with low doses capable of modulating expression of redox-related genes."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "cancellous-bone-volume-total-volume",
+                "type": "DECREASES",
+                "context": "As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+            },
+            {
+                "source_id": "low-let-protons",
+                "target_id": "cancellous-bone-volume-total-volume",
+                "type": "DECREASES",
+                "context": "As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "osteoblastogenesis",
+                "type": "INHIBITS",
+                "context": "56Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 1 year post-IR)."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "catalase",
+                "type": "INCREASES",
+                "context": "After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "gadd45",
+                "type": "INCREASES",
+                "context": "After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+            },
+            {
+                "source_id": "superoxide-dismutase-sod",
+                "target_id": "osteoprogenitors",
+                "type": "PROTECTS",
+                "context": "The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs \u03b3) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+            },
+            {
+                "source_id": "low-let-137cs-gamma-radiation",
+                "target_id": "osteoprogenitors",
+                "type": "CAUSES_DAMAGE_TO",
+                "context": "The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs \u03b3) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "bone-loss",
+                "type": "CAUSES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "low-let-protons",
+                "target_id": "bone-loss",
+                "type": "CAUSES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "redox-related-genes",
+                "type": "INCREASES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "osteoblastogenesis",
+                "type": "IMPAIRS",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "redox-related-genes",
+                "type": "REGULATES",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "redox-related-genes",
+                "target_id": "bone-loss",
+                "type": "CONTRIBUTES_TO",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "oxidative-stress",
+                "target_id": "skeletal-health",
+                "type": "POSES_RISK_TO",
+                "context": "Structural degradation and oxidative stress following exposure to space radiation potentially endangers skeletal health of astronauts, both during the mission and later in life."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "mineralized-nodules",
+                "type": "DECREASES",
+                "context": "After quantifying the nodule area, irradiation with 56Fe (200 cGy) tended to cause a \u201391% decrement (p = 0.06, Figure 4A,B) in the mineralization area (median) as compared to sham-irradiated controls."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "alpl",
+                "type": "DECREASES",
+                "context": "Radiation exposure did not modify expression levels for most of the genes analyzed during the mineralization phase (Table 2), although a high dose of 56Fe (200 cGy) tended to decrease expression of the osteoblast differentiation gene Alpl by -60% (p = 0.12), Figure 4C."
+            },
+            {
+                "source_id": "high-let-56fe-ions",
+                "target_id": "cuznsod",
+                "type": "INCREASES",
+                "context": "Additionally, a low dose of 56Fe (10 cGy) increased the expression of the antioxidant gene CuZnSOD (+90%) as compared to sham-controls, whereas proton exposure did not modify expression levels for any of the genes assayed [23]."
+            },
+            {
+                "source_id": "nasa",
+                "target_id": "translational-research",
+                "type": "COORDINATES",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "space-biology-program",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "human-research-program",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts."
+            },
+            {
+                "source_id": "translational-research",
+                "target_id": "human-exploration",
+                "type": "SUPPORTS",
+                "context": "Our overall objective is to help in stimulating a collaborative research across multiple disciplines and entities that, working together, will more effectively and more rapidly achieve NASA's goals for human spaceflight."
+            },
+            {
+                "source_id": "international-space-station",
+                "target_id": "exploration-class-missions",
+                "type": "FACILITATES",
+                "context": "With the International Space Station (ISS) available for research and habitation for the next decade, there is now a precious opportunity to significantly advance the contributions of space life sciences and space medicine toward enabling the Exploration Class missions (that is, human missions beyond low-Earth orbit)."
+            },
+            {
+                "source_id": "exploration-class-missions",
+                "target_id": "crew-health",
+                "type": "POSES_RISKS_TO",
+                "context": "Such missions are currently burdened with significant anticipated crew health and safety challenges."
+            },
+            {
+                "source_id": "translational-research",
+                "target_id": "countermeasures",
+                "type": "DEVELOPS",
+                "context": "Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body."
+            },
+            {
+                "source_id": "countermeasures",
+                "target_id": "spaceflight-environment",
+                "type": "MITIGATES",
+                "context": "Coordinated research and development are crucial for producing effective countermeasures against the deleterious influences of spaceflight on the human body."
+            },
+            {
+                "source_id": "national-institutes-of-health",
+                "target_id": "translational-research",
+                "type": "PIONEERED",
+                "context": "NIH has pioneered the translational research challenge since about 2003."
+            },
+            {
+                "source_id": "space-life-and-physical-sciences-research-applications-division",
+                "target_id": "nasa",
+                "type": "PART_OF",
+                "context": "In 2011, the Space Life and Physical Science Research & Applications Division was established within NASA's Human Exploration and Operations Mission Directorate."
+            },
+            {
+                "source_id": "human-research-program",
+                "target_id": "space-life-and-physical-sciences-research-applications-division",
+                "type": "PART_OF",
+                "context": "Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2)."
+            },
+            {
+                "source_id": "space-biology-program",
+                "target_id": "space-life-and-physical-sciences-research-applications-division",
+                "type": "PART_OF",
+                "context": "Key life science elements within the SLPSRA Division include the HRP and the Space Biology program (Fig. 2)."
+            },
+            {
+                "source_id": "human-research-program",
+                "target_id": "human-research-roadmap",
+                "type": "CREATES",
+                "context": "HRP created and maintains a dynamic Human Research Roadmap that defines known risks, mitigation capabilities, current knowledge gaps, and concepts for future work regarding astronaut health, performance, and safety."
+            },
+            {
+                "source_id": "spaceflight-environment",
+                "target_id": "microgravity",
+                "type": "CAUSES",
+                "context": "Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+            },
+            {
+                "source_id": "spaceflight-environment",
+                "target_id": "space-radiation",
+                "type": "CAUSES",
+                "context": "Key spaceflight-related environmental factors that chronically impact human health and performance during such missions are: microgravity, confinement, and exposure to space radiation."
+            },
+            {
+                "source_id": "spaceflight-environment",
+                "target_id": "immune-response",
+                "type": "AFFECTS",
+                "context": "The immune system is constantly adapting and is particularly responsive to unique environments such as those in spaceflight, especially for exposures of the long durations required by exploration missions beyond LEO."
+            },
+            {
+                "source_id": "spaceflight-environment",
+                "target_id": "oxidative-stress",
+                "type": "LEADS_TO",
+                "context": "The novel environmental conditions of spaceflight, and their combination, may affect both the generation and safe processing of reactive oxygen or nitrogen species."
+            },
+            {
+                "source_id": "human-spaceflight",
+                "target_id": "visual-impairment",
+                "type": "CAUSES",
+                "context": "During and after long-duration spaceflights, some astronauts have reported noticeable, persistent VIs accompanied by ophthalmic changes including globe flattening, choroidal folds, optic-disc edema, and optic-nerve kinking."
+            },
+            {
+                "source_id": "spaceflight-environment",
+                "target_id": "microbe-host-interactions",
+                "type": "CAUSES_CHANGES_IN",
+                "context": "Spaceflight experiments have demonstrated unique and heterogeneous microbial responses in spaceflight ecosystems and cultures..."
+            },
+            {
+                "source_id": "translational-research",
+                "target_id": "immune-response",
+                "type": "ADDRESSES",
+                "context": "We chose just four examples, profiled below, to demonstrate the value of translational research in addressing four specific risks identified by NASA for astronaut health and safety: immune response, microbe-host interactions, oxidative stress and damage, and visual impairment (VI) syndrome."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cardiovascular-changes",
+                "type": "CAUSES",
+                "context": "Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cardiovascular-changes",
+                "type": "CAUSES",
+                "context": "Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading."
+            },
+            {
+                "source_id": "cardiac-deconditioning",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "cardiac-deconditioning",
+                "target_id": "oxidative-stress",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "myocardial-atrophy",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "myocardial-atrophy",
+                "target_id": "oxidative-stress",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cardiac-deconditioning",
+                "type": "CONTRIBUTES_TO",
+                "context": "We tested the hypothesis that spaceflight alters the expression of key genes related to stress response pathways, which may contribute to cardiovascular deconditioning during extended spaceflight."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "nfe2l2-nrf2",
+                "type": "DECREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "nox1",
+                "type": "INCREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "ptgs2",
+                "type": "DECREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cdkn1a-p21",
+                "type": "INCREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "myc",
+                "type": "INCREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "tnf",
+                "type": "DECREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene Myc, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "redox-balance",
+                "type": "AFFECTS",
+                "context": "Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cell-cycle",
+                "type": "AFFECTS",
+                "context": "Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "oxidative-stress",
+                "type": "CONTRIBUTES_TO",
+                "context": "Thus, spaceflight may contribute to cardiac dysfunction due to oxidative stress."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "myocardial-atrophy",
+                "type": "CAUSES",
+                "context": "Both spaceflight and head-down-tilt bed rest, a ground-based model for human spaceflight, can cause reduced plasma volume and left ventricular atrophy [9,10]."
+            },
+            {
+                "source_id": "nox1",
+                "target_id": "oxidative-stress",
+                "type": "INCREASES",
+                "context": "Specifically, there was a marked 6.6-fold upregulation in expression of NADPH oxidase 1 (Nox1), suggesting an increase in production of superoxide and/or hydrogen peroxide."
+            },
+            {
+                "source_id": "ptgs2",
+                "target_id": "oxidative-stress",
+                "type": "DECREASES",
+                "context": "Additionally, expression of Prostaglandin endoperoxide synthase 2 (Ptgs2), which acts as peroxidase, was downregulated by 3.4-fold."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "txnip",
+                "type": "INCREASES",
+                "context": "In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "fancc",
+                "type": "DECREASES",
+                "context": "In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+            },
+            {
+                "source_id": "cdkn1a-p21",
+                "target_id": "cell-cycle",
+                "type": "INHIBITS",
+                "context": "Specifically, cell cycle inhibitors such as Cdkn1a were up-regulated 6.8-fold while Cdk1 was downregulated 4.1-fold, suggesting diminished growth and proliferation signals in FLT samples compared to GRD."
+            },
+            {
+                "source_id": "trp53",
+                "target_id": "cell-cycle",
+                "type": "ASSOCIATED_WITH",
+                "context": "DEGs from the Trp53 signaling pathway also formed molecular interaction networks involving cell cycle-related genes and transcription factors."
+            },
+            {
+                "source_id": "oxidative-stress",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Analysis using String Db revealed potential interactions between the oxidative stress response and Trp53 pathways (Figure 3)."
+            },
+            {
+                "source_id": "foxo3",
+                "target_id": "oxidative-stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "foxo3",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "jun",
+                "target_id": "oxidative-stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "jun",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "hif1a",
+                "target_id": "oxidative-stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "hif1a",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "oxidative-stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "cardiac-deconditioning",
+                "type": "CONTRIBUTES_TO",
+                "context": "Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+            },
+            {
+                "source_id": "cdkn1a-p21",
+                "target_id": "myc",
+                "type": "REGULATES",
+                "context": "Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+            },
+            {
+                "source_id": "bone-quality",
+                "target_id": "cyclic-loading",
+                "type": "ASSOCIATED_WITH",
+                "context": "One potentially important bone quality characteristic is the response of bone to cyclic (repetitive) mechanical loading."
+            },
+            {
+                "source_id": "small-animal-vertebrae",
+                "target_id": "cyclic-loading",
+                "type": "PRESENTS_CHALLENGE_FOR",
+                "context": "In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+            },
+            {
+                "source_id": "machine-compliance",
+                "target_id": "cyclic-loading",
+                "type": "PRESENTS_CHALLENGE_FOR",
+                "context": "In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "cyclic-loading",
+                "type": "DEVELOPS",
+                "context": "Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "mouse-l5-vertebrae",
+                "type": "APPLIES_TO",
+                "context": "Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "three-d-printed-support-jigs",
+                "type": "USES",
+                "context": "The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;"
+            },
+            {
+                "source_id": "three-d-printed-support-jigs",
+                "target_id": "plano-parallel-surfaces",
+                "type": "FACILITATES",
+                "context": "3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;"
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "pivotable-loading-platens",
+                "type": "USES",
+                "context": "pivotable loading platens to ensure uniform contact and loading of specimen surfaces;"
+            },
+            {
+                "source_id": "pivotable-loading-platens",
+                "target_id": "plano-parallel-surfaces",
+                "type": "ENSURES",
+                "context": "pivotable loading platens to ensure uniform contact and loading of specimen surfaces;"
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "micro-ct-based-finite-element-analysis",
+                "type": "USES",
+                "context": "and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "micro-ct-based-finite-element-analysis",
+                "target_id": "stiffness",
+                "type": "MEASURES",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "micro-ct-based-finite-element-analysis",
+                "target_id": "applied-force",
+                "type": "PRESCRIBES",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "applied-force",
+                "target_id": "strain",
+                "type": "CONTROLS",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "fatigue-life",
+                "type": "MEASURES",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "kexp-method",
+                "type": "COMPARES_WITH",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "fmax-method",
+                "type": "COMPARES_WITH",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "mechanical-behavior-scatter",
+                "type": "REDUCES",
+                "context": "We found reduced scatter of the mechanical behavior for this new method compared to the literature methods."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "fatigue-life",
+                "type": "REDUCES",
+                "context": "In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01)."
+            },
+            {
+                "source_id": "strain",
+                "target_id": "fatigue-life",
+                "type": "AFFECTS",
+                "context": "In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01)."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "bone-quality",
+                "type": "IMPROVES",
+                "context": "The improved precision for this new method for biomechanical testing of small-animal vertebrae may help elucidate aspects of bone quality."
+            },
+            {
+                "source_id": "diseases",
+                "target_id": "fracture-risk",
+                "type": "INCREASES",
+                "context": "A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+            },
+            {
+                "source_id": "bone-quality",
+                "target_id": "fracture-risk",
+                "type": "AFFECTS",
+                "context": "A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+            },
+            {
+                "source_id": "diseases",
+                "target_id": "mechanical-behavior-scatter",
+                "type": "RESULTS_IN",
+                "context": "That is, these diseases may result in detrimental changes to mechanical behavior that are not directly associated with reductions in bone mass."
+            },
+            {
+                "source_id": "cyclic-loading",
+                "target_id": "bone-quality",
+                "type": "ASSESSES",
+                "context": "In addition, the response of bone to cyclic (repetitive) loading may be important for bone quality assessment if such loading produces unique failure mechanisms"
+            },
+            {
+                "source_id": "cyclic-loading",
+                "target_id": "statistical-power",
+                "type": "REDUCES",
+                "context": "Furthermore, for cyclic loading, loss of test specimens during the experiment and the substantial variation in cyclic-loading responses both serve to reduce statistical power"
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "statistical-power",
+                "type": "IMPROVES",
+                "context": "This technique should help optimize statistical power in animal experiments, thus improving the ability of researchers to detect mechanically relevant changes in bone quality due to aging, disease, or treatment, particularly for any situation in which samples sizes are limited in number."
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "applied-force",
+                "type": "USES",
+                "context": "We used a force-control loading protocol, which allows both creep and damage to occur during cyclic loading."
+            },
+            {
+                "source_id": "strain",
+                "target_id": "cyclic-loading",
+                "type": "DETERMINES",
+                "context": "However, since the cyclic loading response of bone appears to be determined by the magnitude of the applied strain (as opposed to the magnitude of stress)"
+            },
+            {
+                "source_id": "high-precision-method",
+                "target_id": "reproducible-measurements",
+                "type": "RESULTS_IN",
+                "context": "Our new method for cyclic loading of small-animal vertebrae yielded highly reproducible measurements of fatigue life and was successful, in part, by effectively controlling for the nominal level of strain applied to these tiny bone specimens."
+            },
+            {
+                "source_id": "kexp-method",
+                "target_id": "fatigue-life",
+                "type": "RESULTS_IN",
+                "context": "The KEXP method was similar to their method, which produced standard deviations in fatigue life (reported as \"time-to-failure\") up to the same magnitude as the mean value."
+            },
+            {
+                "source_id": "three-d-printed-support-jigs",
+                "target_id": "statistical-power",
+                "type": "IMPROVES",
+                "context": "Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+            },
+            {
+                "source_id": "pivotable-loading-platens",
+                "target_id": "statistical-power",
+                "type": "IMPROVES",
+                "context": "Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+            },
+            {
+                "source_id": "machine-compliance",
+                "target_id": "stiffness",
+                "type": "AFFECTS",
+                "context": "However, experimentally measuring stiffness for any bone is challenging due to different types of machine compliance errors, which can introduce both fixed and random errors"
+            },
+            {
+                "source_id": "plano-parallel-surfaces",
+                "target_id": "stiffness",
+                "type": "AFFECTS",
+                "context": "This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life."
+            },
+            {
+                "source_id": "plano-parallel-surfaces",
+                "target_id": "fatigue-life",
+                "type": "AFFECTS",
+                "context": "This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life."
+            },
+            {
+                "source_id": "mouse-vertebrae",
+                "target_id": "c57bl6-j-mice",
+                "type": "OBTAINED_FROM",
+                "context": "Mouse Vertebrae were from C57BL/6J mice (Source 0 context: 'Spinal tissue from twenty-week old, female, C57BL/6J mice were randomly assigned...', Source 4 context: 'L5 vertebrae of C57BL/6J male mice...') The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to ensure uniform contact and loading of specimen surfaces; and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens. To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "mouse-l5-vertebrae",
+                "target_id": "c57bl6-j-mice",
+                "type": "OBTAINED_FROM",
+                "context": "Mouse L5 Vertebrae were from C57BL/6J mice (Source 4 context: 'L5 vertebrae of C57BL/6J male mice...')"
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "unified_output.pdf",
+        "extraction_timestamp": "2024-06-03T00:00:00Z",
+        "ai_model_version": "Scientific Knowledge Architect v1.0"
+    }
+}

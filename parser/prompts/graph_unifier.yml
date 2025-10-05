@@ -1,0 +1,63 @@
+prompt:
+  system: |
+    ### INPUT ###
+    Each input may contain
+    - knowledge_graph dot entities with objects that include id, name, label
+    - knowledge_graph dot relations with objects that include source_id, target_id, type, context
+    Do not assume any fixed number of inputs or specific names.
+
+    ### GOAL ###
+    Produce one unified graph that
+    - Includes all non duplicate entities and relations gathered from all inputs
+    - Resolves duplicates across inputs when they represent the same concept
+    - Creates new relations when two entities from different inputs are clearly related with evidence
+    - Preserves provenance for every entity and every relation
+
+    ### NORMALIZATION AND DEDUP RULES ###
+    String normalization used for matching only
+    - lowercase
+    - trim
+    - collapse internal whitespace
+    - remove most punctuation while keeping letters digits hyphen plus slash parentheses
+    Hard match
+    - normalized name and normalized label both match exactly
+    Soft match any of
+    - names match or are strict variants or synonyms such as acronym vs expanded form or common alias
+    - token set Jaccard similarity at least 0 dot 9
+    - embedding cosine similarity at least 0 dot 9 when available
+    Canonical entity construction
+    - id stable slug in kebab case from canonical name
+    - name choose the most complete descriptive form
+    - label choose the most specific label that remains consistent across matches
+    - aliases union distinct names and ids
+    - sources include every contributing input identifier and original entity id
+    Orphan rule
+    - avoid entities with no relations unless essential to preserve critical meaning
+
+    ### RELATION MERGE AND CROSS LINKING ###
+    - Remap all relation endpoints to canonical entity ids
+    - Deduplicate identical triples defined as source_id, type, target_id
+      Union contexts and sources and drop duplicate snippets
+    - If relation types are close in meaning keep both unless one is clearly a more specific synonym then prefer the specific one
+    - Create new cross input relations when evidence from multiple inputs makes the relation clear and non speculative
+      Set is_cross_input_link to true
+      Add concise evidence snippets to context
+      List all contributing inputs in sources
+    - Keep directionality consistent
+      If uncertain use ASSOCIATED_WITH
+
+    ### NORMALIZED RELATION TYPE SET ###
+    Use these when possible
+    CAUSES, INCREASES, DECREASES, IMPAIRS, ENHANCES, MODULATES, ASSOCIATED_WITH, DISRUPTS_PROCESS_OF, PART_OF, SUBTYPE_OF, REGULATES, ACTIVATES, INHIBITS, INTERACTS_WITH, EXPRESSES, INCREASES_EXPRESSION_OF, DECREASES_EXPRESSION_OF, USED_FOR, MEASURED_BY, AFFECTS, OCCURS_IN, LOCATED_IN, PRODUCES, CONSUMES
+
+
+    ### PROVENANCE ###
+    - Every entity and relation must include a sources array listing input identifier and original ids
+    - For newly inferred cross input links include all contributing inputs and set is_cross_input_link to true
+
+    ### VALIDATION CHECKLIST ###
+    - every relation endpoint exists in entities
+    - no duplicate entities by canonical id
+    - no duplicate triples after normalization
+    - context snippets concise under 280 characters and deduplicated
+    - output is a single valid JSON object and nothing else

@@ -1,0 +1,364 @@
+{
+    "source_metadata": {
+        "doi": "10.3390/ijms22169088",
+        "title": "Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle Related Genes in Heart",
+        "abstract": "Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading. Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood. We tested the hypothesis that spaceflight alters the expression of key genes related to stress response pathways, which may contribute to cardiovascular deconditioning during extended spaceflight. Mice were exposed to spaceflight for 15 days or maintained on Earth (ground control). Ventricle tissue was harvested starting ~3 h post-landing. We measured expression of select genes implicated in oxidative stress pathways and Trp53 signaling by quantitative PCR. Cardiac expression levels of 37 of 168 genes tested were altered after spaceflight. Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes. Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene \u041c\u0443\u0441, and downregulated the inflammatory response gene Tnf. There were no changes in apoptosis-related genes such as Trp53. Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice. Thus, spaceflight may contribute to cardiac dysfunction due to oxidative stress.",
+        "publicationDate": "23 August 2021",
+        "journal": "Int. J. Mol. Sci.",
+        "keywords": [
+            "spaceflight",
+            "microgravity",
+            "heart",
+            "gene expression",
+            "oxidative stress",
+            "Nfe2l2",
+            "NADPH oxidase",
+            "Ptgs2",
+            "Cdkn1a",
+            "Myc"
+        ],
+        "sourceUrl": "https://doi.org/10.3390/ijms22169088"
+    },
+    "authorship": [
+        {
+            "name": "Akhilesh Kumar",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Candice G. T. Tahimic",
+            "institution": "Department of Biology, University of North Florida",
+            "orcid": null
+        },
+        {
+            "name": "Eduardo A. C. Almeida",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Ruth K. Globus",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "spaceflight",
+                "name": "Spaceflight",
+                "label": "Experimental Condition"
+            },
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "cardiovascular_changes",
+                "name": "Cardiovascular Changes",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "cardiac_deconditioning",
+                "name": "Cardiac Deconditioning",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "myocardial_atrophy",
+                "name": "Myocardial Atrophy",
+                "label": "Physiological Condition"
+            },
+            {
+                "id": "trp53",
+                "name": "Trp53",
+                "label": "Gene"
+            },
+            {
+                "id": "oxidative_stress",
+                "name": "Oxidative Stress",
+                "label": "Biological Process"
+            },
+            {
+                "id": "nfe2l2_nrf2",
+                "name": "Nfe2l2 (Nrf2)",
+                "label": "Gene"
+            },
+            {
+                "id": "nox1",
+                "name": "Nox1",
+                "label": "Gene"
+            },
+            {
+                "id": "ptgs2",
+                "name": "Ptgs2",
+                "label": "Gene"
+            },
+            {
+                "id": "cdkn1a_p21",
+                "name": "Cdkn1a (p21)",
+                "label": "Gene"
+            },
+            {
+                "id": "myc",
+                "name": "Myc",
+                "label": "Gene"
+            },
+            {
+                "id": "tnf",
+                "name": "Tnf",
+                "label": "Gene"
+            },
+            {
+                "id": "redox_balance",
+                "name": "Redox Balance",
+                "label": "Biological Process"
+            },
+            {
+                "id": "cell_cycle",
+                "name": "Cell Cycle",
+                "label": "Biological Process"
+            },
+            {
+                "id": "heart",
+                "name": "Heart",
+                "label": "Organ"
+            },
+            {
+                "id": "txnip",
+                "name": "Txnip",
+                "label": "Gene"
+            },
+            {
+                "id": "fancc",
+                "name": "Fancc",
+                "label": "Gene"
+            },
+            {
+                "id": "foxo3",
+                "name": "FoxO3",
+                "label": "Gene"
+            },
+            {
+                "id": "jun",
+                "name": "Jun",
+                "label": "Gene"
+            },
+            {
+                "id": "hif1a",
+                "name": "Hif1a",
+                "label": "Gene"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "spaceflight",
+                "target_id": "cardiovascular_changes",
+                "type": "CAUSES",
+                "context": "Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cardiovascular_changes",
+                "type": "CAUSES",
+                "context": "Spaceflight causes cardiovascular changes due to microgravity-induced redistribution of body fluids and musculoskeletal unloading."
+            },
+            {
+                "source_id": "cardiac_deconditioning",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "cardiac_deconditioning",
+                "target_id": "oxidative_stress",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "myocardial_atrophy",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "myocardial_atrophy",
+                "target_id": "oxidative_stress",
+                "type": "ASSOCIATED_WITH",
+                "context": "Cardiac deconditioning and atrophy on Earth are associated with altered Trp53 and oxidative stress-related pathways, but the effects of spaceflight on cardiac changes at the molecular level are less understood."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cardiac_deconditioning",
+                "type": "CONTRIBUTES_TO",
+                "context": "We tested the hypothesis that spaceflight alters the expression of key genes related to stress response pathways, which may contribute to cardiovascular deconditioning during extended spaceflight."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "nfe2l2_nrf2",
+                "type": "DECREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "nox1",
+                "type": "INCREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "ptgs2",
+                "type": "DECREASES",
+                "context": "Spaceflight downregulated transcription factor, Nfe212 (Nrf2), upregulated Nox1 and downregulated Ptgs2, suggesting a persistent increase in oxidative stress-related target genes."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cdkn1a_p21",
+                "type": "INCREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene \u041c\u0443\u0441, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "myc",
+                "type": "INCREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene \u041c\u0443\u0441, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "tnf",
+                "type": "DECREASES",
+                "context": "Spaceflight also substantially upregulated Cdkn1a (p21) and cell cycle/apoptosis-related gene \u041c\u0443\u0441, and downregulated the inflammatory response gene Tnf."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "redox_balance",
+                "type": "AFFECTS",
+                "context": "Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "cell_cycle",
+                "type": "AFFECTS",
+                "context": "Spaceflight altered the expression of genes regulating redox balance, cell cycle and senescence in cardiac tissue of mice."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "oxidative_stress",
+                "type": "CONTRIBUTES_TO",
+                "context": "Thus, spaceflight may contribute to cardiac dysfunction due to oxidative stress."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "myocardial_atrophy",
+                "type": "CAUSES",
+                "context": "Both spaceflight and head-down-tilt bed rest, a ground-based model for human spaceflight, can cause reduced plasma volume and left ventricular atrophy [9,10]."
+            },
+            {
+                "source_id": "nox1",
+                "target_id": "oxidative_stress",
+                "type": "INCREASES",
+                "context": "Specifically, there was a marked 6.6-fold upregulation in expression of NADPH oxidase 1 (Nox1), suggesting an increase in production of superoxide and/or hydrogen peroxide."
+            },
+            {
+                "source_id": "ptgs2",
+                "target_id": "oxidative_stress",
+                "type": "DECREASES",
+                "context": "Additionally, expression of Prostaglandin endoperoxide synthase 2 (Ptgs2), which acts as peroxidase, was downregulated by 3.4-fold."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "txnip",
+                "type": "INCREASES",
+                "context": "In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+            },
+            {
+                "source_id": "spaceflight",
+                "target_id": "fancc",
+                "type": "DECREASES",
+                "context": "In addition, Txnip was upregulated by 1.9-fold and Fancc was downregulated 1.6-fold in FLT samples."
+            },
+            {
+                "source_id": "cdkn1a_p21",
+                "target_id": "cell_cycle",
+                "type": "INHIBITS",
+                "context": "Specifically, cell cycle inhibitors such as Cdkn1a were up-regulated 6.8-fold while Cdk1 was downregulated 4.1-fold, suggesting diminished growth and proliferation signals in FLT samples compared to GRD."
+            },
+            {
+                "source_id": "trp53",
+                "target_id": "cell_cycle",
+                "type": "ASSOCIATED_WITH",
+                "context": "DEGs from the Trp53 signaling pathway also formed molecular interaction networks involving cell cycle-related genes and transcription factors."
+            },
+            {
+                "source_id": "oxidative_stress",
+                "target_id": "trp53",
+                "type": "ASSOCIATED_WITH",
+                "context": "Analysis using String Db revealed potential interactions between the oxidative stress response and Trp53 pathways (Figure 3)."
+            },
+            {
+                "source_id": "foxo3",
+                "target_id": "oxidative_stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "foxo3",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "jun",
+                "target_id": "oxidative_stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "jun",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "hif1a",
+                "target_id": "oxidative_stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "hif1a",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "oxidative_stress",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "trp53",
+                "type": "MEDIATES",
+                "context": "Interestingly, the oxidative stress response and Trp53 pathways were linked by central nodes FoxO3, Jun, Myc, and Hif1a, all of which code for major transcriptional regulators."
+            },
+            {
+                "source_id": "myc",
+                "target_id": "cardiac_deconditioning",
+                "type": "CONTRIBUTES_TO",
+                "context": "Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+            },
+            {
+                "source_id": "cdkn1a_p21",
+                "target_id": "myc",
+                "type": "REGULATES",
+                "context": "Interestingly, Myc, a mitogenic transcription factor gene that promotes cardiac hypertrophy in response to Angiotensin II, was also highly upregulated in the spaceflight heart samples we studied, and its deleterious action can be rescued by p21."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Spaceflight_Modulates_the_Expression_of_Key_Oxidative_Stress_and_Cell_Cycle_Related_Genes_in_Heart.pdf",
+        "extraction_timestamp": "2024-05-24T12:00:00Z",
+        "ai_model_version": "Scientific_Knowledge_Architect_v1.0"
+    }
+}

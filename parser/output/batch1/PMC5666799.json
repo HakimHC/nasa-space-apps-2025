@@ -1,0 +1,290 @@
+{
+    "source_metadata": {
+        "doi": "10.3390/ijms18102117",
+        "title": "Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System",
+        "abstract": "Space radiation may pose a risk to skeletal health during subsequent aging. Irradiation acutely stimulates bone remodeling in mice, although the long-term influence of space radiation on bone-forming potential (osteoblastogenesis) and possible adaptive mechanisms are not well understood. We hypothesized that ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, with low doses capable of modulating expression of redox-related genes. 16-weeks old, male, C57BL6/J mice were exposed to low linear-energy-transfer (LET) protons (150 MeV/n) or high-LET 56Fe ions (600 MeV/n) using either low (5 or 10 cGy) or high (50 or 200 cGy) doses at NASA's Space Radiation Lab. Five weeks or one year after irradiation, tissues were harvested and analyzed by microcomputed tomography for cancellous microarchitecture and cortical geometry. Marrow-derived, adherent cells were grown under osteoblastogenic culture conditions. Cell lysates were analyzed by RT-PCR during the proliferative or mineralizing phase of growth, and differentiation was analyzed by imaging mineralized nodules. As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume. Marrow cells produced mineralized nodules ex vivo regardless of radiation type or dose; 56Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 1 year post-IR). After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45. The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs \u03b3) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells. In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis. Doses below 50 cGy did not elicit widespread responses in any parameter measured. We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss.",
+        "publicationDate": "10 October 2017",
+        "journal": "International Journal of Molecular Sciences",
+        "keywords": [
+            "cancellous bone",
+            "osteoblast",
+            "ionizing radiation",
+            "spaceflight",
+            "oxidative stress"
+        ],
+        "sourceUrl": "www.mdpi.com/journal/ijms"
+    },
+    "authorship": [
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Luan H. Tran",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Ann-Sofie Schreurs",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Yasaman Shirazi-Fard",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Akhilesh Kumar",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Diane Hilton",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Candice G. T. Tahimic",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Ruth K. Globus",
+            "institution": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "space_radiation",
+                "name": "Space radiation",
+                "label": "Radiation"
+            },
+            {
+                "id": "skeletal_health",
+                "name": "Skeletal health",
+                "label": "Biological Process"
+            },
+            {
+                "id": "oxidative_stress",
+                "name": "Oxidative stress",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoblastogenesis",
+                "name": "Osteoblastogenesis",
+                "label": "Biological Process"
+            },
+            {
+                "id": "ionizing_radiation",
+                "name": "Ionizing radiation",
+                "label": "Radiation"
+            },
+            {
+                "id": "low_let_protons",
+                "name": "Low-LET protons",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "high_let_56fe_ions",
+                "name": "High-LET 56Fe ions",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "c57bl6_j_mice",
+                "name": "C57BL6/J mice",
+                "label": "Organism"
+            },
+            {
+                "id": "cancellous_bone_volume_total_volume",
+                "name": "Cancellous bone volume/total volume",
+                "label": "Biological Metric"
+            },
+            {
+                "id": "mineralized_nodules",
+                "name": "Mineralized nodules",
+                "label": "Biological Structure"
+            },
+            {
+                "id": "catalase",
+                "name": "Catalase",
+                "label": "Gene"
+            },
+            {
+                "id": "gadd45",
+                "name": "Gadd45",
+                "label": "Gene"
+            },
+            {
+                "id": "superoxide_dismutase_sod",
+                "name": "Superoxide dismutase (SOD)",
+                "label": "Enzyme"
+            },
+            {
+                "id": "osteoprogenitors",
+                "name": "Osteoprogenitors",
+                "label": "Cell Type"
+            },
+            {
+                "id": "low_let_137cs_gamma_radiation",
+                "name": "Low-LET 137Cs \u03b3 radiation",
+                "label": "Radiation Type"
+            },
+            {
+                "id": "bone_loss",
+                "name": "Bone loss",
+                "label": "Pathology"
+            },
+            {
+                "id": "bone_remodeling",
+                "name": "Bone remodeling",
+                "label": "Biological Process"
+            },
+            {
+                "id": "redox_related_genes",
+                "name": "Redox-related genes",
+                "label": "Gene Category"
+            },
+            {
+                "id": "alpl",
+                "name": "Alpl",
+                "label": "Gene"
+            },
+            {
+                "id": "cu_znsod",
+                "name": "CuZnSOD",
+                "label": "Gene"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "space_radiation",
+                "target_id": "skeletal_health",
+                "type": "POSES_RISK_TO",
+                "context": "Space radiation may pose a risk to skeletal health during subsequent aging."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "bone_remodeling",
+                "type": "STIMULATES",
+                "context": "Irradiation acutely stimulates bone remodeling in mice, although the long-term influence of space radiation on bone-forming potential (osteoblastogenesis) and possible adaptive mechanisms are not well understood."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "osteoblastogenesis",
+                "type": "IMPAIRS",
+                "context": "We hypothesized that ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, with low doses capable of modulating expression of redox-related genes."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "cancellous_bone_volume_total_volume",
+                "type": "DECREASES",
+                "context": "As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+            },
+            {
+                "source_id": "low_let_protons",
+                "target_id": "cancellous_bone_volume_total_volume",
+                "type": "DECREASES",
+                "context": "As expected, a high dose (200 cGy), but not lower doses, of either 56Fe or protons caused a loss of cancellous bone volume/total volume."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "osteoblastogenesis",
+                "type": "INHIBITS",
+                "context": "56Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 1 year post-IR)."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "catalase",
+                "type": "INCREASES",
+                "context": "After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "gadd45",
+                "type": "INCREASES",
+                "context": "After 5 weeks, irradiation (protons or 56Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose 56Fe (200 cGy) increased Catalase and Gadd45."
+            },
+            {
+                "source_id": "superoxide_dismutase_sod",
+                "target_id": "osteoprogenitors",
+                "type": "PROTECTS",
+                "context": "The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs \u03b3) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+            },
+            {
+                "source_id": "low_let_137cs_gamma_radiation",
+                "target_id": "osteoprogenitors",
+                "type": "CAUSES_DAMAGE_TO",
+                "context": "The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (137Cs \u03b3) when irradiated in vitro, but had limited protective effects on high-LET 56Fe-exposed cells."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "bone_loss",
+                "type": "CAUSES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "low_let_protons",
+                "target_id": "bone_loss",
+                "type": "CAUSES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "redox_related_genes",
+                "type": "INCREASES",
+                "context": "In sum, either protons or 56Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET 56Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "osteoblastogenesis",
+                "type": "IMPAIRS",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "redox_related_genes",
+                "type": "REGULATES",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "redox_related_genes",
+                "target_id": "bone_loss",
+                "type": "CONTRIBUTES_TO",
+                "context": "We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss."
+            },
+            {
+                "source_id": "oxidative_stress",
+                "target_id": "skeletal_health",
+                "type": "POSES_RISK_TO",
+                "context": "Structural degradation and oxidative stress following exposure to space radiation potentially endangers skeletal health of astronauts, both during the mission and later in life."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "mineralized_nodules",
+                "type": "DECREASES",
+                "context": "After quantifying the nodule area, irradiation with 56Fe (200 cGy) tended to cause a \u201391% decrement (p = 0.06, Figure 4A,B) in the mineralization area (median) as compared to sham-irradiated controls."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "alpl",
+                "type": "DECREASES",
+                "context": "Radiation exposure did not modify expression levels for most of the genes analyzed during the mineralization phase (Table 2), although a high dose of 56Fe (200 cGy) tended to decrease expression of the osteoblast differentiation gene Alpl by -60% (p = 0.12), Figure 4C."
+            },
+            {
+                "source_id": "high_let_56fe_ions",
+                "target_id": "cu_znsod",
+                "type": "INCREASES",
+                "context": "Additionally, a low dose of 56Fe (10 cGy) increased the expression of the antioxidant gene CuZnSOD (+90%) as compared to sham-controls, whereas proton exposure did not modify expression levels for any of the genes assayed [23]."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Dose_and_Ion-Dependent_Effects_in_the_Oxidative_Stress_Response_to_Space-Like_Radiation_Exposure_in_the_Skeletal_System.pdf",
+        "extraction_timestamp": "2024-05-16T12:00:00Z",
+        "ai_model_version": "1.0"
+    }
+}

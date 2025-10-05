@@ -1,0 +1,1968 @@
+{
+    "source_metadata": {
+        "doi": "10.1371/journal.pone.0061372",
+        "title": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN11a/p21",
+        "abstract": "Bone is a dynamically remodeled tissue that requires gravity-mediated mechanical stimulation for maintenance of mineral content and structure. Homeostasis in bone occurs through a balance in the activities and signaling of osteoclasts, osteoblasts, and osteocytes, as well as proliferation and differentiation of their stem cell progenitors. Microgravity and unloading are known to cause osteoclast-mediated bone resorption; however, we hypothesize that osteocytic osteolysis, and cell cycle arrest during osteogenesis may also contribute to bone loss in space. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%, and bone thickness of 11.91%. TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration. High-resolution X-ray nanoCT studies revealed signs of lacunar osteolysis, including increases in cross-sectional area (+17%, p = 0.022), perimeter (+14%, p = 0.008), and canalicular diameter (+6%, p = 0.037). Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01), with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis. Furthermore, expression of CDKN11a/p21 in bone increased 3.31 fold (p<0.01), and was localized to osteoblasts, possibly inhibiting the cell cycle during tissue regeneration as well as conferring apoptosis resistance to these cells. Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01), possibly associated with the quiescent survival-promoting function of CDKN11a/p21. In conclusion, our findings identify the pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN11a/p21-mediated osteogenic cell cycle arrest.",
+        "publicationDate": "April 18, 2013",
+        "journal": "PLoS ONE",
+        "keywords": [
+            "Microgravity",
+            "Bone Loss",
+            "Osteoclastic Activity",
+            "Osteocytic Osteolysis",
+            "Osteoblastic Cell Cycle Inhibition",
+            "CDKN11a/p21"
+        ],
+        "sourceUrl": "https://doi.org/10.1371/journal.pone.0061372"
+    },
+    "authorship": [
+        {
+            "name": "Elizabeth A. Blaber",
+            "institution": "Space Biosciences Division, NASA Ames Research Center; School of Biotechnology and Biomolecular Sciences, University of New South Wales",
+            "orcid": null
+        },
+        {
+            "name": "Natalya Dvorochkin",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Chialing Lee",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Rukhsana Yousuf",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Piero Pianetta",
+            "institution": "Stanford Synchrotron Radiation Lightsource, SLAC National Accelerator Laboratory",
+            "orcid": null
+        },
+        {
+            "name": "Ruth K. Globus",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Brendan P. Burns",
+            "institution": "School of Biotechnology and Biomolecular Sciences, University of New South Wales",
+            "orcid": null
+        },
+        {
+            "name": "Eduardo A. C. Almeida",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Michael R. Benoit",
+            "institution": "Microbiology & Immunology Department, Stanford University",
+            "orcid": null
+        },
+        {
+            "name": "Carolyn G. Conant",
+            "institution": "Microbiology & Immunology Department, Stanford University",
+            "orcid": null
+        },
+        {
+            "name": "Cristian Ionescu-Zanetti",
+            "institution": "Fluxion Biosciences Inc.",
+            "orcid": null
+        },
+        {
+            "name": "Michael Schwartz",
+            "institution": "Fluxion Biosciences Inc.",
+            "orcid": null
+        },
+        {
+            "name": "A. Matin",
+            "institution": "Microbiology & Immunology Department, Stanford University",
+            "orcid": null
+        },
+        {
+            "name": "Macarena Parra",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America; Universities Space Research Association, Mountain View, California, United States of America; Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, California, United States of America; Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jimmy Jung",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Travis D. Boone",
+            "institution": "Office of the Director, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Luan Tran",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Mark Brown",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Matthew Chin",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Tori Chinn",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jacob Cohen",
+            "institution": "NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Robert Doebler",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Dzung Hoang",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Elizabeth Hyde",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Matthew Lera",
+            "institution": "KBRWyle, Mountain View, California, United States of America; Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Louie T. Luzod",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Mark Mallinson",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Oana Marcu",
+            "institution": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Youssef Mohamedaly",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Antonio J. Ricco",
+            "institution": "Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America; Stanford University, Palo Alto, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Kathleen Rubins",
+            "institution": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Gregory D. Sgarlato",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; KBRWyle, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Rafael O. Talavera",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Peter Tong",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America; Millenium Engineering & Integration Co, Mountain View, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Eddie Uribe",
+            "institution": "Applications Development, Claremont Biosolutions, Upland, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Jeffrey Williams",
+            "institution": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Diana Wu",
+            "institution": "KBRWyle, Mountain View, California, United States of America; Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Rukhsana Yousuf",
+            "institution": "",
+            "orcid": null
+        },
+        {
+            "name": "Charles S. Richey",
+            "institution": "",
+            "orcid": null
+        },
+        {
+            "name": "Julie Schonfeld",
+            "institution": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America",
+            "orcid": null
+        },
+        {
+            "name": "Nelson Adolfo L\u00f3pez Garz\u00f3n",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Mar\u00eda Virginia Pinz\u00f3n-Fern\u00e1ndez",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Jhan S. Saavedra T.",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Humberto A. Nati-Castillo",
+            "institution": "Interinstitutional Internal Medicine Group (GIMI 1), Department of Internal Medicine, Universidad Libre, Cali 760031, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Marlon Arias-Intriago",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        },
+        {
+            "name": "Camila Salazar-Santoliva",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        },
+        {
+            "name": "Juan S. Izquierdo-Condoy",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        },
+        {
+            "name": "Takanobu Mashiko",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Koji Kanayama",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Natsumi Saito",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Takako Shirado",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Rintaro Asahi",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Masanori Mori",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Kotaro Yoshimura",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "P.K. Valonen",
+            "institution": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, MA, 02139 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "F.T. Moutos",
+            "institution": "Departments of Surgery, Biomedical Engineering, and Mechanical Engineering & Materials Science, Duke University Medical Center, Durham, NC 27710 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "A. Kusanagi",
+            "institution": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, MA, 02139 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "M. Moretti",
+            "institution": "I.R.C.C.S. Galeazzi Orthopedic Institute and MIT Research Affiliate, Via R. Galeazzi 4, Milan 20161, Italy",
+            "orcid": "null"
+        },
+        {
+            "name": "B.O. Diekman",
+            "institution": "Departments of Surgery, Biomedical Engineering, and Mechanical Engineering & Materials Science, Duke University Medical Center, Durham, NC 27710 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "J.F. Welter",
+            "institution": "Skeletal Research Center, Department of Biology, Case Western Reserve University, Cleveland, OH, 44106 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "A.I. Caplan",
+            "institution": "Skeletal Research Center, Department of Biology, Case Western Reserve University, Cleveland, OH, 44106 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "F. Guilak",
+            "institution": "Departments of Surgery, Biomedical Engineering, and Mechanical Engineering & Materials Science, Duke University Medical Center, Durham, NC 27710 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "L.E. Freed",
+            "institution": "Biomedical Engineering Group, C.S. Draper Laboratory and MIT-Affiliated Research Scientist, 555 Technology Square-Mail Stop 32, Cambridge, MA 02139-4307 USA",
+            "orcid": "null"
+        },
+        {
+            "name": "Alexander Andreev-Andrievskiy",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Anfisa Popova",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Richard Boyle",
+            "institution": "Bio-Visualization, Imaging and Simulation Technology Center (BioVIS), NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Jeffrey Alberts",
+            "institution": "Indiana University, Department of Psychological and Brain Sciences",
+            "orcid": null
+        },
+        {
+            "name": "Boris Shenkman",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Olga Vinogradova",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Oleg Dolgov",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Konstantin Anokhin",
+            "institution": "Anokhin Institute of Normal Physiology, Russian Academy of Medical Sciences; Kurchatov NBIC-center, National Research Centre \"Kurchatov Institute\"",
+            "orcid": null
+        },
+        {
+            "name": "Darya Tsvirkun",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Pavel Soldatov",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Tatyana Nemirovskaya",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Eugeniy Ilyin",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        },
+        {
+            "name": "Vladimir Sychev",
+            "institution": "Institute for Biomedical Problems, Russian Academy of Sciences; Moscow State University, Biology Faculty",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Condition"
+            },
+            {
+                "id": "bone-loss",
+                "name": "Bone Loss",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoclastic-activity",
+                "name": "Osteoclastic Activity",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteocytic-osteolysis",
+                "name": "Osteocytic Osteolysis",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoblastic-cell-cycle-inhibition",
+                "name": "Osteoblastic Cell Cycle Inhibition",
+                "label": "Biological Process"
+            },
+            {
+                "id": "cdkn1a-p21",
+                "name": "CDKN1a/p21",
+                "label": "Protein"
+            },
+            {
+                "id": "bone",
+                "name": "Bone",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "osteoclasts",
+                "name": "Osteoclasts",
+                "label": "Cell Type"
+            },
+            {
+                "id": "osteocytes",
+                "name": "Osteocytes",
+                "label": "Cell Type"
+            },
+            {
+                "id": "osteoblasts",
+                "name": "Osteoblasts",
+                "label": "Cell Type"
+            },
+            {
+                "id": "pelvis",
+                "name": "Pelvis",
+                "label": "Anatomical Part"
+            },
+            {
+                "id": "bone-volume-fraction",
+                "name": "Bone Volume Fraction",
+                "label": "Measurement"
+            },
+            {
+                "id": "bone-thickness",
+                "name": "Bone Thickness",
+                "label": "Measurement"
+            },
+            {
+                "id": "trap-positive-osteoclast-covered-trabecular-bone-surfaces",
+                "name": "TRAP-positive Osteoclast-covered Trabecular Bone Surfaces",
+                "label": "Anatomical Structure Feature"
+            },
+            {
+                "id": "matrix-metalloproteinases-mmps",
+                "name": "Matrix Metalloproteinases (MMPs)",
+                "label": "Protein Family"
+            },
+            {
+                "id": "trp53",
+                "name": "Trp53",
+                "label": "Protein"
+            },
+            {
+                "id": "femoral-region",
+                "name": "Femoral Region",
+                "label": "Anatomical Part"
+            },
+            {
+                "id": "spaceflight",
+                "name": "Spaceflight",
+                "label": "Experimental Condition"
+            },
+            {
+                "id": "bone-resorption",
+                "name": "Bone Resorption",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteogenic-cell-cycle-arrest",
+                "name": "Osteogenic Cell Cycle Arrest",
+                "label": "Biological Process"
+            },
+            {
+                "id": "high-throughput-screening",
+                "name": "High-Throughput Screening",
+                "label": "Method"
+            },
+            {
+                "id": "flow-biofilms",
+                "name": "Flow Biofilms",
+                "label": "Biological Entity"
+            },
+            {
+                "id": "bioflux-device",
+                "name": "BioFlux Device",
+                "label": "Device"
+            },
+            {
+                "id": "microfluidic-channels",
+                "name": "Microfluidic Channels",
+                "label": "Component"
+            },
+            {
+                "id": "pneumatic-pump",
+                "name": "Pneumatic Pump",
+                "label": "Component"
+            },
+            {
+                "id": "plate-readers",
+                "name": "Plate Readers",
+                "label": "Instrument"
+            },
+            {
+                "id": "biofilm-viability",
+                "name": "Biofilm Viability",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "green-fluorescent-protein-gfp",
+                "name": "Green Fluorescent Protein (GFP)",
+                "label": "Marker"
+            },
+            {
+                "id": "propidium-iodide-pi",
+                "name": "Propidium Iodide (PI)",
+                "label": "Stain"
+            },
+            {
+                "id": "pseudomonas-aeruginosa-pao1",
+                "name": "Pseudomonas aeruginosa PAO1",
+                "label": "Organism"
+            },
+            {
+                "id": "antimicrobial-agents",
+                "name": "Antimicrobial Agents",
+                "label": "Compound"
+            },
+            {
+                "id": "static-biofilms",
+                "name": "Static Biofilms",
+                "label": "Biological Entity"
+            },
+            {
+                "id": "fluorescence-microscope-image-analysis",
+                "name": "Fluorescence Microscope Image Analysis",
+                "label": "Method"
+            },
+            {
+                "id": "colony-counting",
+                "name": "Colony Counting",
+                "label": "Method"
+            },
+            {
+                "id": "live-dead-baclight-stain",
+                "name": "LIVE/DEAD BacLight Stain",
+                "label": "Stain"
+            },
+            {
+                "id": "wetlab-2-system",
+                "name": "WetLab-2 System",
+                "label": "System"
+            },
+            {
+                "id": "rna-isolation",
+                "name": "RNA Isolation",
+                "label": "Process"
+            },
+            {
+                "id": "rt-qpcr",
+                "name": "RT-qPCR",
+                "label": "Method"
+            },
+            {
+                "id": "gene-expression-analysis",
+                "name": "Gene Expression Analysis",
+                "label": "Analysis"
+            },
+            {
+                "id": "international-space-station-iss",
+                "name": "International Space Station (ISS)",
+                "label": "Location"
+            },
+            {
+                "id": "escherichia-coli",
+                "name": "Escherichia coli",
+                "label": "Organism"
+            },
+            {
+                "id": "mouse-liver-tissue",
+                "name": "Mouse Liver Tissue",
+                "label": "Biological Sample"
+            },
+            {
+                "id": "dna-calibration-standards",
+                "name": "DNA Calibration Standards",
+                "label": "Reagent"
+            },
+            {
+                "id": "smartcycler",
+                "name": "SmartCycler",
+                "label": "Instrument"
+            },
+            {
+                "id": "sample-preparation-module-spm",
+                "name": "Sample Preparation Module (SPM)",
+                "label": "Module"
+            },
+            {
+                "id": "gas-bubbles",
+                "name": "Gas Bubbles",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "standard-caps",
+                "name": "Standard Caps",
+                "label": "Component"
+            },
+            {
+                "id": "taqman-assays",
+                "name": "TaqMan Assays",
+                "label": "Assay"
+            },
+            {
+                "id": "centrifuge",
+                "name": "Centrifuge",
+                "label": "Instrument"
+            },
+            {
+                "id": "dna",
+                "name": "DNA",
+                "label": "Molecule"
+            },
+            {
+                "id": "rna",
+                "name": "RNA",
+                "label": "Molecule"
+            },
+            {
+                "id": "molecular-biology",
+                "name": "Molecular Biology",
+                "label": "Field"
+            },
+            {
+                "id": "fluid-flow",
+                "name": "Fluid Flow",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "hydrostatic-pressure",
+                "name": "Hydrostatic Pressure",
+                "label": "Phenomenon"
+            },
+            {
+                "id": "immune-system",
+                "name": "Immune System",
+                "label": "Organ System"
+            },
+            {
+                "id": "cancer",
+                "name": "Cancer",
+                "label": "Disease"
+            },
+            {
+                "id": "tissue-regeneration",
+                "name": "Tissue Regeneration",
+                "label": "Biological Process"
+            },
+            {
+                "id": "stem-cells",
+                "name": "Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cardiomyocytes",
+                "name": "Cardiomyocytes",
+                "label": "Cell Type"
+            },
+            {
+                "id": "hepatic-metabolism",
+                "name": "Hepatic Metabolism",
+                "label": "Biological Process"
+            },
+            {
+                "id": "endothelial-function",
+                "name": "Endothelial Function",
+                "label": "Biological Process"
+            },
+            {
+                "id": "bone-mechanotransduction",
+                "name": "Bone Mechanotransduction",
+                "label": "Biological Process"
+            },
+            {
+                "id": "t-cells",
+                "name": "T Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "macrophages",
+                "name": "Macrophages",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cancer-stem-cells",
+                "name": "Cancer Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "thyroid-cancer-cells",
+                "name": "Thyroid Cancer Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "hippo-pathway",
+                "name": "Hippo Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "pi3k-akt-pathway",
+                "name": "PI3K-Akt Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "cellular-proliferation",
+                "name": "Cellular Proliferation",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "cellular-differentiation",
+                "name": "Cellular Differentiation",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "apoptosis",
+                "name": "Apoptosis",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "ras-pathway",
+                "name": "RAS Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "bacterial-pathogens",
+                "name": "Bacterial Pathogens",
+                "label": "Biological Entity"
+            },
+            {
+                "id": "human-adipose-derived-stem-cells",
+                "name": "Human Adipose-Derived Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "microgravity-culture",
+                "name": "Microgravity Culture",
+                "label": "Culture Condition"
+            },
+            {
+                "id": "stirred-microspheres",
+                "name": "Stirred Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "polystyrene-microspheres",
+                "name": "Polystyrene Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "collagen-microspheres",
+                "name": "Collagen Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "ssea-3",
+                "name": "SSEA-3",
+                "label": "Biomarker"
+            },
+            {
+                "id": "pluripotent-markers",
+                "name": "Pluripotent Markers",
+                "label": "Biomarker Category"
+            },
+            {
+                "id": "colony-formation",
+                "name": "Colony Formation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "network-formation",
+                "name": "Network Formation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "multilineage-mesenchymal-differentiation",
+                "name": "Multilineage Mesenchymal Differentiation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "regenerative-therapies",
+                "name": "Regenerative Therapies",
+                "label": "Application"
+            },
+            {
+                "id": "adult-stem-cell-transplantations",
+                "name": "Adult Stem Cell Transplantations",
+                "label": "Medical Procedure"
+            },
+            {
+                "id": "embryonic-stem-cells",
+                "name": "Embryonic Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "stemness",
+                "name": "Stemness",
+                "label": "Biological Property"
+            },
+            {
+                "id": "ssea-3-positive-hascs",
+                "name": "SSEA-3 Positive hASCs",
+                "label": "Cell Population"
+            },
+            {
+                "id": "highly-functional-hascs",
+                "name": "Highly Functional hASCs",
+                "label": "Cell Population"
+            },
+            {
+                "id": "normal-culture-conditions",
+                "name": "Normal Culture Conditions",
+                "label": "Culture Condition"
+            },
+            {
+                "id": "muse-cells",
+                "name": "Muse Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cell-retention",
+                "name": "Cell Retention",
+                "label": "Biological Process"
+            },
+            {
+                "id": "hms-cells",
+                "name": "Adult Human Mesenchymal Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "woven-pcl-scaffolds",
+                "name": "3D-Woven Poly(\u03b5-Caprolactone) Scaffolds",
+                "label": "Material"
+            },
+            {
+                "id": "cartilage-grafts",
+                "name": "Mechanically Functional Cartilage Grafts",
+                "label": "Biological Product"
+            },
+            {
+                "id": "tissue-engineering",
+                "name": "Tissue Engineering",
+                "label": "Process"
+            },
+            {
+                "id": "chondrogenesis",
+                "name": "Chondrogenesis",
+                "label": "Biological Process"
+            },
+            {
+                "id": "mechanical-properties",
+                "name": "Mechanical Properties",
+                "label": "Property"
+            },
+            {
+                "id": "oscillating-bioreactors",
+                "name": "Oscillating Bioreactors",
+                "label": "Equipment"
+            },
+            {
+                "id": "static-culture",
+                "name": "Static Culture",
+                "label": "Process"
+            },
+            {
+                "id": "dm1-medium",
+                "name": "Differentiation Medium 1 (DM1)",
+                "label": "Culture Medium"
+            },
+            {
+                "id": "dm2-medium",
+                "name": "Differentiation Medium 2 (DM2)",
+                "label": "Culture Medium"
+            },
+            {
+                "id": "chondrogenic-additives",
+                "name": "Chondrogenic Additives",
+                "label": "Chemical Compound"
+            },
+            {
+                "id": "serum",
+                "name": "Serum",
+                "label": "Chemical Compound"
+            },
+            {
+                "id": "total-collagen-content",
+                "name": "Total Collagen Content",
+                "label": "Measurement"
+            },
+            {
+                "id": "gag-content",
+                "name": "Glycosaminoglycans (GAG) Content",
+                "label": "Measurement"
+            },
+            {
+                "id": "collagen-type-ii-expression",
+                "name": "Collagen Type II Expression",
+                "label": "Biological Process"
+            },
+            {
+                "id": "bion-m-1-biosatellite",
+                "name": "Bion-M 1 biosatellite",
+                "label": "Spacecraft"
+            },
+            {
+                "id": "russia-space-biomedical-research-program",
+                "name": "Russia's space biomedical research program",
+                "label": "Program"
+            },
+            {
+                "id": "mice",
+                "name": "Mice",
+                "label": "Animal Model"
+            },
+            {
+                "id": "physiological-adaptation",
+                "name": "Physiological systems adaptation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "training-program",
+                "name": "Training program",
+                "label": "Methodology"
+            },
+            {
+                "id": "mouse-selection-program",
+                "name": "Mouse selection program",
+                "label": "Methodology"
+            },
+            {
+                "id": "in-vivo-measurements",
+                "name": "In vivo measurements",
+                "label": "Methodology"
+            },
+            {
+                "id": "in-vitro-studies",
+                "name": "In vitro studies",
+                "label": "Methodology"
+            },
+            {
+                "id": "control-experiment",
+                "name": "Control experiment",
+                "label": "Experiment"
+            },
+            {
+                "id": "housing-conditions",
+                "name": "Housing conditions",
+                "label": "Environmental Factor"
+            },
+            {
+                "id": "paste-food-diet",
+                "name": "Paste food diet",
+                "label": "Diet"
+            },
+            {
+                "id": "biomedical-studies",
+                "name": "Biomedical studies",
+                "label": "Research Area"
+            },
+            {
+                "id": "disadaptation-earth-gravity",
+                "name": "Disadaptation to Earth's gravity",
+                "label": "Biological Response"
+            },
+            {
+                "id": "telemetry-probes",
+                "name": "Telemetry probes",
+                "label": "Device"
+            },
+            {
+                "id": "open-field-test",
+                "name": "Open field test",
+                "label": "Behavioral Test"
+            },
+            {
+                "id": "behavioral-activity",
+                "name": "Behavioral activity",
+                "label": "Biological Measurement"
+            },
+            {
+                "id": "hardware-malfunction",
+                "name": "Hardware malfunction",
+                "label": "System Failure"
+            },
+            {
+                "id": "food-distribution-system",
+                "name": "Food distribution system",
+                "label": "System Component"
+            },
+            {
+                "id": "sensorimotor-systems",
+                "name": "Sensorimotor systems",
+                "label": "Biological System"
+            },
+            {
+                "id": "aggression",
+                "name": "Aggression",
+                "label": "Behavior"
+            },
+            {
+                "id": "mitochondrial-biogenesis",
+                "name": "Mitochondrial Biogenesis",
+                "label": "Biological Process"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "microgravity",
+                "target_id": "bone-loss",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21; At the organ level, microgravity induces notable changes in ... accelerated bone loss; Astronauts ... experience accelerated bone mass loss ... in zero-gravity conditions [37-39]. accelerated bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. decreased proliferation and increased apoptosis. Microgravity and unloading are known to cause osteoclast-mediated bone resorption; however, we hypothesize that osteocytic osteolysis, and cell cycle arrest during osteogenesis may also contribute to bone loss in space. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%, and bone thickness of 11.91%. TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration. High-resolution X-ray nanoCT studies revealed signs of lacunar osteolysis, including increases in cross-sectional area (+17%, p = 0.022), perimeter (+14%, p = 0.008), and canalicular diameter (+6%, p = 0.037). Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01), with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis. Furthermore, expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01), and was localized to osteoblasts, possibly inhibiting the cell cycle during tissue regeneration as well as conferring apoptosis resistance to these cells. Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01), possibly associated with the quiescent survival-promoting function of CDKN1a/p21. In conclusion, our findings identify the pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism. By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals. It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system. Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]. To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments. The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus). The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity. The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study. Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet. The results of the preliminary tests were used for the selection of homogenous groups. After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research. Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA). In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation, including increased sarcomere length and nuclear eccentricity. These advancements enable the development of functional cardiomyocytes, presenting promising therapeutic opportunities for treating cardiac diseases, such as myocardial infarctions. These findings underscore the dual implications of microgravity for space medicine and terrestrial health. They highlight its potential to drive advances in regenerative therapies, oncology, and immunological interventions. Continued research into the biological effects of microgravity is essential for protecting astronaut health during prolonged space missions and fostering biomedical innovations with transformative applications on Earth. Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. Dendritic cells, pivotal in T lymphocyte activation via antigen presentation, are also adversely affected. B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis. Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes. At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB. Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells. One prominent effect is the inhibition of cell proliferation, which delays the repair of damaged blood vessels. Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis. Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]. Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction. One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies. Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages, offering a promising avenue for regenerative medicine and cell therapies [55-57]. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism. By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteoclastic-activity",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteocytic-osteolysis",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteoblastic-cell-cycle-inhibition",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteoclastic-activity",
+                "target_id": "bone-loss",
+                "type": "AFFECTS",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteocytic-osteolysis",
+                "target_id": "bone-loss",
+                "type": "AFFECTS",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteoblastic-cell-cycle-inhibition",
+                "target_id": "bone-loss",
+                "type": "AFFECTS",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone-volume-fraction",
+                "type": "MODULATES",
+                "context": "Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone-thickness",
+                "type": "MODULATES",
+                "context": "and bone thickness of 11.91%."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "trap-positive-osteoclast-covered-trabecular-bone-surfaces",
+                "type": "MODULATES",
+                "context": "TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004)"
+            },
+            {
+                "source_id": "trap-positive-osteoclast-covered-trabecular-bone-surfaces",
+                "target_id": "osteoclastic-activity",
+                "type": "ASSOCIATED_WITH",
+                "context": "TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "matrix-metalloproteinases-mmps",
+                "type": "MODULATES",
+                "context": "Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01)"
+            },
+            {
+                "source_id": "matrix-metalloproteinases-mmps",
+                "target_id": "osteocytes",
+                "type": "LOCATED_IN",
+                "context": "with MMP10 localized to osteocytes"
+            },
+            {
+                "source_id": "matrix-metalloproteinases-mmps",
+                "target_id": "osteocytic-osteolysis",
+                "type": "ASSOCIATED_WITH",
+                "context": "with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cdkn1a-p21",
+                "type": "MODULATES",
+                "context": "expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01)"
+            },
+            {
+                "source_id": "cdkn1a-p21",
+                "target_id": "osteoblasts",
+                "type": "LOCATED_IN",
+                "context": "and was localized to osteoblasts"
+            },
+            {
+                "source_id": "cdkn1a-p21",
+                "target_id": "osteogenic-cell-cycle-arrest",
+                "type": "MODULATES",
+                "context": "possibly inhibiting the cell cycle during tissue regeneration"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "trp53",
+                "type": "MODULATES",
+                "context": "Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01)"
+            },
+            {
+                "source_id": "trp53",
+                "target_id": "cdkn1a-p21",
+                "type": "ASSOCIATED_WITH",
+                "context": "possibly associated with the quiescent survival-promoting function of CDKN1a/p21."
+            },
+            {
+                "source_id": "bioflux-device",
+                "target_id": "microfluidic-channels",
+                "type": "PART_OF",
+                "context": "We describe here a new method using a device comprised of microfluidic channels and a distributed pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms."
+            },
+            {
+                "source_id": "bioflux-device",
+                "target_id": "pneumatic-pump",
+                "type": "PART_OF",
+                "context": "We describe here a new method using a device comprised of microfluidic channels and a distributed pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms."
+            },
+            {
+                "source_id": "bioflux-device",
+                "target_id": "plate-readers",
+                "type": "ASSOCIATED_WITH",
+                "context": "This device allows fine control of continuous or intermittent fluid flow over a broad range of flow rates, and the use of a standard well plate format provides compatibility with plate readers."
+            },
+            {
+                "source_id": "green-fluorescent-protein-gfp",
+                "target_id": "biofilm-viability",
+                "type": "USED_FOR",
+                "context": "We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+            },
+            {
+                "source_id": "propidium-iodide-pi",
+                "target_id": "biofilm-viability",
+                "type": "USED_FOR",
+                "context": "We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+            },
+            {
+                "source_id": "plate-readers",
+                "target_id": "biofilm-viability",
+                "type": "MEASURED_BY",
+                "context": "We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability."
+            },
+            {
+                "source_id": "biofilm-viability",
+                "target_id": "colony-counting",
+                "type": "ASSOCIATED_WITH",
+                "context": "The biofilm viability measured with the plate reader agreed with that determined using plate counts, as well as with the results of fluorescence microscope image analysis."
+            },
+            {
+                "source_id": "biofilm-viability",
+                "target_id": "fluorescence-microscope-image-analysis",
+                "type": "ASSOCIATED_WITH",
+                "context": "The biofilm viability measured with the plate reader agreed with that determined using plate counts, as well as with the results of fluorescence microscope image analysis."
+            },
+            {
+                "source_id": "bioflux-device",
+                "target_id": "high-throughput-screening",
+                "type": "USED_FOR",
+                "context": "Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+            },
+            {
+                "source_id": "plate-readers",
+                "target_id": "high-throughput-screening",
+                "type": "USED_FOR",
+                "context": "Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+            },
+            {
+                "source_id": "high-throughput-screening",
+                "target_id": "antimicrobial-agents",
+                "type": "USED_FOR",
+                "context": "Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+            },
+            {
+                "source_id": "antimicrobial-agents",
+                "target_id": "biofilm-viability",
+                "type": "AFFECTS",
+                "context": "Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+            },
+            {
+                "source_id": "pseudomonas-aeruginosa-pao1",
+                "target_id": "flow-biofilms",
+                "type": "PRODUCES",
+                "context": "Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms."
+            },
+            {
+                "source_id": "flow-biofilms",
+                "target_id": "static-biofilms",
+                "type": "ASSOCIATED_WITH",
+                "context": "Since the latter biofilms more closely approximate natural biofilms, development of a high-throughput (HTP) method for screening them is desirable."
+            },
+            {
+                "source_id": "live-dead-baclight-stain",
+                "target_id": "biofilm-viability",
+                "type": "USED_FOR",
+                "context": "Flow cell biofilm viability is generally determined using the LIVE/DEAD BacLight stain combined with imaging of green fluorescence and red fluorescence, which indicate live and dead cells, respectively."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "rna-isolation",
+                "type": "USED_FOR",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "rt-qpcr",
+                "type": "USED_FOR",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "microgravity",
+                "type": "OCCURS_IN",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity..."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "sample-preparation-module-spm",
+                "type": "PART_OF",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "smartcycler",
+                "type": "PART_OF",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler."
+            },
+            {
+                "source_id": "international-space-station-iss",
+                "target_id": "wetlab-2-system",
+                "type": "CONTAINS",
+                "context": "Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station."
+            },
+            {
+                "source_id": "rt-qpcr",
+                "target_id": "dna-calibration-standards",
+                "type": "USED_FOR",
+                "context": "Specifically, quantitative PCR was performed on a concentration series of DNA calibration standards..."
+            },
+            {
+                "source_id": "rna",
+                "target_id": "escherichia-coli",
+                "type": "PRODUCED_FROM",
+                "context": "...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rna",
+                "target_id": "mouse-liver-tissue",
+                "type": "PRODUCED_FROM",
+                "context": "...and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rt-qpcr",
+                "target_id": "rna",
+                "type": "USED_FOR",
+                "context": "...Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "gas-bubbles",
+                "type": "CAUSES",
+                "context": "Thermal cycling in microgravity resulted in the trapping of gas bubbles inside septa cap assay tubes..."
+            },
+            {
+                "source_id": "gas-bubbles",
+                "target_id": "rt-qpcr",
+                "type": "CAUSES",
+                "context": "...causing small but measurable increases in Ct curve noise and variability."
+            },
+            {
+                "source_id": "standard-caps",
+                "target_id": "gas-bubbles",
+                "type": "DECREASES",
+                "context": "Bubble formation was successfully suppressed in a rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes and reduce gas release during heating cycles."
+            },
+            {
+                "source_id": "sample-preparation-module-spm",
+                "target_id": "rna-isolation",
+                "type": "USED_FOR",
+                "context": "This includes a novel fluidic RNA Sample Preparation Module... for RNA isolation"
+            },
+            {
+                "source_id": "rna-isolation",
+                "target_id": "escherichia-coli",
+                "type": "USED_FOR",
+                "context": "...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "rna-isolation",
+                "target_id": "mouse-liver-tissue",
+                "type": "USED_FOR",
+                "context": "...RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "fluid-flow",
+                "type": "AFFECTS",
+                "context": "...its ability to function in microgravity, with altered fluid flow, hydrostatic pressure, convection, and surface tension conditions of space..."
+            },
+            {
+                "source_id": "taqman-assays",
+                "target_id": "rt-qpcr",
+                "type": "USED_FOR",
+                "context": "...RT-qPCR gene expression analysis using fluorescent TaqMan probes."
+            },
+            {
+                "source_id": "wetlab-2-system",
+                "target_id": "molecular-biology",
+                "type": "ENHANCES",
+                "context": "The WetLab-2 facility now provides a novel operational on-orbit research capability for molecular biology..."
+            },
+            {
+                "source_id": "gene-expression-analysis",
+                "target_id": "rt-qpcr",
+                "type": "USED_FOR",
+                "context": "NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "immune-system",
+                "type": "AFFECTS",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "t-cells",
+                "type": "DISRUPTS_PROCESS_OF",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "macrophages",
+                "type": "DISRUPTS_PROCESS_OF",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cancer-stem-cells",
+                "type": "PRODUCES",
+                "context": "In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "thyroid-cancer-cells",
+                "type": "PRODUCES",
+                "context": "In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "tissue-regeneration",
+                "type": "ENHANCES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hippo-pathway",
+                "type": "MODULATES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "pi3k-akt-pathway",
+                "type": "MODULATES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular-differentiation",
+                "type": "ENHANCES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hepatic-metabolism",
+                "type": "AFFECTS",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "endothelial-function",
+                "type": "AFFECTS",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone-mechanotransduction",
+                "type": "AFFECTS",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cardiomyocytes",
+                "type": "ENHANCES",
+                "context": "Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "macrophages",
+                "type": "DECREASES",
+                "context": "Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "t-cells",
+                "type": "DECREASES",
+                "context": "Dendritic cells, pivotal in T lymphocyte activation via antigen presentation, are also adversely affected."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular-proliferation",
+                "type": "DECREASES",
+                "context": "B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "apoptosis",
+                "type": "INCREASES",
+                "context": "Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "ras-pathway",
+                "type": "DISRUPTS_PROCESS_OF",
+                "context": "At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cancer-stem-cells",
+                "type": "DECREASES_EXPRESSION_OF",
+                "context": "Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "thyroid-cancer-cells",
+                "type": "DECREASES",
+                "context": "In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells."
+            },
+            {
+                "source_id": "endothelial-function",
+                "target_id": "microgravity",
+                "type": "ACTIVATES",
+                "context": "Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone-mechanotransduction",
+                "type": "INCREASES_LOSS_OF",
+                "context": "Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "mitochondrial-biogenesis",
+                "type": "ENHANCES",
+                "context": "One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hippo-pathway",
+                "type": "INHIBITS",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "hippo-pathway",
+                "target_id": "cellular-proliferation",
+                "type": "ENHANCES",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "hippo-pathway",
+                "target_id": "tissue-regeneration",
+                "type": "ENHANCES",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "stem-cells",
+                "type": "ENHANCES",
+                "context": "Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies."
+            },
+            {
+                "source_id": "pi3k-akt-pathway",
+                "target_id": "cellular-proliferation",
+                "type": "REGULATES",
+                "context": "A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism."
+            },
+            {
+                "source_id": "pi3k-akt-pathway",
+                "target_id": "apoptosis",
+                "type": "INHIBITS",
+                "context": "By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bacterial-pathogens",
+                "type": "INCREASES",
+                "context": "Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation."
+            },
+            {
+                "source_id": "ras-pathway",
+                "target_id": "cellular-proliferation",
+                "type": "REGULATES",
+                "context": "The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "ras-pathway",
+                "type": "DECREASES",
+                "context": "The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            },
+            {
+                "source_id": "human-adipose-derived-stem-cells",
+                "target_id": "cell-retention",
+                "type": "AFFECTS",
+                "context": "Therapeutic effects of adult stem-cell transplantations are limited by poor cell-retention in target organs"
+            },
+            {
+                "source_id": "human-adipose-derived-stem-cells",
+                "target_id": "cellular-differentiation",
+                "type": "DECREASES",
+                "context": "a reduced potential for optimal cell differentiation compared to embryonic stem cells."
+            },
+            {
+                "source_id": "adult-stem-cell-transplantations",
+                "target_id": "embryonic-stem-cells",
+                "type": "ASSOCIATED_WITH",
+                "context": "a reduced potential for optimal cell differentiation compared to embryonic stem cells."
+            },
+            {
+                "source_id": "microgravity-culture",
+                "target_id": "stemness",
+                "type": "PRESERVES",
+                "context": "Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "stirred-microspheres",
+                "target_id": "stemness",
+                "type": "PRESERVES",
+                "context": "Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "microgravity-culture",
+                "target_id": "stirred-microspheres",
+                "type": "INTERACTS_WITH",
+                "context": "by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "human-adipose-derived-stem-cells",
+                "target_id": "stirred-microspheres",
+                "type": "INTERACTS_WITH",
+                "context": "The cells were bound to microspheres (100-300 \u00b5m) and cultured using a wave-stirring shaker."
+            },
+            {
+                "source_id": "polystyrene-microspheres",
+                "target_id": "ssea-3-positive-hascs",
+                "type": "INCREASES",
+                "context": "One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+            },
+            {
+                "source_id": "collagen-microspheres",
+                "target_id": "ssea-3-positive-hascs",
+                "type": "INCREASES",
+                "context": "One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+            },
+            {
+                "source_id": "microgravity-culture",
+                "target_id": "highly-functional-hascs",
+                "type": "PRODUCES",
+                "context": "a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional."
+            },
+            {
+                "source_id": "stirred-microspheres",
+                "target_id": "highly-functional-hascs",
+                "type": "AFFECTS",
+                "context": "a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional."
+            },
+            {
+                "source_id": "highly-functional-hascs",
+                "target_id": "pluripotent-markers",
+                "type": "EXPRESSES",
+                "context": "These cultured hASCs expressed higher levels of pluripotent markers (OCT4, SOX2, NANOG, MYC, and KLF)"
+            },
+            {
+                "source_id": "highly-functional-hascs",
+                "target_id": "cellular-proliferation",
+                "type": "ENHANCES",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly-functional-hascs",
+                "target_id": "colony-formation",
+                "type": "ENHANCES",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly-functional-hascs",
+                "target_id": "network-formation",
+                "type": "ENHANCES",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly-functional-hascs",
+                "target_id": "multilineage-mesenchymal-differentiation",
+                "type": "ENHANCES",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "microgravity-culture",
+                "target_id": "regenerative-therapies",
+                "type": "ENHANCES",
+                "context": "We believe that this novel culturing method may further enhance regenerative therapies using hASCs."
+            },
+            {
+                "source_id": "muse-cells",
+                "target_id": "highly-functional-hascs",
+                "type": "SUBTYPE_OF",
+                "context": "of a highly functional hASC candidate is the multilineage-differentiating stress-enduring (Muse) cell"
+            },
+            {
+                "source_id": "muse-cells",
+                "target_id": "human-adipose-derived-stem-cells",
+                "type": "PRODUCED_FROM",
+                "context": "multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)"
+            },
+            {
+                "source_id": "muse-cells",
+                "target_id": "ssea-3",
+                "type": "EXPRESSES",
+                "context": "multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)"
+            },
+            {
+                "source_id": "hms-cells",
+                "target_id": "woven-pcl-scaffolds",
+                "type": "INTERACTS_WITH",
+                "context": "Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro."
+            },
+            {
+                "source_id": "hms-cells",
+                "target_id": "cartilage-grafts",
+                "type": "PRODUCES",
+                "context": "Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro."
+            },
+            {
+                "source_id": "woven-pcl-scaffolds",
+                "target_id": "cartilage-grafts",
+                "type": "PRODUCES",
+                "context": "Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro."
+            },
+            {
+                "source_id": "cartilage-grafts",
+                "target_id": "mechanical-properties",
+                "type": "ASSOCIATED_WITH",
+                "context": "Three-dimensionally woven poly(e-caprolactone)(PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro."
+            },
+            {
+                "source_id": "woven-pcl-scaffolds",
+                "target_id": "mechanical-properties",
+                "type": "ASSOCIATED_WITH",
+                "context": "(i) produce PCL scaffolds with cartilage-like mechanical properties"
+            },
+            {
+                "source_id": "hms-cells",
+                "target_id": "cartilage-grafts",
+                "type": "PRODUCES",
+                "context": "...demonstrate that hMSCs formed cartilage after 21-days of culture on PCL scaffolds..."
+            },
+            {
+                "source_id": "hms-cells",
+                "target_id": "woven-pcl-scaffolds",
+                "type": "LOCATED_IN",
+                "context": "...demonstrate that hMSCs formed cartilage after 21-days of culture on PCL scaffolds..."
+            },
+            {
+                "source_id": "oscillating-bioreactors",
+                "target_id": "mechanical-properties",
+                "type": "ENHANCES",
+                "context": "Aggregate moduli of 21-day constructs approached normal articular cartilage for tightly woven PCL cultured in bioreactors..."
+            },
+            {
+                "source_id": "static-culture",
+                "target_id": "mechanical-properties",
+                "type": "DECREASES",
+                "context": "...were lower for tightly woven PCL cultured statically, and lowest for loosely woven PCL cultured statically (p<0.05)."
+            },
+            {
+                "source_id": "oscillating-bioreactors",
+                "target_id": "total-collagen-content",
+                "type": "INCREASES",
+                "context": "Bioreactors yielded constructs with higher collagen content (p<0.05) and more homogenous matrix than static controls."
+            },
+            {
+                "source_id": "oscillating-bioreactors",
+                "target_id": "cartilage-grafts",
+                "type": "ENHANCES",
+                "context": "Bioreactors yielded constructs with higher collagen content (p<0.05) and more homogenous matrix than static controls."
+            },
+            {
+                "source_id": "chondrogenic-additives",
+                "target_id": "gag-content",
+                "type": "INCREASES",
+                "context": "Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium."
+            },
+            {
+                "source_id": "chondrogenic-additives",
+                "target_id": "collagen-type-ii-expression",
+                "type": "ENHANCES",
+                "context": "Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium."
+            },
+            {
+                "source_id": "serum",
+                "target_id": "collagen-type-ii-expression",
+                "type": "INHIBITS",
+                "context": "Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium."
+            },
+            {
+                "source_id": "dm2-medium",
+                "target_id": "chondrogenesis",
+                "type": "ENHANCES",
+                "context": "Culture in DM2 yielded more chondrogenic differentiation of hMSC than DM1..."
+            },
+            {
+                "source_id": "dm1-medium",
+                "target_id": "serum",
+                "type": "CONTAINS",
+                "context": "Differentiation medium 1 (DM1) containing serum and chondrogenic additives..."
+            },
+            {
+                "source_id": "oscillating-bioreactors",
+                "target_id": "tissue-engineering",
+                "type": "ENHANCES",
+                "context": "Bioreactors were studied because these devices are known to enable functional tissue engineering due to combined effects of enhanced mass transport and mechanotransduction..."
+            },
+            {
+                "source_id": "chondrogenesis",
+                "target_id": "collagen-type-ii-expression",
+                "type": "PRODUCES",
+                "context": "Chondrogenesis was verified histologically by rounded cells within a hyaline-like matrix that immunostained for collagen type II but not type I."
+            },
+            {
+                "source_id": "russia-space-biomedical-research-program",
+                "target_id": "bion-m-1-biosatellite",
+                "type": "ASSOCIATED_WITH",
+                "context": "After a 16-year hiatus, Russia has resumed its program of biomedical research in space, with the successful 30-day flight of the Bion-M 1 biosatellite (April 19-May 19, 2013)."
+            },
+            {
+                "source_id": "bion-m-1-biosatellite",
+                "target_id": "mice",
+                "type": "USED_FOR",
+                "context": "The principal species for biomedical research in this project was the mouse."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "microgravity",
+                "type": "USED_FOR",
+                "context": "The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "physiological-adaptation",
+                "type": "CAUSES",
+                "context": "The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "training-program",
+                "type": "USED_FOR",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training-program",
+                "target_id": "housing-conditions",
+                "type": "PART_OF",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training-program",
+                "target_id": "paste-food-diet",
+                "type": "PART_OF",
+                "context": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet."
+            },
+            {
+                "source_id": "training-program",
+                "target_id": "mouse-selection-program",
+                "type": "ENHANCES",
+                "context": "The results of the preliminary tests were used for the selection of homogenous groups."
+            },
+            {
+                "source_id": "mice",
+                "target_id": "disadaptation-earth-gravity",
+                "type": "ASSOCIATED_WITH",
+                "context": "After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity."
+            },
+            {
+                "source_id": "training-program",
+                "target_id": "biomedical-studies",
+                "type": "ENHANCES",
+                "context": "We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research."
+            },
+            {
+                "source_id": "in-vivo-measurements",
+                "target_id": "biomedical-studies",
+                "type": "USED_FOR",
+                "context": "The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+            },
+            {
+                "source_id": "in-vitro-studies",
+                "target_id": "biomedical-studies",
+                "type": "USED_FOR",
+                "context": "The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study."
+            },
+            {
+                "source_id": "telemetry-probes",
+                "target_id": "in-vivo-measurements",
+                "type": "USED_FOR",
+                "context": "Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA)."
+            },
+            {
+                "source_id": "open-field-test",
+                "target_id": "behavioral-activity",
+                "type": "MEASURED_BY",
+                "context": "The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus)."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "behavioral-activity",
+                "type": "AFFECTS",
+                "context": "The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals."
+            },
+            {
+                "source_id": "hardware-malfunction",
+                "target_id": "mice",
+                "type": "CAUSES",
+                "context": "It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system."
+            },
+            {
+                "source_id": "food-distribution-system",
+                "target_id": "hardware-malfunction",
+                "type": "ASSOCIATED_WITH",
+                "context": "It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "sensorimotor-systems",
+                "type": "AFFECTS",
+                "context": "The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals."
+            },
+            {
+                "source_id": "housing-conditions",
+                "target_id": "aggression",
+                "type": "AFFECTS",
+                "context": "Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]."
+            },
+            {
+                "source_id": "training-program",
+                "target_id": "aggression",
+                "type": "DECREASES",
+                "context": "To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments."
+            },
+            {
+                "source_id": "bone-mechanotransduction",
+                "target_id": "bone-loss",
+                "type": "AFFECTS",
+                "context": "bone mechanotransduction, contributing to ... accelerated bone loss; At the organ level, microgravity induces notable changes in ... bone mechanotransduction, contributing to ... accelerated bone loss. Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction. Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]. accelerated bone loss. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. decreased proliferation and increased apoptosis. Microgravity and unloading are known to cause osteoclast-mediated bone resorption; however, we hypothesize that osteocytic osteolysis, and cell cycle arrest during osteogenesis may also contribute to bone loss in space. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%, and bone thickness of 11.91%. TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration. High-resolution X-ray nanoCT studies revealed signs of lacunar osteolysis, including increases in cross-sectional area (+17%, p = 0.022), perimeter (+14%, p = 0.008), and canalicular diameter (+6%, p = 0.037). Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01), with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis. Furthermore, expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01), and was localized to osteoblasts, possibly inhibiting the cell cycle during tissue regeneration as well as conferring apoptosis resistance to these cells. Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01), possibly associated with the quiescent survival-promoting function of CDKN1a/p21. In conclusion, our findings identify the pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest. increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism. By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. The drastic decrease in activity by SF mice in this test is obviously related to adverse impact of prolonged 30-days spaceflight on the sensorimotor systems of these animals. It should be noted that loss of all mice (n = 15) in one assembly during space flight was a result of a gross malfunction of the food distribution system. Male mice are known to have aggressive tendencies. Their aggressiveness depends on a number of factors, including strain (C57/BL6 is considered one of the more aggressive strains), living space and other housing conditions and, in the case of group housing, the history of group interactions is a major factor [17]. To minimize this risk, we specifically sought to shape the groups for social housing and carefully select stable groups prior to experiments. The Open field test was performed in a round, 60 cm arena of black plastic with a grey floor and 40 cm high walls [20]. Mouse behavior was video recorded at 25 fps for 10 minutes under a bright white light (200 Lux) followed by 10 min in darkness (IR light). Videos were analyzed for locomotor activity and other behavioral parameters using EthoVision v. 8.5 (Noldus). The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity. The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study. Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet. The results of the preliminary tests were used for the selection of homogenous groups. After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research. Arterial pressure was monitored in sub-groups of mice designated for recovery, using implantable probes and telemetry hardware (Data Science International, USA). In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation, including increased sarcomere length and nuclear eccentricity. These advancements enable the development of functional cardiomyocytes, presenting promising therapeutic opportunities for treating cardiac diseases, such as myocardial infarctions. These findings underscore the dual implications of microgravity for space medicine and terrestrial health. They highlight its potential to drive advances in regenerative therapies, oncology, and immunological interventions. Continued research into the biological effects of microgravity is essential for protecting astronaut health during prolonged space missions and fostering biomedical innovations with transformative applications on Earth. Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control. Dendritic cells, pivotal in T lymphocyte activation via antigen presentation, are also adversely affected. B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis. Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes. At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB. Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation. In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells. One prominent effect is the inhibition of cell proliferation, which delays the repair of damaged blood vessels. Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis. Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]. Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction. One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]. Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair. Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies. Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages, offering a promising avenue for regenerative medicine and cell therapies [55-57]. This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]. A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism. By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]. Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation. The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular-differentiation",
+                "type": "ENHANCES",
+                "context": "Microgravity enhances tissue regeneration by ... improving stem cell differentiation; Microgravity culture of stem cells leads to improved abilities for multilineage-mesenchymal differentiation; Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "regenerative-therapies",
+                "type": "ENHANCES",
+                "context": "Microgravity culture may further enhance regenerative therapies using hASCs; Microgravity enhances tissue regeneration by ... improving stem cell differentiation into hematopoietic and cardiomyocyte lineages, presenting promising therapeutic opportunities; Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "mice",
+                "type": "USED_FOR_RESEARCH_ON",
+                "context": "Mice were used in studies investigating the effects of microgravity on bone loss (STS-131) and physiological adaptation (Bion-M 1 biosatellite)."
+            },
+            {
+                "source_id": "pelvis",
+                "target_id": "bone-loss",
+                "type": "PART_OF",
+                "context": "The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+            },
+            {
+                "source_id": "femoral-region",
+                "target_id": "bone-loss",
+                "type": "PART_OF",
+                "context": "The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "pelvis",
+                "type": "AFFECTS",
+                "context": "The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "femoral-region",
+                "type": "AFFECTS",
+                "context": "The pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Microgravity_Induces_Pelvic_Bone_Loss.pdf",
+        "extraction_timestamp": "2024-05-24T12:00:00Z",
+        "ai_model_version": "v1.0"
+    }
+}

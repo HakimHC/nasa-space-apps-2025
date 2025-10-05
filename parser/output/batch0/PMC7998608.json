@@ -1,0 +1,285 @@
+{
+    "source_metadata": {
+        "doi": "10.3390/cells10030560",
+        "title": "Selective Proliferation of Highly Functional Adipose-Derived Stem Cells in Microgravity Culture with Stirred Microspheres",
+        "abstract": "Therapeutic effects of adult stem-cell transplantations are limited by poor cell-retention in target organs, and a reduced potential for optimal cell differentiation compared to embryonic stem cells. However, contemporary studies have indicated heterogeneity within adult stem-cell pools, and a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional. Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension. The cells were bound to microspheres (100-300 \u00b5m) and cultured using a wave-stirring shaker. One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions. These cultured hASCs expressed higher levels of pluripotent markers (OCT4, SOX2, NANOG, MYC, and KLF), and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation. We believe that this novel culturing method may further enhance regenerative therapies using hASCs.",
+        "publicationDate": "2021-03-04",
+        "journal": "Cells",
+        "keywords": [
+            "adipose-derived stem cell",
+            "microgravity culture",
+            "polystyrene microsphere",
+            "collagen microsphere",
+            "multilineage-differentiating stress-enduring cell"
+        ],
+        "sourceUrl": "https://doi.org/10.3390/cells10030560"
+    },
+    "authorship": [
+        {
+            "name": "Takanobu Mashiko",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Koji Kanayama",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Natsumi Saito",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Takako Shirado",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Rintaro Asahi",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Masanori Mori",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        },
+        {
+            "name": "Kotaro Yoshimura",
+            "institution": "Jichi Medical University",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "human_adipose_derived_stem_cells",
+                "name": "Human Adipose-Derived Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "microgravity_culture",
+                "name": "Microgravity Culture",
+                "label": "Culture Condition"
+            },
+            {
+                "id": "stirred_microspheres",
+                "name": "Stirred Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "polystyrene_microspheres",
+                "name": "Polystyrene Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "collagen_microspheres",
+                "name": "Collagen Microspheres",
+                "label": "Culture Material"
+            },
+            {
+                "id": "ssea_3",
+                "name": "SSEA-3",
+                "label": "Biomarker"
+            },
+            {
+                "id": "pluripotent_markers",
+                "name": "Pluripotent Markers",
+                "label": "Biomarker Category"
+            },
+            {
+                "id": "cell_proliferation",
+                "name": "Cell Proliferation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "colony_formation",
+                "name": "Colony Formation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "network_formation",
+                "name": "Network Formation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "multilineage_mesenchymal_differentiation",
+                "name": "Multilineage Mesenchymal Differentiation",
+                "label": "Biological Process"
+            },
+            {
+                "id": "regenerative_therapies",
+                "name": "Regenerative Therapies",
+                "label": "Application"
+            },
+            {
+                "id": "adult_stem_cell_transplantations",
+                "name": "Adult Stem Cell Transplantations",
+                "label": "Medical Procedure"
+            },
+            {
+                "id": "embryonic_stem_cells",
+                "name": "Embryonic Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "stemness",
+                "name": "Stemness",
+                "label": "Biological Property"
+            },
+            {
+                "id": "ssea_3_positive_hascs",
+                "name": "SSEA-3 Positive hASCs",
+                "label": "Cell Population"
+            },
+            {
+                "id": "highly_functional_hascs",
+                "name": "Highly Functional hASCs",
+                "label": "Cell Population"
+            },
+            {
+                "id": "normal_culture_conditions",
+                "name": "Normal Culture Conditions",
+                "label": "Culture Condition"
+            },
+            {
+                "id": "muse_cells",
+                "name": "Muse Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cell_retention",
+                "name": "Cell Retention",
+                "label": "Biological Process"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "adult_stem_cell_transplantations",
+                "target_id": "cell_retention",
+                "type": "LIMITED_BY",
+                "context": "Therapeutic effects of adult stem-cell transplantations are limited by poor cell-retention in target organs"
+            },
+            {
+                "source_id": "adult_stem_cell_transplantations",
+                "target_id": "cell_differentiation",
+                "type": "LIMITED_BY_REDUCED_POTENTIAL_FOR",
+                "context": "a reduced potential for optimal cell differentiation compared to embryonic stem cells."
+            },
+            {
+                "source_id": "adult_stem_cell_transplantations",
+                "target_id": "embryonic_stem_cells",
+                "type": "COMPARED_TO",
+                "context": "a reduced potential for optimal cell differentiation compared to embryonic stem cells."
+            },
+            {
+                "source_id": "microgravity_culture",
+                "target_id": "stemness",
+                "type": "PRESERVES",
+                "context": "Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "stirred_microspheres",
+                "target_id": "stemness",
+                "type": "PRESERVES",
+                "context": "Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "microgravity_culture",
+                "target_id": "stirred_microspheres",
+                "type": "COMBINED_WITH",
+                "context": "by using microgravity conditions combined with microspheres in a stirred suspension."
+            },
+            {
+                "source_id": "human_adipose_derived_stem_cells",
+                "target_id": "stirred_microspheres",
+                "type": "BOUND_TO",
+                "context": "The cells were bound to microspheres (100-300 \u00b5m) and cultured using a wave-stirring shaker."
+            },
+            {
+                "source_id": "polystyrene_microspheres",
+                "target_id": "ssea_3_positive_hascs",
+                "type": "INCREASES_PROPORTION_OF",
+                "context": "One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+            },
+            {
+                "source_id": "collagen_microspheres",
+                "target_id": "ssea_3_positive_hascs",
+                "type": "INCREASES_PROPORTION_OF",
+                "context": "One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions."
+            },
+            {
+                "source_id": "microgravity_culture",
+                "target_id": "highly_functional_hascs",
+                "type": "PRODUCES",
+                "context": "a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional."
+            },
+            {
+                "source_id": "stirred_microspheres",
+                "target_id": "highly_functional_hascs",
+                "type": "CONTRIBUTES_TO_PRODUCTION_OF",
+                "context": "a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional."
+            },
+            {
+                "source_id": "highly_functional_hascs",
+                "target_id": "pluripotent_markers",
+                "type": "EXPRESSES_HIGHER_LEVELS_OF",
+                "context": "These cultured hASCs expressed higher levels of pluripotent markers (OCT4, SOX2, NANOG, MYC, and KLF)"
+            },
+            {
+                "source_id": "highly_functional_hascs",
+                "target_id": "cell_proliferation",
+                "type": "EXHIBITS_IMPROVED",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly_functional_hascs",
+                "target_id": "colony_formation",
+                "type": "EXHIBITS_IMPROVED",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly_functional_hascs",
+                "target_id": "network_formation",
+                "type": "EXHIBITS_IMPROVED",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "highly_functional_hascs",
+                "target_id": "multilineage_mesenchymal_differentiation",
+                "type": "EXHIBITS_IMPROVED",
+                "context": "and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation."
+            },
+            {
+                "source_id": "microgravity_culture",
+                "target_id": "regenerative_therapies",
+                "type": "ENHANCES",
+                "context": "We believe that this novel culturing method may further enhance regenerative therapies using hASCs."
+            },
+            {
+                "source_id": "muse_cells",
+                "target_id": "highly_functional_hascs",
+                "type": "IS_A_TYPE_OF",
+                "context": "of a highly functional hASC candidate is the multilineage-differentiating stress-enduring (Muse) cell"
+            },
+            {
+                "source_id": "muse_cells",
+                "target_id": "human_adipose_derived_stem_cells",
+                "type": "IS_ISOLATED_FROM",
+                "context": "multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)"
+            },
+            {
+                "source_id": "muse_cells",
+                "target_id": "ssea_3",
+                "type": "EXPRESSES",
+                "context": "multilineage-differentiating stress-enduring (Muse) cell, which can be isolated from hASCs using its expression of stage-specific embryonic antigen-3 (SSEA-3)"
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "cells-10-00560.pdf",
+        "extraction_timestamp": "2024-05-16T12:00:00Z",
+        "ai_model_version": "v1.0"
+    }
+}

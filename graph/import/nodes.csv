@@ -1,0 +1,216 @@
+entityId:ID,name,label:LABEL
+ionizing-radiation,Ionizing Radiation,Radiation
+bone-embrittlement,Bone Embrittlement,Condition
+collagen,Collagen,Biological Molecule
+collagen-fragmentation,Collagen Fragmentation,Molecular Process
+non-enzymatic-collagen-crosslinking,Non-Enzymatic Collagen Crosslinking,Molecular Process
+ex-vivo-experiment,Ex Vivo Experiment,Methodology
+mouse-vertebrae,Mouse Vertebrae,Anatomical Structure
+bone-mechanical-properties,Bone Mechanical Properties,Property
+monotonic-strength,Monotonic Strength,Mechanical Property
+radiation-dose,Radiation Dose,Parameter
+fracture-risk,Fracture Risk,Risk Factor
+radiolysis-of-water,Radiolysis of Water,Chemical Process
+strain,Strain,Mechanical Property
+fatigue-life,Fatigue Life,Mechanical Property
+radioprotectants,Radioprotectants,Substance
+bone-allografts-sterilization,Bone Allografts Sterilization,Medical Procedure
+cellular-activity,Cellular Activity,Biological Process
+radiotherapy,Radiotherapy,Medical Treatment
+cyclic-mechanical-properties,Cyclic Mechanical Properties,Property
+space-radiation,Space Radiation,Radiation
+skeletal-health,Skeletal Health,Biological Process
+oxidative-stress,Oxidative Stress,Biological Process
+osteoblastogenesis,Osteoblastogenesis,Biological Process
+low-let-protons,Low-LET Protons,Radiation Type
+high-let-56fe-ions,High-LET 56Fe ions,Radiation Type
+c57bl6-j-mice,C57BL/6J mice,Organism
+cancellous-bone-volume-total-volume,Cancellous Bone Volume/Total Volume,Biological Metric
+mineralized-nodules,Mineralized Nodules,Biological Structure
+catalase,Catalase,Gene
+gadd45,Gadd45,Gene
+superoxide-dismutase-sod,Superoxide Dismutase (SOD),Enzyme
+osteoprogenitors,Osteoprogenitors,Cell Type
+low-let-137cs-gamma-radiation,Low-LET 137Cs γ radiation,Radiation Type
+bone-loss,Bone Loss,Pathology
+bone-remodeling,Bone Remodeling,Biological Process
+redox-related-genes,Redox-related Genes,Gene Category
+alpl,Alpl,Gene
+cuznsod,CuZnSOD,Gene
+nasa,NASA,Organization
+space-biology-program,Space Biology Program,Program
+human-research-program,Human Research Program,Program
+translational-research,Translational Research,ResearchArea
+human-exploration,Human Exploration,Activity
+international-space-station,International Space Station (ISS),Infrastructure
+exploration-class-missions,Exploration Class Missions,Mission
+crew-health,Crew Health,HealthAspect
+countermeasures,Countermeasures,Solution
+spaceflight-environment,Spaceflight Environment,Environment
+national-institutes-of-health,National Institutes of Health,Organization
+space-life-and-physical-sciences-research-applications-division,Space Life and Physical Sciences Research & Applications Division (SLPSRA),Division
+human-research-roadmap,Human Research Roadmap,Document
+microgravity,Microgravity,Condition
+immune-response,Immune Response,BiologicalProcess
+visual-impairment,Visual Impairment,HealthCondition
+microbe-host-interactions,Microbe-Host Interactions,BiologicalProcess
+spaceflight,Spaceflight,Experimental Condition
+cardiovascular-changes,Cardiovascular Changes,Physiological Condition
+cardiac-deconditioning,Cardiac Deconditioning,Physiological Condition
+myocardial-atrophy,Myocardial Atrophy,Physiological Condition
+trp53,Trp53,Gene
+nfe2l2-nrf2,Nfe2l2 (Nrf2),Gene
+nox1,Nox1,Gene
+ptgs2,Ptgs2,Gene
+cdkn1a-p21,CDKN1a (p21),Gene
+myc,Myc,Gene
+tnf,Tnf,Gene
+redox-balance,Redox Balance,Biological Process
+cell-cycle,Cell Cycle,Biological Process
+heart,Heart,Organ
+txnip,Txnip,Gene
+fancc,Fancc,Gene
+foxo3,FoxO3,Gene
+jun,Jun,Gene
+hif1a,Hif1a,Gene
+high-precision-method,High-precision Method,Method
+cyclic-loading,Cyclic Loading,Process
+small-animal-vertebrae,Small-animal Vertebrae,Anatomical Structure
+bone-quality,Bone Quality,Property
+three-d-printed-support-jigs,3D-printed Support Jigs,Equipment
+plano-parallel-surfaces,Plano-parallel Surfaces,Surface Condition
+pivotable-loading-platens,Pivotable Loading Platens,Equipment
+micro-ct-based-finite-element-analysis,Micro-CT-based Finite Element Analysis,Analysis Method
+stiffness,Stiffness,Mechanical Property
+mouse-l5-vertebrae,Mouse L5 Vertebrae,Anatomical Structure
+machine-compliance,Machine Compliance,Experimental Issue
+mechanical-behavior-scatter,Mechanical Behavior Scatter,Behavior
+diseases,Diseases,Disease
+kexp-method,KEXP Method,Literature Method
+fmax-method,FMAX Method,Literature Method
+statistical-power,Statistical Power,Statistical Property
+applied-force,Applied Force,Parameter
+reproducible-measurements,Reproducible Measurements,Measurement
+osteoclastic-activity,Osteoclastic Activity,Biological Process
+osteocytic-osteolysis,Osteocytic Osteolysis,Biological Process
+osteoblastic-cell-cycle-inhibition,Osteoblastic Cell Cycle Inhibition,Biological Process
+bone,Bone,Anatomical Structure
+osteoclasts,Osteoclasts,Cell Type
+osteocytes,Osteocytes,Cell Type
+osteoblasts,Osteoblasts,Cell Type
+pelvis,Pelvis,Anatomical Part
+bone-volume-fraction,Bone Volume Fraction,Measurement
+bone-thickness,Bone Thickness,Measurement
+trap-positive-osteoclast-covered-trabecular-bone-surfaces,TRAP-positive Osteoclast-covered Trabecular Bone Surfaces,Anatomical Structure Feature
+matrix-metalloproteinases-mmps,Matrix Metalloproteinases (MMPs),Protein Family
+femoral-region,Femoral Region,Anatomical Part
+bone-resorption,Bone Resorption,Biological Process
+osteogenic-cell-cycle-arrest,Osteogenic Cell Cycle Arrest,Biological Process
+high-throughput-screening,High-Throughput Screening,Method
+flow-biofilms,Flow Biofilms,Biological Entity
+bioflux-device,BioFlux Device,Device
+microfluidic-channels,Microfluidic Channels,Component
+pneumatic-pump,Pneumatic Pump,Component
+plate-readers,Plate Readers,Instrument
+biofilm-viability,Biofilm Viability,Phenomenon
+green-fluorescent-protein-gfp,Green Fluorescent Protein (GFP),Marker
+propidium-iodide-pi,Propidium Iodide (PI),Stain
+pseudomonas-aeruginosa-pao1,Pseudomonas aeruginosa PAO1,Organism
+antimicrobial-agents,Antimicrobial Agents,Compound
+static-biofilms,Static Biofilms,Biological Entity
+fluorescence-microscope-image-analysis,Fluorescence Microscope Image Analysis,Method
+colony-counting,Colony Counting,Method
+live-dead-baclight-stain,LIVE/DEAD BacLight Stain,Stain
+wetlab-2-system,WetLab-2 System,System
+rna-isolation,RNA Isolation,Process
+rt-qpcr,RT-qPCR,Method
+gene-expression-analysis,Gene Expression Analysis,Analysis
+international-space-station-iss,International Space Station (ISS),Location
+escherichia-coli,Escherichia coli,Organism
+mouse-liver-tissue,Mouse Liver Tissue,Biological Sample
+dna-calibration-standards,DNA Calibration Standards,Reagent
+smartcycler,SmartCycler,Instrument
+sample-preparation-module-spm,Sample Preparation Module (SPM),Module
+gas-bubbles,Gas Bubbles,Phenomenon
+standard-caps,Standard Caps,Component
+taqman-assays,TaqMan Assays,Assay
+centrifuge,Centrifuge,Instrument
+dna,DNA,Molecule
+rna,RNA,Molecule
+molecular-biology,Molecular Biology,Field
+fluid-flow,Fluid Flow,Phenomenon
+hydrostatic-pressure,Hydrostatic Pressure,Phenomenon
+immune-system,Immune System,Organ System
+cancer,Cancer,Disease
+tissue-regeneration,Tissue Regeneration,Biological Process
+stem-cells,Stem Cells,Cell Type
+cardiomyocytes,Cardiomyocytes,Cell Type
+hepatic-metabolism,Hepatic Metabolism,Biological Process
+endothelial-function,Endothelial Function,Biological Process
+bone-mechanotransduction,Bone Mechanotransduction,Biological Process
+t-cells,T Cells,Cell Type
+macrophages,Macrophages,Cell Type
+cancer-stem-cells,Cancer Stem Cells,Cell Type
+thyroid-cancer-cells,Thyroid Cancer Cells,Cell Type
+hippo-pathway,Hippo Pathway,Biological Pathway
+pi3k-akt-pathway,PI3K-Akt Pathway,Biological Pathway
+cellular-proliferation,Cellular Proliferation,Cellular Process
+cellular-differentiation,Cellular Differentiation,Cellular Process
+apoptosis,Apoptosis,Cellular Process
+ras-pathway,RAS Pathway,Biological Pathway
+bacterial-pathogens,Bacterial Pathogens,Biological Entity
+human-adipose-derived-stem-cells,Human Adipose-Derived Stem Cells,Cell Type
+microgravity-culture,Microgravity Culture,Culture Condition
+stirred-microspheres,Stirred Microspheres,Culture Material
+polystyrene-microspheres,Polystyrene Microspheres,Culture Material
+collagen-microspheres,Collagen Microspheres,Culture Material
+ssea-3,SSEA-3,Biomarker
+pluripotent-markers,Pluripotent Markers,Biomarker Category
+colony-formation,Colony Formation,Biological Process
+network-formation,Network Formation,Biological Process
+multilineage-mesenchymal-differentiation,Multilineage Mesenchymal Differentiation,Biological Process
+regenerative-therapies,Regenerative Therapies,Application
+adult-stem-cell-transplantations,Adult Stem Cell Transplantations,Medical Procedure
+embryonic-stem-cells,Embryonic Stem Cells,Cell Type
+stemness,Stemness,Biological Property
+ssea-3-positive-hascs,SSEA-3 Positive hASCs,Cell Population
+highly-functional-hascs,Highly Functional hASCs,Cell Population
+normal-culture-conditions,Normal Culture Conditions,Culture Condition
+muse-cells,Muse Cells,Cell Type
+cell-retention,Cell Retention,Biological Process
+hms-cells,Adult Human Mesenchymal Stem Cells,Cell Type
+woven-pcl-scaffolds,3D-Woven Poly(ε-Caprolactone) Scaffolds,Material
+cartilage-grafts,Mechanically Functional Cartilage Grafts,Biological Product
+tissue-engineering,Tissue Engineering,Process
+chondrogenesis,Chondrogenesis,Biological Process
+mechanical-properties,Mechanical Properties,Property
+oscillating-bioreactors,Oscillating Bioreactors,Equipment
+static-culture,Static Culture,Process
+dm1-medium,Differentiation Medium 1 (DM1),Culture Medium
+dm2-medium,Differentiation Medium 2 (DM2),Culture Medium
+chondrogenic-additives,Chondrogenic Additives,Chemical Compound
+serum,Serum,Chemical Compound
+total-collagen-content,Total Collagen Content,Measurement
+gag-content,Glycosaminoglycans (GAG) Content,Measurement
+collagen-type-ii-expression,Collagen Type II Expression,Biological Process
+bion-m-1-biosatellite,Bion-M 1 biosatellite,Spacecraft
+russia-space-biomedical-research-program,Russia's space biomedical research program,Program
+mice,Mice,Animal Model
+physiological-adaptation,Physiological systems adaptation,Biological Process
+training-program,Training program,Methodology
+mouse-selection-program,Mouse selection program,Methodology
+in-vivo-measurements,In vivo measurements,Methodology
+in-vitro-studies,In vitro studies,Methodology
+control-experiment,Control experiment,Experiment
+housing-conditions,Housing conditions,Environmental Factor
+paste-food-diet,Paste food diet,Diet
+biomedical-studies,Biomedical studies,Research Area
+disadaptation-earth-gravity,Disadaptation to Earth's gravity,Biological Response
+telemetry-probes,Telemetry probes,Device
+open-field-test,Open field test,Behavioral Test
+behavioral-activity,Behavioral activity,Biological Measurement
+hardware-malfunction,Hardware malfunction,System Failure
+food-distribution-system,Food distribution system,System Component
+sensorimotor-systems,Sensorimotor systems,Biological System
+aggression,Aggression,Behavior
+mitochondrial-biogenesis,Mitochondrial Biogenesis,Biological Process

@@ -1,0 +1,406 @@
+{
+    "source_metadata": {
+        "doi": "10.3390/ijms26073058",
+        "title": "Microgravity and Cellular Biology: Insights into Cellular Responses and Implications for Human Health",
+        "abstract": "Microgravity, defined by minimal gravitational forces, represents a unique environment that profoundly influences biological systems, including human cells. This review examines the effects of microgravity on biological processes and their implications for human health. Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections. In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation, including increased sarcomere length and nuclear eccentricity. These advancements enable the development of functional cardiomyocytes, presenting promising therapeutic opportunities for treating cardiac diseases, such as myocardial infarctions. These findings underscore the dual implications of microgravity for space medicine and terrestrial health. They highlight its potential to drive advances in regenerative therapies, oncology, and immunological interventions. Continued research into the biological effects of microgravity is essential for protecting astronaut health during prolonged space missions and fostering biomedical innovations with transformative applications on Earth.",
+        "publicationDate": "2025-03-27",
+        "journal": "Int. J. Mol. Sci.",
+        "keywords": [
+            "microgravity",
+            "tissue effects",
+            "immune system",
+            "cardiomyocytes",
+            "cancer biology",
+            "human health"
+        ],
+        "sourceUrl": "https://doi.org/10.3390/ijms26073058"
+    },
+    "authorship": [
+        {
+            "name": "Nelson Adolfo L\u00f3pez Garz\u00f3n",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Mar\u00eda Virginia Pinz\u00f3n-Fern\u00e1ndez",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Jhan S. Saavedra T.",
+            "institution": "Grupo de Investigaci\u00f3n en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Humberto A. Nati-Castillo",
+            "institution": "Interinstitutional Internal Medicine Group (GIMI 1), Department of Internal Medicine, Universidad Libre, Cali 760031, Colombia",
+            "orcid": null
+        },
+        {
+            "name": "Marlon Arias-Intriago",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        },
+        {
+            "name": "Camila Salazar-Santoliva",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        },
+        {
+            "name": "Juan S. Izquierdo-Condoy",
+            "institution": "One Health Research Group, Universidad de las Am\u00e9ricas, Quito 170124, Ecuador",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Condition"
+            },
+            {
+                "id": "immune_system",
+                "name": "Immune System",
+                "label": "Organ System"
+            },
+            {
+                "id": "cancer",
+                "name": "Cancer",
+                "label": "Disease"
+            },
+            {
+                "id": "tissue_regeneration",
+                "name": "Tissue Regeneration",
+                "label": "Biological Process"
+            },
+            {
+                "id": "stem_cells",
+                "name": "Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cardiomyocytes",
+                "name": "Cardiomyocytes",
+                "label": "Cell Type"
+            },
+            {
+                "id": "hepatic_metabolism",
+                "name": "Hepatic Metabolism",
+                "label": "Biological Process"
+            },
+            {
+                "id": "endothelial_function",
+                "name": "Endothelial Function",
+                "label": "Biological Process"
+            },
+            {
+                "id": "bone_mechanotransduction",
+                "name": "Bone Mechanotransduction",
+                "label": "Biological Process"
+            },
+            {
+                "id": "t_cells",
+                "name": "T Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "macrophages",
+                "name": "Macrophages",
+                "label": "Cell Type"
+            },
+            {
+                "id": "cancer_stem_cells",
+                "name": "Cancer Stem Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "thyroid_cancer_cells",
+                "name": "Thyroid Cancer Cells",
+                "label": "Cell Type"
+            },
+            {
+                "id": "hippo_pathway",
+                "name": "Hippo Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "pi3k_akt_pathway",
+                "name": "PI3K-Akt Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "cellular_proliferation",
+                "name": "Cellular Proliferation",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "cellular_differentiation",
+                "name": "Cellular Differentiation",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "apoptosis",
+                "name": "Apoptosis",
+                "label": "Cellular Process"
+            },
+            {
+                "id": "ras_pathway",
+                "name": "RAS Pathway",
+                "label": "Biological Pathway"
+            },
+            {
+                "id": "bacterial_pathogens",
+                "name": "Bacterial Pathogens",
+                "label": "Biological Entity"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "microgravity",
+                "target_id": "immune_system",
+                "type": "IMPACTS",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "t_cells",
+                "type": "DISRUPTS",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "macrophages",
+                "type": "DISRUPTS",
+                "context": "Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cancer_stem_cells",
+                "type": "PROMOTES_FORMATION_IN",
+                "context": "In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "thyroid_cancer_cells",
+                "type": "PROMOTES_FORMATION_IN",
+                "context": "In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "tissue_regeneration",
+                "type": "ENHANCES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hippo_pathway",
+                "type": "MODULATES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "pi3k_akt_pathway",
+                "type": "MODULATES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_differentiation",
+                "type": "IMPROVES",
+                "context": "Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hepatic_metabolism",
+                "type": "INDUCES_CHANGES_IN",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "endothelial_function",
+                "type": "INDUCES_CHANGES_IN",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone_mechanotransduction",
+                "type": "INDUCES_CHANGES_IN",
+                "context": "At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cardiomyocytes",
+                "type": "ENHANCES_MATURATION_FUNCTIONALITY",
+                "context": "Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "macrophages",
+                "type": "IMPAIRS_DIFFERENTIATION_TO",
+                "context": "Hematopoietic stem cells, essential for generating immune cells, show impaired differentiation into macrophages, critical for infection control."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "t_cells",
+                "type": "ADVERSELY_AFFECTS",
+                "context": "Dendritic cells, pivotal in T lymphocyte activation via antigen presentation, are also adversely affected."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_proliferation",
+                "type": "DECREASES",
+                "context": "B lymphocytes, responsible for humoral immunity, demonstrate decreased proliferation and increased apoptosis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "t_cells",
+                "type": "ACCELERATES_APOPTOSIS_OF",
+                "context": "Apoptosis of T cells is accelerated under microgravity, with an earlier onset of late apoptotic processes."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "ras_pathway",
+                "type": "DISRUPTS",
+                "context": "At the molecular level, microgravity disrupts critical signaling pathways, including RAS, ERK, and NF-\u03baB."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "apoptosis",
+                "type": "INCREASES",
+                "context": "Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cancer_stem_cells",
+                "type": "DECREASES_PLURIPOTENCY_MARKERS_IN",
+                "context": "Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_differentiation",
+                "type": "PROMOTES",
+                "context": "Exposure to microgravity induces notable cellular changes, including increased apoptosis and decreased expression of pluripotency-related markers, suggesting a shift toward differentiation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "thyroid_cancer_cells",
+                "type": "REDUCES_PROLIFERATION_AND_GROWTH_IN",
+                "context": "In thyroid cancer, microgravity reduces proliferation and overall growth, while also diminishing the malignant phenotype in follicular thyroid cancer cells."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_proliferation",
+                "type": "INHIBITS",
+                "context": "One prominent effect is the inhibition of cell proliferation, which delays the repair of damaged blood vessels."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "endothelial_function",
+                "type": "STIMULATES_PROCESS_IN",
+                "context": "Interestingly, microgravity stimulates the synthesis of nitric oxide, a critical mediator for blood vessel dilation and angiogenesis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone_mechanotransduction",
+                "type": "ACCELERATES_LOSS_OF",
+                "context": "Astronauts who spend prolonged periods in space experience accelerated bone mass loss, making the International Space Station (ISS) an ideal platform for studying the mechanisms underlying osteoporosis in zero-gravity conditions [37-39]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone_mechanotransduction",
+                "type": "DECREASES",
+                "context": "Studies have shown that microgravity decreases cell stiffness and reduces the levels of filamentous actin, a cytoskeletal component critical for maintaining cell tension and facilitating mechanotransduction."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "mitochondrial_biogenesis",
+                "type": "ENHANCES",
+                "context": "One of the most notable improvements observed under these conditions is mitochondrial biogenesis, a critical process for cellular maturation [9,10,23,50]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "hippo_pathway",
+                "type": "DEACTIVATES",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "hippo_pathway",
+                "target_id": "cellular_proliferation",
+                "type": "CREATES_FAVORABLE_STATE_FOR",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "hippo_pathway",
+                "target_id": "tissue_regeneration",
+                "type": "CREATES_FAVORABLE_STATE_FOR",
+                "context": "Under microgravity conditions, this pathway is temporarily deactivated, creating a favorable state for cell proliferation and tissue repair."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "stem_cells",
+                "type": "ENHANCES_REGENERATIVE_CAPACITY_OF",
+                "context": "Findings suggest that microgravity could serve as a valuable tool for enhancing the regenerative capacity of stem cells without requiring invasive or complex technologies."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_differentiation",
+                "type": "ENHANCES",
+                "context": "Simulated microgravity significantly enhances the differentiation of human pluripotent stem cells into hematopoietic lineages, offering a promising avenue for regenerative medicine and cell therapies [55-57]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cellular_proliferation",
+                "type": "INCREASES",
+                "context": "This results in a notable increase in active hematopoietic cells, optimizing both cell expansion and differentiation processes [55-57]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "pi3k_akt_pathway",
+                "type": "ACTIVATES",
+                "context": "A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism."
+            },
+            {
+                "source_id": "pi3k_akt_pathway",
+                "target_id": "cellular_proliferation",
+                "type": "REGULATES",
+                "context": "A key discovery is the activation of the PI3K-Akt pathway, which regulates cell growth, survival, and metabolism."
+            },
+            {
+                "source_id": "pi3k_akt_pathway",
+                "target_id": "apoptosis",
+                "type": "PREVENTS",
+                "context": "By promoting cell proliferation and preventing programmed cell death, the PI3K-Akt pathway plays a pivotal role in the development of functional hematopoietic cells [56,57]."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bacterial_pathogens",
+                "type": "INCREASES_VIRULENCE_OF",
+                "context": "Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bacterial_pathogens",
+                "type": "INCREASES_ANTIBIOTIC_RESISTANCE_IN",
+                "context": "Under microgravity conditions, bacterial pathogens such as Salmonella enterica and Escherichia coli exhibit increased virulence, antibiotic resistance, stress tolerance, and biofilm formation."
+            },
+            {
+                "source_id": "ras_pathway",
+                "target_id": "cellular_proliferation",
+                "type": "GOVERNS",
+                "context": "The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "ras_pathway",
+                "type": "REDUCES_ACTIVITY_OF",
+                "context": "The RAS pathway, which governs cell proliferation and survival, shows reduced activity under microgravity, leading to impaired cell growth."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Microgravity and Cellular Biology_ Insights into Cellular Responses and Implications for Human Health.pdf",
+        "extraction_timestamp": "2024-05-15T12:00:00Z",
+        "ai_model_version": "Scientific Knowledge Architect V1.0"
+    }
+}

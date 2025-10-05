@@ -1,0 +1,370 @@
+{
+    "source_metadata": {
+        "doi": "10.1016/j.bonr.2018.10.002",
+        "title": "High-precision method for cyclic loading of small-animal vertebrae to assess bone quality",
+        "abstract": "One potentially important bone quality characteristic is the response of bone to cyclic (repetitive) mechanical loading. In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance. Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies. The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to ensure uniform contact and loading of specimen surfaces; and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens. To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature. We found reduced scatter of the mechanical behavior for this new method compared to the literature methods. In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01). The improved precision for this new method for biomechanical testing of small-animal vertebrae may help elucidate aspects of bone quality.",
+        "publicationDate": "2018-10-27",
+        "journal": "Bone Reports",
+        "keywords": [
+            "Fatigue",
+            "Bone mechanics",
+            "Mouse",
+            "Vertebrae",
+            "Bone quality"
+        ],
+        "sourceUrl": "www.elsevier.com/locate/bonr"
+    },
+    "authorship": [
+        {
+            "name": "Megan M. Pendleton",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Saghi Sadoughi",
+            "institution": "Endocrine Research Unit, University of California and Veteran Affairs Medical Center, San Francisco, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Alfred Li",
+            "institution": "Endocrine Research Unit, University of California and Veteran Affairs Medical Center, San Francisco, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Grace D. O'Connell",
+            "institution": "Department of Orthopaedic Surgery, University of California, San Francisco, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA",
+            "orcid": null
+        },
+        {
+            "name": "Tony M. Keaveny",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "high_precision_method",
+                "name": "High-precision method",
+                "label": "Method"
+            },
+            {
+                "id": "cyclic_loading",
+                "name": "Cyclic loading",
+                "label": "Process"
+            },
+            {
+                "id": "small_animal_vertebrae",
+                "name": "Small-animal vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "bone_quality",
+                "name": "Bone quality",
+                "label": "Property"
+            },
+            {
+                "id": "fatigue_life",
+                "name": "Fatigue life",
+                "label": "Measurement"
+            },
+            {
+                "id": "three_d_printed_support_jigs",
+                "name": "3D-printed support jigs",
+                "label": "Equipment"
+            },
+            {
+                "id": "plano_parallel_surfaces",
+                "name": "Plano-parallel surfaces",
+                "label": "Surface Condition"
+            },
+            {
+                "id": "pivotable_loading_platens",
+                "name": "Pivotable loading platens",
+                "label": "Equipment"
+            },
+            {
+                "id": "micro_ct_based_finite_element_analysis",
+                "name": "Micro-CT-based finite element analysis",
+                "label": "Analysis Method"
+            },
+            {
+                "id": "stiffness",
+                "name": "Stiffness",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "strain",
+                "name": "Strain",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "mouse_vertebrae_l5",
+                "name": "Mouse L5 vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "machine_compliance",
+                "name": "Machine compliance",
+                "label": "Experimental Issue"
+            },
+            {
+                "id": "mechanical_behavior_scatter",
+                "name": "Mechanical behavior scatter",
+                "label": "Behavior"
+            },
+            {
+                "id": "diseases",
+                "name": "Diseases",
+                "label": "Disease"
+            },
+            {
+                "id": "fracture_risk",
+                "name": "Fracture risk",
+                "label": "Risk"
+            },
+            {
+                "id": "kexp_method",
+                "name": "KEXP method",
+                "label": "Literature Method"
+            },
+            {
+                "id": "fmax_method",
+                "name": "FMAX method",
+                "label": "Literature Method"
+            },
+            {
+                "id": "statistical_power",
+                "name": "Statistical power",
+                "label": "Statistical Property"
+            },
+            {
+                "id": "applied_force",
+                "name": "Applied force",
+                "label": "Parameter"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "bone_quality",
+                "target_id": "cyclic_loading",
+                "type": "ASSOCIATED_WITH",
+                "context": "One potentially important bone quality characteristic is the response of bone to cyclic (repetitive) mechanical loading."
+            },
+            {
+                "source_id": "small_animal_vertebrae",
+                "target_id": "cyclic_loading",
+                "type": "PRESENTS_CHALLENGE_FOR",
+                "context": "In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+            },
+            {
+                "source_id": "machine_compliance",
+                "target_id": "cyclic_loading",
+                "type": "PRESENTS_CHALLENGE_FOR",
+                "context": "In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "cyclic_loading",
+                "type": "DEVELOPS",
+                "context": "Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "mouse_vertebrae_l5",
+                "type": "APPLIES_TO",
+                "context": "Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "three_d_printed_support_jigs",
+                "type": "USES",
+                "context": "The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;"
+            },
+            {
+                "source_id": "three_d_printed_support_jigs",
+                "target_id": "plano_parallel_surfaces",
+                "type": "FACILITATES",
+                "context": "3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae;"
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "pivotable_loading_platens",
+                "type": "USES",
+                "context": "pivotable loading platens to ensure uniform contact and loading of specimen surfaces;"
+            },
+            {
+                "source_id": "pivotable_loading_platens",
+                "target_id": "plano_parallel_surfaces",
+                "type": "ENSURES",
+                "context": "pivotable loading platens to ensure uniform contact and loading of specimen surfaces;"
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "micro_ct_based_finite_element_analysis",
+                "type": "USES",
+                "context": "and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "micro_ct_based_finite_element_analysis",
+                "target_id": "stiffness",
+                "type": "MEASURES",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "micro_ct_based_finite_element_analysis",
+                "target_id": "applied_force",
+                "type": "PRESCRIBES",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "applied_force",
+                "target_id": "strain",
+                "type": "CONTROLS",
+                "context": "specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "fatigue_life",
+                "type": "MEASURES",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "kexp_method",
+                "type": "COMPARES_WITH",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "fmax_method",
+                "type": "COMPARES_WITH",
+                "context": "To demonstrate utility, we measured fatigue life for three groups (n = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "mechanical_behavior_scatter",
+                "type": "REDUCES",
+                "context": "We found reduced scatter of the mechanical behavior for this new method compared to the literature methods."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "fatigue_life",
+                "type": "REDUCES",
+                "context": "In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01)."
+            },
+            {
+                "source_id": "strain",
+                "target_id": "fatigue_life",
+                "type": "AFFECTS",
+                "context": "In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; p < 0.01)."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "bone_quality",
+                "type": "IMPROVES",
+                "context": "The improved precision for this new method for biomechanical testing of small-animal vertebrae may help elucidate aspects of bone quality."
+            },
+            {
+                "source_id": "diseases",
+                "target_id": "fracture_risk",
+                "type": "INCREASES",
+                "context": "A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+            },
+            {
+                "source_id": "bone_quality",
+                "target_id": "fracture_risk",
+                "type": "AFFECTS",
+                "context": "A number of diseases, including osteoporosis (Bouxsein, 2003a; Saito and Marumo, 2010) and type II diabetes (Janghorbani et al., 2007; Vestergaard, 2007; Farr and Khosla, 2016), are thought to increase fracture risk due in part to deteriorated bone quality."
+            },
+            {
+                "source_id": "diseases",
+                "target_id": "mechanical_behavior_scatter",
+                "type": "RESULTS_IN",
+                "context": "That is, these diseases may result in detrimental changes to mechanical behavior that are not directly associated with reductions in bone mass."
+            },
+            {
+                "source_id": "cyclic_loading",
+                "target_id": "bone_quality",
+                "type": "ASSESSES",
+                "context": "In addition, the response of bone to cyclic (repetitive) loading may be important for bone quality assessment if such loading produces unique failure mechanisms"
+            },
+            {
+                "source_id": "cyclic_loading",
+                "target_id": "statistical_power",
+                "type": "REDUCES",
+                "context": "Furthermore, for cyclic loading, loss of test specimens during the experiment and the substantial variation in cyclic-loading responses both serve to reduce statistical power"
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "statistical_power",
+                "type": "IMPROVES",
+                "context": "This technique should help optimize statistical power in animal experiments, thus improving the ability of researchers to detect mechanically relevant changes in bone quality due to aging, disease, or treatment, particularly for any situation in which samples sizes are limited in number."
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "applied_force",
+                "type": "USES",
+                "context": "We used a force-control loading protocol, which allows both creep and damage to occur during cyclic loading."
+            },
+            {
+                "source_id": "strain",
+                "target_id": "cyclic_loading",
+                "type": "DETERMINES",
+                "context": "However, since the cyclic loading response of bone appears to be determined by the magnitude of the applied strain (as opposed to the magnitude of stress)"
+            },
+            {
+                "source_id": "high_precision_method",
+                "target_id": "reproducible_measurements",
+                "type": "RESULTS_IN",
+                "context": "Our new method for cyclic loading of small-animal vertebrae yielded highly reproducible measurements of fatigue life and was successful, in part, by effectively controlling for the nominal level of strain applied to these tiny bone specimens."
+            },
+            {
+                "source_id": "kexp_method",
+                "target_id": "fatigue_life",
+                "type": "RESULTS_IN",
+                "context": "The KEXP method was similar to their method, which produced standard deviations in fatigue life (reported as \"time-to-failure\") up to the same magnitude as the mean value."
+            },
+            {
+                "source_id": "three_d_printed_support_jigs",
+                "target_id": "statistical_power",
+                "type": "IMPROVES",
+                "context": "Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+            },
+            {
+                "source_id": "pivotable_loading_platens",
+                "target_id": "statistical_power",
+                "type": "IMPROVES",
+                "context": "Furthermore, unlike in the Brouwers literature protocol, we had no loss of specimens, enabled by repeatable specimen preparation (e.g. 3D-printed support jigs for machining plano-parallel surfaces) and uniform loading of specimen surfaces (e.g. spherically-seated platen), which further improves statistical power, and can be implemented for monotonic testing or fatigue testing of small-animal vertebrae."
+            },
+            {
+                "source_id": "machine_compliance",
+                "target_id": "stiffness",
+                "type": "AFFECTS",
+                "context": "However, experimentally measuring stiffness for any bone is challenging due to different types of machine compliance errors, which can introduce both fixed and random errors"
+            },
+            {
+                "source_id": "plano_parallel_surfaces",
+                "target_id": "stiffness",
+                "type": "AFFECTS",
+                "context": "This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life."
+            },
+            {
+                "source_id": "plano_parallel_surfaces",
+                "target_id": "fatigue_life",
+                "type": "AFFECTS",
+                "context": "This localized load can result in reduced stiffness and the stress concentration in reduced fatigue life."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "1.pdf",
+        "extraction_timestamp": "2024-06-03T00:00:00Z",
+        "ai_model_version": "Scientific Knowledge Architect v1.0"
+    }
+}

@@ -1,0 +1,290 @@
+{
+    "source_metadata": {
+        "doi": "10.1371/journal.pone.0061372",
+        "title": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21",
+        "abstract": "Bone is a dynamically remodeled tissue that requires gravity-mediated mechanical stimulation for maintenance of mineral content and structure. Homeostasis in bone occurs through a balance in the activities and signaling of osteoclasts, osteoblasts, and osteocytes, as well as proliferation and differentiation of their stem cell progenitors. Microgravity and unloading are known to cause osteoclast-mediated bone resorption; however, we hypothesize that osteocytic osteolysis, and cell cycle arrest during osteogenesis may also contribute to bone loss in space. To test this possibility, we exposed 16-week-old female C57BL/6J mice (n = 8) to microgravity for 15-days on the STS-131 space shuttle mission. Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%, and bone thickness of 11.91%. TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration. High-resolution X-ray nanoCT studies revealed signs of lacunar osteolysis, including increases in cross-sectional area (+17%, p = 0.022), perimeter (+14%, p = 0.008), and canalicular diameter (+6%, p = 0.037). Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01), with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis. Furthermore, expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01), and was localized to osteoblasts, possibly inhibiting the cell cycle during tissue regeneration as well as conferring apoptosis resistance to these cells. Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01), possibly associated with the quiescent survival-promoting function of CDKN1a/p21. In conclusion, our findings identify the pelvic and femoral region of the mouse skeleton as an active site of rapid bone loss in microgravity, and indicate that this loss is not limited to osteoclastic degradation. Therefore, this study offers new evidence for microgravity-induced osteocytic osteolysis, and CDKN1a/p21-mediated osteogenic cell cycle arrest.",
+        "publicationDate": "April 18, 2013",
+        "journal": "PLoS ONE",
+        "keywords": [
+            "Microgravity",
+            "Bone Loss",
+            "Osteoclastic Activity",
+            "Osteocytic Osteolysis",
+            "Osteoblastic Cell Cycle Inhibition",
+            "CDKN1a/p21"
+        ],
+        "sourceUrl": "https://doi.org/10.1371/journal.pone.0061372"
+    },
+    "authorship": [
+        {
+            "name": "Elizabeth A. Blaber",
+            "institution": "Space Biosciences Division, NASA Ames Research Center; School of Biotechnology and Biomolecular Sciences, University of New South Wales",
+            "orcid": null
+        },
+        {
+            "name": "Natalya Dvorochkin",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Chialing Lee",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Rukhsana Yousuf",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Piero Pianetta",
+            "institution": "Stanford Synchrotron Radiation Lightsource, SLAC National Accelerator Laboratory",
+            "orcid": null
+        },
+        {
+            "name": "Ruth K. Globus",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        },
+        {
+            "name": "Brendan P. Burns",
+            "institution": "School of Biotechnology and Biomolecular Sciences, University of New South Wales",
+            "orcid": null
+        },
+        {
+            "name": "Eduardo A. C. Almeida",
+            "institution": "Space Biosciences Division, NASA Ames Research Center",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "microgravity",
+                "name": "Microgravity",
+                "label": "Experimental Condition"
+            },
+            {
+                "id": "pelvic_bone_loss",
+                "name": "Pelvic Bone Loss",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoclastic_activity",
+                "name": "Osteoclastic Activity",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteocytic_osteolysis",
+                "name": "Osteocytic Osteolysis",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteoblastic_cell_cycle_inhibition",
+                "name": "Osteoblastic Cell Cycle Inhibition",
+                "label": "Biological Process"
+            },
+            {
+                "id": "cdkn1a_p21",
+                "name": "CDKN1a/p21",
+                "label": "Protein"
+            },
+            {
+                "id": "bone",
+                "name": "Bone",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "osteoclasts",
+                "name": "Osteoclasts",
+                "label": "Cell Type"
+            },
+            {
+                "id": "osteocytes",
+                "name": "Osteocytes",
+                "label": "Cell Type"
+            },
+            {
+                "id": "osteoblasts",
+                "name": "Osteoblasts",
+                "label": "Cell Type"
+            },
+            {
+                "id": "pelvis",
+                "name": "Pelvis",
+                "label": "Anatomical Part"
+            },
+            {
+                "id": "bone_volume_fraction",
+                "name": "Bone Volume Fraction",
+                "label": "Measurement"
+            },
+            {
+                "id": "bone_thickness",
+                "name": "Bone Thickness",
+                "label": "Measurement"
+            },
+            {
+                "id": "trap_positive_osteoclast_covered_trabecular_bone_surfaces",
+                "name": "TRAP-positive Osteoclast-covered Trabecular Bone Surfaces",
+                "label": "Anatomical Structure Feature"
+            },
+            {
+                "id": "matrix_metalloproteinases_mmp",
+                "name": "Matrix Metalloproteinases (MMPs)",
+                "label": "Protein Family"
+            },
+            {
+                "id": "trp53",
+                "name": "Trp53",
+                "label": "Protein"
+            },
+            {
+                "id": "femoral_region",
+                "name": "Femoral Region",
+                "label": "Anatomical Part"
+            },
+            {
+                "id": "spaceflight",
+                "name": "Spaceflight",
+                "label": "Experimental Condition"
+            },
+            {
+                "id": "bone_resorption",
+                "name": "Bone Resorption",
+                "label": "Biological Process"
+            },
+            {
+                "id": "osteogenic_cell_cycle_arrest",
+                "name": "Osteogenic Cell Cycle Arrest",
+                "label": "Biological Process"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "microgravity",
+                "target_id": "pelvic_bone_loss",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteoclastic_activity",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteocytic_osteolysis",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "osteoblastic_cell_cycle_inhibition",
+                "type": "CAUSES",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteoclastic_activity",
+                "target_id": "pelvic_bone_loss",
+                "type": "CONTRIBUTES_TO",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteocytic_osteolysis",
+                "target_id": "pelvic_bone_loss",
+                "type": "CONTRIBUTES_TO",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "osteoblastic_cell_cycle_inhibition",
+                "target_id": "pelvic_bone_loss",
+                "type": "CONTRIBUTES_TO",
+                "context": "Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone_volume_fraction",
+                "type": "MODULATES",
+                "context": "Analysis of the pelvis by \u00b5CT shows decreases in bone volume fraction (BV/TV) of 6.29%"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "bone_thickness",
+                "type": "MODULATES",
+                "context": "and bone thickness of 11.91%."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "trap_positive_osteoclast_covered_trabecular_bone_surfaces",
+                "type": "MODULATES",
+                "context": "TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004)"
+            },
+            {
+                "source_id": "trap_positive_osteoclast_covered_trabecular_bone_surfaces",
+                "target_id": "osteoclastic_activity",
+                "type": "INDICATES",
+                "context": "TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "matrix_metalloproteinases_mmp",
+                "type": "MODULATES",
+                "context": "Expression of matrix metalloproteinases (MMP) 1, 3, and 10 in bone, as measured by RT-qPCR, was also up-regulated in microgravity (+12.94, +2.98 and +16.85 fold respectively, p<0.01)"
+            },
+            {
+                "source_id": "matrix_metalloproteinases_mmp",
+                "target_id": "osteocytes",
+                "type": "LOCALIZED_TO",
+                "context": "with MMP10 localized to osteocytes"
+            },
+            {
+                "source_id": "matrix_metalloproteinases_mmp",
+                "target_id": "osteocytic_osteolysis",
+                "type": "CONSISTENT_WITH",
+                "context": "with MMP10 localized to osteocytes, and consistent with induction of osteocytic osteolysis."
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "cdkn1a_p21",
+                "type": "MODULATES",
+                "context": "expression of CDKN1a/p21 in bone increased 3.31 fold (p<0.01)"
+            },
+            {
+                "source_id": "cdkn1a_p21",
+                "target_id": "osteoblasts",
+                "type": "LOCALIZED_TO",
+                "context": "and was localized to osteoblasts"
+            },
+            {
+                "source_id": "cdkn1a_p21",
+                "target_id": "osteogenic_cell_cycle_arrest",
+                "type": "MODULATES",
+                "context": "possibly inhibiting the cell cycle during tissue regeneration"
+            },
+            {
+                "source_id": "microgravity",
+                "target_id": "trp53",
+                "type": "MODULATES",
+                "context": "Finally the apoptosis inducer Trp53 was down-regulated by -1.54 fold (p<0.01)"
+            },
+            {
+                "source_id": "trp53",
+                "target_id": "cdkn1a_p21",
+                "type": "ASSOCIATED_WITH",
+                "context": "possibly associated with the quiescent survival-promoting function of CDKN1a/p21."
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Microgravity_Induces_Pelvic_Bone_Loss.pdf",
+        "extraction_timestamp": "2024-05-24T12:00:00Z",
+        "ai_model_version": "v1.0"
+    }
+}

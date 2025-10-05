@@ -1,0 +1,317 @@
+{
+    "source_metadata": {
+        "doi": "10.1016/j.bone.2019.115043",
+        "title": "Effects of ex vivo Ionizing Radiation on Collagen Structure and Whole-Bone Mechanical Properties of Mouse Vertebrae",
+        "abstract": "Bone can become brittle when exposed to ionizing radiation across a wide range of clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to sterilization (~35,000 Gy). While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear. To better understand the effects of radiation on the bone material without cellular activity, we conducted an ex vivo x-ray radiation experiment on excised mouse lumbar vertebrae. Spinal tissue from twenty-week old, female, C57BL/6J mice were randomly assigned to a single x-ray radiation dose of either 0 (control), 50, 1,000, 17,000, or 35,000 Gy. Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties. We found that the group differences for mechanical properties were more consistent with those for collagen fragmentation than for non-enzymatic collagen crosslinking. Monotonic strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 73% respectively, (p < 0.001) but at 50 and 1,000 Gy was not different than the control. Consistent with those trends, collagen fragmentation only occurred at 17,000 and",
+        "publicationDate": "2019 November",
+        "journal": "Bone.",
+        "keywords": [
+            "ionizing radiation",
+            "bone strength",
+            "fatigue",
+            "collagen",
+            "sterilization",
+            "bone-graft"
+        ],
+        "sourceUrl": "null"
+    },
+    "authorship": [
+        {
+            "name": "Megan M. Pendleton",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, California, USA",
+            "orcid": null
+        },
+        {
+            "name": "Shannon R. Emerzian",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, California, USA",
+            "orcid": null
+        },
+        {
+            "name": "Jennifer Liu",
+            "institution": "Department of Orthopaedic Surgery, Washington University, St. Louis, Missouri, USA",
+            "orcid": null
+        },
+        {
+            "name": "Simon Y. Tang",
+            "institution": "Department of Orthopaedic Surgery, Washington University, St. Louis, Missouri, USA",
+            "orcid": null
+        },
+        {
+            "name": "Grace D. O'Connell",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, California, USA",
+            "orcid": null
+        },
+        {
+            "name": "Joshua S. Alwood",
+            "institution": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, California, USA",
+            "orcid": null
+        },
+        {
+            "name": "Tony M. Keaveny",
+            "institution": "Department of Mechanical Engineering, University of California, Berkeley, California, USA",
+            "orcid": null
+        }
+    ],
+    "knowledge_graph": {
+        "entities": [
+            {
+                "id": "ionizing_radiation",
+                "name": "Ionizing Radiation",
+                "label": "Physical Process"
+            },
+            {
+                "id": "bone_embrittlement",
+                "name": "Bone Embrittlement",
+                "label": "Condition"
+            },
+            {
+                "id": "collagen",
+                "name": "Collagen",
+                "label": "Biological Molecule"
+            },
+            {
+                "id": "collagen_fragmentation",
+                "name": "Collagen Fragmentation",
+                "label": "Molecular Process"
+            },
+            {
+                "id": "non_enzymatic_collagen_crosslinking",
+                "name": "Non-Enzymatic Collagen Crosslinking",
+                "label": "Molecular Process"
+            },
+            {
+                "id": "ex_vivo_experiment",
+                "name": "Ex Vivo Experiment",
+                "label": "Methodology"
+            },
+            {
+                "id": "mouse_vertebrae",
+                "name": "Mouse Vertebrae",
+                "label": "Anatomical Structure"
+            },
+            {
+                "id": "bone_mechanical_properties",
+                "name": "Bone Mechanical Properties",
+                "label": "Property"
+            },
+            {
+                "id": "monotonic_strength",
+                "name": "Monotonic Strength",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "radiation_dose",
+                "name": "Radiation Dose",
+                "label": "Parameter"
+            },
+            {
+                "id": "fracture_risk",
+                "name": "Fracture Risk",
+                "label": "Risk Factor"
+            },
+            {
+                "id": "radiolysis_of_water",
+                "name": "Radiolysis of Water",
+                "label": "Chemical Process"
+            },
+            {
+                "id": "ultimate_strain",
+                "name": "Ultimate Strain",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "fatigue_life",
+                "name": "Fatigue Life",
+                "label": "Mechanical Property"
+            },
+            {
+                "id": "radioprotectants",
+                "name": "Radioprotectants",
+                "label": "Substance"
+            },
+            {
+                "id": "bone_allografts_sterilization",
+                "name": "Bone Allografts Sterilization",
+                "label": "Medical Procedure"
+            },
+            {
+                "id": "cellular_activity",
+                "name": "Cellular Activity",
+                "label": "Biological Process"
+            },
+            {
+                "id": "radiotherapy",
+                "name": "Radiotherapy",
+                "label": "Medical Treatment"
+            },
+            {
+                "id": "cyclic_mechanical_properties",
+                "name": "Cyclic Mechanical Properties",
+                "label": "Property"
+            }
+        ],
+        "relations": [
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "bone_embrittlement",
+                "type": "CAUSES",
+                "context": "Bone can become brittle when exposed to ionizing radiation across a wide range of clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to sterilization (~35,000 Gy)."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "collagen",
+                "type": "ALTERS",
+                "context": "While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+            },
+            {
+                "source_id": "collagen_fragmentation",
+                "target_id": "non_enzymatic_collagen_crosslinking",
+                "type": "COMPARED_TO",
+                "context": "While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear."
+            },
+            {
+                "source_id": "ex_vivo_experiment",
+                "target_id": "mouse_vertebrae",
+                "type": "PERFORMED_ON",
+                "context": "To better understand the effects of radiation on the bone material without cellular activity, we conducted an ex vivo x-ray radiation experiment on excised mouse lumbar vertebrae."
+            },
+            {
+                "source_id": "ex_vivo_experiment",
+                "target_id": "collagen_fragmentation",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "ex_vivo_experiment",
+                "target_id": "non_enzymatic_collagen_crosslinking",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "ex_vivo_experiment",
+                "target_id": "bone_mechanical_properties",
+                "type": "MEASURES",
+                "context": "Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties."
+            },
+            {
+                "source_id": "collagen_fragmentation",
+                "target_id": "bone_mechanical_properties",
+                "type": "STRONGLY_ASSOCIATED_WITH",
+                "context": "We found that the group differences for mechanical properties were more consistent with those for collagen fragmentation than for non-enzymatic collagen crosslinking."
+            },
+            {
+                "source_id": "radiation_dose",
+                "target_id": "monotonic_strength",
+                "type": "REDUCES",
+                "context": "Monotonic strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 73% respectively, (p < 0.001) but at 50 and 1,000 Gy was not different than the control."
+            },
+            {
+                "source_id": "radiation_dose",
+                "target_id": "collagen_fragmentation",
+                "type": "CAUSES",
+                "context": "Consistent with those trends, collagen fragmentation only occurred at 17,000 and 35,000 Gy."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "fracture_risk",
+                "type": "INCREASES",
+                "context": "While these high-dose applications are critical for overall patient health and safety, high levels of ionizing radiation exposure have been shown to increase risk of fracture [6,7]."
+            },
+            {
+                "source_id": "radiolysis_of_water",
+                "target_id": "non_enzymatic_collagen_crosslinking",
+                "type": "CAUSES",
+                "context": "Second, collagen molecules can be non-enzymatically crosslinked when radiolysis of water molecules creates free radicals, which cause inter- and intra- molecular bonds within collagen chains."
+            },
+            {
+                "source_id": "collagen_fragmentation",
+                "target_id": "bone_mechanical_properties",
+                "type": "CAUSES",
+                "context": "We conclude that the reductions in bone compressive monotonic strength and fatigue life due to ex vivo ionizing radiation are more likely caused by fragmentation of the collagen backbone than any increases in non-enzymatic collagen crosslinks."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "ultimate_strain",
+                "type": "REDUCES",
+                "context": "For monotonic compression testing, the vertebral strength, ultimate strain, and work-to-fracture were lower than the control group for radiation exposures of 17,000 and 35,000 Gy but were not different than the control group for exposures of 50 and 1,000 Gy."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "non_enzymatic_collagen_crosslinking",
+                "type": "INCREASES",
+                "context": "The relative amount of non-enzymatic collagen crosslinks (fluorescent AGEs) was greater for all radiation groups by nearly twofold, and increased in a dose-dependent manner: by 67%, 95%, 96%, and 108% for 50, 1,000, 17,000 and 35,000 Gy, respectively, compared to the control (42.2 \u00b1 2.3 ng quinine / mg collagen; p<0.001, Figure 2)."
+            },
+            {
+                "source_id": "non_enzymatic_collagen_crosslinking",
+                "target_id": "bone_mechanical_properties",
+                "type": "NOT_ASSOCIATED_WITH",
+                "context": "While the relative amount of non-enzymatic collagen crosslinks was greater for all radiation groups compared to the control, the increase in crosslinks measured at lower doses (50 and 1,000 Gy) did not coincide with the observed reduction in mechanical strength (Figure 4)."
+            },
+            {
+                "source_id": "collagen_fragmentation",
+                "target_id": "bone_mechanical_properties",
+                "type": "PRIMARY_MECHANISM_OF",
+                "context": "Thus, our results suggest that the fragmentation of collagen \u2014 and not the accumulation of non-enzymatic collagen crosslinks was the primary molecular mechanism that caused the observed reductions in mechanical properties in whole bones exposed to ionizing radiation."
+            },
+            {
+                "source_id": "non_enzymatic_collagen_crosslinking",
+                "target_id": "bone_mechanical_properties",
+                "type": "NOT_PRIMARY_MECHANISM_OF",
+                "context": "Thus, our results suggest that the fragmentation of collagen \u2014 and not the accumulation of non-enzymatic collagen crosslinks was the primary molecular mechanism that caused the observed reductions in mechanical properties in whole bones exposed to ionizing radiation."
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "fatigue_life",
+                "type": "REDUCES",
+                "context": "In accordance with previous investigations of cortical bone, we observed a reduction in both monotonic and fatigue properties at a dose equivalent to nominal allograft sterilization of ~30,000 \u00b1 5,000 Gy [10,15,20,37\u201339], and a reduction of monotonic strength at 17,000 Gy [11]."
+            },
+            {
+                "source_id": "radioprotectants",
+                "target_id": "collagen_fragmentation",
+                "type": "TARGETS",
+                "context": "Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10]."
+            },
+            {
+                "source_id": "radioprotectants",
+                "target_id": "bone_mechanical_properties",
+                "type": "MAINTAINS",
+                "context": "Our findings emphasize the need for further research into novel radioprotectants that target fragmentation in order to maintain bone strength when sterilizing allografts with radiation [10]."
+            },
+            {
+                "source_id": "bone_allografts_sterilization",
+                "target_id": "cellular_activity",
+                "type": "DOES_NOT_INVOLVE",
+                "context": "For applications of allograft sterilization, which are only conducted ex vivo, excluding cellular effects is appropriate."
+            },
+            {
+                "source_id": "radiotherapy",
+                "target_id": "cellular_activity",
+                "type": "INVOLVES",
+                "context": "However, for in vivo applications of radiation therapy, there can be cellular-driven changes,"
+            },
+            {
+                "source_id": "ionizing_radiation",
+                "target_id": "collagen_fragmentation",
+                "type": "CAUSES",
+                "context": "However, our supplemental findings suggest collagen fragmentation and associated loss of cyclic mechanical properties can begin with a dose as low as 5,000 Gy (see Appendix)."
+            },
+            {
+                "source_id": "collagen_fragmentation",
+                "target_id": "cyclic_mechanical_properties",
+                "type": "CAUSES_LOSS_OF",
+                "context": "However, our supplemental findings suggest collagen fragmentation and associated loss of cyclic mechanical properties can begin with a dose as low as 5,000 Gy (see Appendix)."
+            },
+            {
+                "source_id": "radiation_dose",
+                "target_id": "bone_allografts_sterilization",
+                "type": "PROPOSED_FOR",
+                "context": "A dose of 11,000 Gy has been proposed as a safe sterilization dose for allografts [59],"
+            }
+        ]
+    },
+    "processing_info": {
+        "pdf_filename": "Effects of ex vivo Ionizing Radiation on Collagen Structure and Whole-Bone Mechanical Properties of Mouse Vertebrae.pdf",
+        "extraction_timestamp": "2024-05-16T12:00:00Z",
+        "ai_model_version": "Scientific Knowledge Architect v1.0"
+    }
+}
